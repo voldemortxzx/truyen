@@ -69,15 +69,13 @@ Lão Mặc không tránh. Lão chỉ đứng đó, nhận cái cúi đầu ấy.
 
 Như đêm lão từ Đường Lâm trở lại.
 
-Diệp Thần hiểu.
-
-Đánh xong, phải về.
+Diệp Thần hiểu: đánh xong thì phải về.
 
 ...
 
 Giờ Thìn, sân luyện võ.
 
-Tam thúc đứng trên cái đài gỗ, tay cầm một cây thương. Nhìn thấy cây gậy trúc trong tay tiểu chất, người khẽ nhíu mày.
+Tam thúc đứng trên cái đài gỗ, tay cầm một cây thương, nhìn thấy cây gậy trúc trong tay tiểu chất thì khẽ nhíu mày.
 
 "Lão Mặc làm?"
 
@@ -111,9 +109,7 @@ Buổi sáng mùng ba, trên cái đài này, hắn đã kéo nhị ca rơi kh�
 
 "Tiểu chất đã làm rồi." Hắn nói.
 
-"Ngươi làm một nửa." Tam thúc nói, "Ngươi kéo. Hồi Mã không kéo. Hồi Mã đâm."
-
-"Kéo, thì đối thủ rơi khỏi đài. Đâm, thì đối thủ không đứng dậy được."
+"Ngươi mới làm một nửa." Tam thúc nói, "Ngươi kéo, còn Hồi Mã không kéo mà đâm. Kéo thì đối thủ rơi khỏi đài, đâm thì đối thủ không đứng dậy được."
 
 "Trên đài Võ hội, ngươi muốn đối thủ rơi khỏi đài. Thì kéo."
 
@@ -125,9 +121,7 @@ Buổi sáng mùng ba, trên cái đài này, hắn đã kéo nhị ca rơi kh�
 
 Tam thúc dạy Hồi Mã đến tận trưa.
 
-Lui. Lui. Lui. Đến mép đài. Xoay người. Đâm.
-
-Diệp Thần làm hỏng mười hai lần. Lần thứ mười ba, đầu gậy bịt đồng đâm vào cái cọc gỗ dựng ở mép đài, xuyên thủng, cắm ra phía sau.
+Lui, lui, lui đến mép đài, rồi xoay người đâm. Diệp Thần làm hỏng mười hai lần, đến lần thứ mười ba thì đầu gậy bịt đồng đâm vào cái cọc gỗ dựng ở mép đài, xuyên thủng, cắm ra phía sau.
 
 Tam thúc nhìn cái cọc gỗ bị xuyên thủng, gật đầu.
 
@@ -157,19 +151,13 @@ Chiều hôm ấy, Đỗ Thiếu Khang chui lỗ chó vào, mang theo tin về L
 
 "Chủ nhà không nhớ rõ. Chỉ nhớ lão già đội nón lá rộng vành, chân đi đất."
 
-Diệp Thần im lặng.
+Diệp Thần im lặng. Một lão già đội nón lá rộng vành, chân đi đất.
 
-Nón lá rộng vành. Chân đi đất.
+"Võ quán mở được một tháng, chỉ có một học trò là Lục Ẩn." Đỗ Thiếu Khang nói tiếp, "Không ai thấy hắn ra ngoài, không ai thấy hắn luyện võ, chỉ thấy mỗi đêm trong võ quán đốt hương, mùi hương lạ, ngọt ngọt."
 
-"Võ quán mở được một tháng, chỉ có một học trò. Là Lục Ẩn." Đỗ Thiếu Khang nói tiếp, "Không ai thấy hắn ra ngoài. Không ai thấy hắn luyện võ. Chỉ thấy mỗi đêm, trong võ quán đốt hương. Mùi hương lạ, ngọt ngọt."
+"Hàng xóm kể, có một đêm, con mèo nhà bên trèo qua tường, vào sân võ quán. Sáng ra người ta thấy nó nằm chết dưới gốc cây, không có vết thương, chỉ có máu đen ở mép."
 
-"Hàng xóm kể, có một đêm, con mèo nhà bên trèo qua tường, vào sân võ quán. Sáng ra, người ta thấy nó nằm chết dưới gốc cây. Không có vết thương. Chỉ có máu đen ở mép."
-
-Diệp Thần không nói gì.
-
-Tử Tô Hoa. Hắc Âm Thảo. Hương tím.
-
-Một con mèo chết với máu đen ở mép.
+Diệp Thần không nói gì. Tử Tô Hoa, Hắc Âm Thảo, hương tím, và một con mèo chết với máu đen ở mép.
 
 "Còn nữa." Đỗ Thiếu Khang hạ giọng, "Ta đã hỏi Binh bộ. Lục Ẩn ghi danh với tư cách đệ tử Tây Hồ võ quán. Người bảo lãnh cho hắn ghi danh, là một vị quan."
 
@@ -253,7 +241,7 @@ Hàn Tố Vân nhìn Diệp Thần.
 
 Hàn Tố Vân nhìn hắn rất lâu.
 
-"Ta không yêu cầu ngươi bắt hắn." Bà nói, "Võ hội có luật. Trên đài, không được giết người. Không được tra hỏi. Thua thì xuống đài."
+"Ta không yêu cầu ngươi bắt hắn." Bà nói, "Võ hội có luật, trên đài không được giết người, không được tra hỏi, thua thì xuống đài."
 
 "Ta chỉ yêu cầu ngươi một chuyện."
 
@@ -329,9 +317,7 @@ Lão im lặng một lúc.
 
 "Diệp gia, có người."
 
-Diệp Thần quỳ trước bàn thờ, cúi đầu, dập trán xuống nền gạch.
-
-Một lần. Hai lần. Ba lần.
+Diệp Thần quỳ trước bàn thờ, cúi đầu dập trán xuống nền gạch ba lần.
 
 Khi hắn ngẩng lên, gia gia đã quay đi, đứng nhìn ra cửa từ đường, lưng thẳng như cây thương.
 
@@ -341,7 +327,7 @@ Nhưng Diệp Thần thấy, bàn tay lão đặt trên đầu cây gậy gỗ l
 
 Đêm mười hai, Diệp phủ ăn cơm chung.
 
-Năm người ngồi quanh chiếc bàn tròn gỗ gụ ở chính sảnh, như đêm mười sáu tháng Năm. Gia gia ở ghế chủ vị. Mẫu thân bên trái. Tam thúc bên phải. Nhị ca cạnh tam thúc. Diệp Thần giữa mẫu thân và nhị ca.
+Năm người ngồi quanh chiếc bàn tròn gỗ gụ ở chính sảnh, như đêm mười sáu tháng Năm. Gia gia ở ghế chủ vị, mẫu thân bên trái, tam thúc bên phải, nhị ca cạnh tam thúc, còn Diệp Thần ngồi giữa mẫu thân và nhị ca.
 
 Không ai nhắc đến Võ hội.
 
@@ -355,11 +341,7 @@ Không phải chiếc áo bông màu xanh lam có vệt máu ở cổ. Mà là m
 
 "Mặc thử." Lâm Thục Nghi nói.
 
-Diệp Thần cầm lấy, khoác lên người.
-
-Nhẹ. Mát.
-
-Hắn ngẩn ra, nhìn mẫu thân.
+Diệp Thần cầm lấy khoác lên người, thấy áo nhẹ và mát, liền ngẩn ra nhìn mẫu thân.
 
 "Bên ngoài là vải bông dày, để người ta nhìn vào tưởng là áo bông." Lâm Thục Nghi nói, giọng nhẹ nhàng, "Bên trong lót lụa mỏng, không nhồi bông. Ở giữa, nương khâu thêm một lớp vải gai, cho thoáng."
 
@@ -393,13 +375,9 @@ Tam thúc khẽ hừ một tiếng. Gia gia đặt chén trà xuống, nhìn hai
 
 Ra khỏi chính sảnh, Tiểu Đào đứng chờ ở hành lang, tay cầm một chiếc túi thơm nhỏ.
 
-Túi thơm làm bằng vải đỏ, khâu vụng về, đường chỉ xiêu vẹo. Ở mặt trước, có thêu một chữ, bằng chỉ vàng.
+Túi thơm làm bằng vải đỏ, khâu vụng về, đường chỉ xiêu vẹo. Mặt trước thêu một chữ "Thắng" bằng chỉ vàng, nét chữ méo mó, nét ngang lệch, nét sổ cong, như chữ của một người mới học viết.
 
-Chữ "Thắng".
-
-Nét chữ méo mó, nét ngang lệch, nét sổ cong, như chữ của một người mới học viết.
-
-"Thiếu gia." Tiểu Đào chìa túi thơm ra, mặt đỏ bừng, "Nô tỳ thêu. Xấu lắm. Nhưng mà... nữ nhi gia thích có chữ. Nam nhi chắc cũng thích."
+"Thiếu gia." Tiểu Đào chìa túi thơm ra, mặt đỏ bừng, "Nô tỳ thêu xấu lắm, nhưng mà... nữ nhi gia thích có chữ, chắc nam nhi cũng thích."
 
 Diệp Thần cầm chiếc túi thơm, nhìn chữ "Thắng" méo mó trên đó.
 
@@ -425,7 +403,7 @@ Trịnh Tam gãi đầu, cười ngượng.
 
 Canh hai, Diệp Thần xuống giếng lần cuối trước Võ hội.
 
-Hắn không tu luyện nhiều. Chỉ ngồi giữa Tụ Linh Trận, để khí hải tự xoay, tự hút linh khí. Luyện Khí tầng năm. Khí toàn. Không cần hắn vận hành, nó vẫn đều đặn đổ đầy.
+Hắn không tu luyện nhiều, chỉ ngồi giữa Tụ Linh Trận để khí hải tự xoay, tự hút linh khí. Ở Luyện Khí tầng năm, khí đã toàn, không cần hắn vận hành nó vẫn đều đặn đổ đầy.
 
 Hắn mở mắt, nhìn cây gậy trúc ruột sắt đặt ngang trên đùi.
 
@@ -455,12 +433,4 @@ Diệp Thần đứng dậy, cầm cây gậy trúc, giật dây hai lần.
 
 Trên miệng giếng, Lão Mặc kéo hắn lên.
 
-Phía Đông, trời đã hửng sáng.
-
-Ngày mười ba tháng Tám.
-
-Từ phía cửa Đại Hưng, xa xa, có tiếng trống vọng lại.
-
-Một hồi. Hai hồi. Ba hồi.
-
-Võ hội Trung thu, bắt đầu.
+Phía Đông trời đã hửng sáng, ngày mười ba tháng Tám. Từ phía cửa Đại Hưng xa xa vọng lại ba hồi trống. Võ hội Trung thu bắt đầu.
