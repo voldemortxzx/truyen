@@ -17,7 +17,7 @@ Hắn mở mắt.
 
 Trần nhà quen thuộc. Phòng của hắn, ở tiểu viện góc Đông.
 
-Bên giường, Tôn đại phu đang ngồi gà gật, tay cầm một cuốn y thư. Bên kia giường, mẫu thân ngồi trên chiếc ghế đẩu, tay cầm một chiếc khăn ướt, mắt sưng húp, đang nhìn hắn.
+Bên giường, Tôn đại phu đang ngồi gà gật, tay cầm một cuốn y thư. Bên kia giường, Lâm Thục Nghi ngồi trên chiếc ghế đẩu, tay cầm một chiếc khăn ướt, mắt sưng húp, đang nhìn hắn.
 
 "Thần nhi."
 
@@ -35,7 +35,7 @@ Tôn đại phu giật mình tỉnh dậy, thấy thiếu gia đã mở mắt, l
 
 "Dạ."
 
-"Độc châm. Loại độc lão phu chưa từng gặp. Lạnh như băng, đi theo kinh mạch, nhắm vào tim." Tôn đại phu nói, giọng mệt mỏi, "Người thường trúng phải, nửa khắc là tim đông cứng."
+"Độc châm. Loại độc lão phu chưa từng gặp. Lạnh như băng, đi theo kinh mạch, nhắm vào tim. Người thường trúng phải, nửa khắc là tim đông cứng." Tôn đại phu nói, giọng mệt mỏi.
 
 "Thiếu gia trúng phải, còn đứng trên đài đánh thêm một trận. Rồi ngã. Rồi có người dùng hàn khí đóng băng độc lại. Rồi có người cho uống một viên thuốc lạ, giải được bảy phần."
 
@@ -49,13 +49,13 @@ Tôn đại phu giật mình tỉnh dậy, thấy thiếu gia đã mở mắt, l
 
 "Chuyện gì ạ?"
 
-"Người dùng hàn khí đóng băng độc cho thiếu gia." Tôn đại phu nói, "Nàng ấy ngồi ở ngoài hiên từ giờ Ngọ đến giờ. Không ăn, không uống. Lão phu bảo về, không về."
+"Người dùng hàn khí đóng băng độc cho thiếu gia. Nàng ấy ngồi ở ngoài hiên từ giờ Ngọ đến giờ. Không ăn, không uống. Lão phu bảo về, không về." Tôn đại phu nói.
 
 "Thiếu gia tỉnh rồi, thì ra nói với nàng ấy một câu. Không thì lão phu phải chữa thêm một người nữa."
 
 ...
 
-Diệp Thần ngồi dậy, đầu choáng váng, sau tai trái lạnh buốt, nhưng đứng được. Mẫu thân giữ tay hắn lại.
+Diệp Thần ngồi dậy, đầu choáng váng, sau tai trái lạnh buốt, nhưng đứng được. Lâm Thục Nghi giữ tay hắn lại.
 
 "Thần nhi, nằm xuống."
 
@@ -63,7 +63,7 @@ Diệp Thần ngồi dậy, đầu choáng váng, sau tai trái lạnh buốt, n
 
 Lâm Thục Nghi nhìn con trai rất lâu, rồi buông tay, đứng dậy, lấy chiếc áo bông thêu hổ màu xanh lam khoác lên vai hắn.
 
-"Ra đi." Bà nói khẽ, "Nàng ấy chờ lâu rồi."
+"Ra đi, nàng ấy chờ lâu rồi." Bà nói khẽ.
 
 Rồi bà đi ra cửa trước, không nói thêm câu nào.
 
@@ -87,25 +87,13 @@ Cách nhau một chén trà nguội.
 
 ...
 
-"Ngươi ngã." Mai Tuyết Yên nói, không nhìn hắn.
+"Ngươi ngã, lần này không phải giả." Mai Tuyết Yên nói, không nhìn hắn.
 
-"Ừ."
+"Không phải giả."
 
-"Lần này không phải giả."
-
-"Không phải."
-
-"Ta vượt qua dây thừng."
+"Ta vượt qua dây thừng, gạt giáo của lính Binh bộ, cả bãi Long Trì nhìn thấy."
 
 "Ta thấy."
-
-"Ta gạt giáo của lính Binh bộ."
-
-"Ta thấy."
-
-"Cả bãi Long Trì nhìn thấy."
-
-"Ừ."
 
 Mai Tuyết Yên im lặng một lúc.
 
@@ -121,7 +109,7 @@ Nàng quay sang nhìn hắn. Dưới ánh đèn lồng treo ở hiên, khuôn m�
 
 "Không biết."
 
-"Ta nghĩ, nếu ngươi chết trên đài." Nàng nói, giọng rất khẽ, "Ta sẽ lên đài. Dù sư phụ không cho. Dù phụ thân không cho. Dù cả thiên hạ cười."
+"Ta nghĩ, nếu ngươi chết trên đài. Ta sẽ lên đài. Dù sư phụ không cho. Dù phụ thân không cho. Dù cả thiên hạ cười." Nàng nói, giọng rất khẽ.
 
 "Ta lên đài, giết Lục Ẩn."
 
@@ -139,7 +127,7 @@ Mai Tuyết Yên nhìn hắn, rồi quay mặt đi, nhìn ra khoảng sân tối
 
 "Không ngu."
 
-"Ngu." Nàng nói, giọng lạnh lại như cũ, "Ta biết ngu. Lúc ấy, ta vẫn nghĩ vậy."
+"Ngu, ta biết ngu. Lúc ấy, ta vẫn nghĩ vậy." Nàng nói, giọng lạnh lại như cũ.
 
 ...
 
@@ -149,7 +137,7 @@ Lưỡi đao vẫn còn đó, trong vỏ. Suốt trận đấu với Lục Ẩn,
 
 Hắn đặt nó lên bậc thềm, cạnh chén trà nguội.
 
-"Đánh xong, trả lại." Hắn nói, "Cô nương dặn vậy."
+"Đánh xong, trả lại. Cô nương dặn vậy." Hắn nói.
 
 Mai Tuyết Yên nhìn cây đoản đao.
 
@@ -157,15 +145,7 @@ Rồi nhìn hắn.
 
 Rồi nàng đưa tay ra, cầm lấy, giắt vào thắt lưng.
 
-"Võ hội xong," nàng nói, "đến lấy lần nữa."
-
-"Ừ."
-
-"Ngày mai còn hai trận."
-
-"Ừ."
-
-"Ngươi trúng độc. Ba phần còn trong người."
+"Võ hội xong, đến lấy lần nữa. Ngày mai còn hai trận, mà ngươi trúng độc, ba phần còn trong người." Nàng nói.
 
 "Ừ."
 
@@ -177,7 +157,7 @@ Diệp Thần nhìn nàng.
 
 Mai Tuyết Yên im lặng rất lâu.
 
-"Ta muốn ngươi sống." Nàng nói, "Đánh hay không đánh, tự ngươi quyết."
+"Ta muốn ngươi sống. Đánh hay không đánh, tự ngươi quyết." Nàng nói.
 
 "Đứng cạnh, đừng đứng trước."
 
@@ -207,7 +187,7 @@ Diệp Thần và Mai Tuyết Yên nhìn nhau.
 
 "Phụ thân cô nương... ở đây?"
 
-"Ừ." Mai Tuyết Yên nói, giọng nhỏ lại, "Lúc ngươi ngất, ta ôm ngươi lên kiệu của Diệp gia, phụ thân ta đi theo đến tận cổng Diệp phủ."
+"Ừ, lúc ngươi ngất, ta ôm ngươi lên kiệu của Diệp gia, phụ thân ta đi theo đến tận cổng Diệp phủ." Mai Tuyết Yên nói, giọng nhỏ lại.
 
 "Rồi không chịu về."
 
@@ -231,7 +211,7 @@ Rồi hắn bước vào, cúi đầu hành lễ.
 
 Hai lão già cùng quay đầu lại.
 
-Diệp Trấn Nam nhìn tôn nhi, ánh mắt dừng lại ở sau tai trái của hắn, nơi còn một vết đen nhỏ như hạt gạo. Rồi lão quay đi, cầm chén trà nguội lên, uống một ngụm.
+Diệp Trấn Nam nhìn Diệp Thần, ánh mắt dừng lại ở sau tai trái của hắn, nơi còn một vết đen nhỏ như hạt gạo. Rồi lão quay đi, cầm chén trà nguội lên, uống một ngụm.
 
 Mai Văn Chính nhìn hắn. Nhìn rất lâu.
 
@@ -241,7 +221,7 @@ Rồi lão đứng dậy.
 
 Lão đi ra cửa. Đến ngưỡng cửa, lão dừng lại cạnh Diệp Thần, không quay đầu.
 
-"Con gái lão phu." Lão nói, giọng trầm và khàn, "Hai mươi năm, chưa từng vì ai mà vượt qua một sợi dây thừng."
+"Con gái lão phu. Hai mươi năm, chưa từng vì ai mà vượt qua một sợi dây thừng." Lão nói, giọng trầm và khàn.
 
 "Hôm nay, vì ngươi."
 
@@ -253,9 +233,9 @@ Lão chỉ đứng đó một lúc. Rồi đi thẳng ra ngoài, gọi con gái 
 
 Diệp Thần đứng ở ngưỡng cửa, nhìn theo bóng lưng còng của lão Thái phó.
 
-Sau lưng hắn, gia gia đặt chén trà nguội xuống bàn.
+Sau lưng hắn, Diệp Trấn Nam đặt chén trà nguội xuống bàn.
 
-"Lão già ấy." Gia gia lẩm bẩm, "Ngồi bốn canh giờ, uống mười hai chén trà nguội, không nói một câu."
+"Lão già ấy, ngồi bốn canh giờ, uống mười hai chén trà nguội, không nói một câu." Diệp Trấn Nam lẩm bẩm.
 
 "Lão phu cũng không nói."
 
@@ -269,7 +249,7 @@ Diệp Thần trải một tờ giấy trắng trên bàn, cầm bút lông, v�
 
 Vẽ một hình người cầm kiếm. Vẽ vai trái động trước tay. Vẽ đường kiếm đâm thẳng, và một chấm nhỏ bay theo kiếm khí, nhắm vào sau tai trái.
 
-"Chiêu thứ nhất." Hắn nói, "Vãn bối gọi là Vân Che Núi. Kiếm che mắt. Kim nhắm huyệt Phong Trì."
+"Chiêu thứ nhất, vãn bối gọi là Vân Che Núi. Kiếm che mắt. Kim nhắm huyệt Phong Trì." Hắn nói.
 
 Vẽ tiếp một hình người xoay người, quét vỏ kiếm ngang. Một chấm nhỏ bay ra từ đầu vỏ, nhắm vào đầu gối.
 
@@ -285,7 +265,7 @@ Bà nhìn rất lâu. Ngón tay bà lần theo hình vẽ chiêu thứ nhất, l
 
 Rồi ngón tay ấy run lên.
 
-"Chiêu này." Bà nói, giọng khàn đi, "Người áo xám trên vách đá Hoàng Liên, dùng chiêu này."
+"Chiêu này, người áo xám trên vách đá Hoàng Liên, dùng chiêu này." Bà nói, giọng khàn đi.
 
 "Ta tưởng hắn chỉ rút kiếm rất nhanh. Ta đỡ được kiếm. Nhưng sau tai ta, có một chỗ tê dại suốt ba tháng. Ta không biết vì sao."
 
@@ -295,7 +275,7 @@ Bà đưa tay lên, chạm vào sau tai trái của mình. Mười năm. Ở đ�
 
 Rồi ngón tay bà dừng lại ở chiêu thứ ba.
 
-"Chiêu này, người áo xám chưa dùng." Bà nói, "Nếu dùng, ta đã chết trên vách đá."
+"Chiêu này, người áo xám chưa dùng. Nếu dùng, ta đã chết trên vách đá." Bà nói.
 
 Bà nhìn Diệp Thần.
 
@@ -311,7 +291,7 @@ Hàn Tố Vân cầm tờ giấy lên, gấp lại cẩn thận, như gấp mộ
 
 "Cung chủ không nợ vãn bối."
 
-"Ta nợ." Hàn Tố Vân nói, giọng không cho cãi, "Mười năm, ta chỉ có ba chiêu kiếm và một cái mũ lông thỏ. Bây giờ ta có thêm một tờ giấy."
+"Ta nợ, mười năm, ta chỉ có ba chiêu kiếm và một cái mũ lông thỏ. Bây giờ ta có thêm một tờ giấy." Hàn Tố Vân nói, giọng không cho cãi.
 
 "Một ngày nào đó, ta sẽ tìm được người áo xám ấy. Ta sẽ biết hắn dùng chiêu gì trước khi hắn dùng."
 
@@ -325,7 +305,7 @@ Rồi bà đi.
 
 ...
 
-Canh hai, tam thúc về từ Hình bộ.
+Canh hai, Diệp Hoành Cương về từ Hình bộ.
 
 Người không cởi giáp. Đứng ở hiên tiểu viện, nói ngắn gọn như mọi khi.
 
@@ -333,7 +313,7 @@ Người không cởi giáp. Đứng ở hiên tiểu viện, nói ngắn gọn 
 
 Diệp Thần ngẩng lên.
 
-"Ta tưởng hắn sẽ chết như Nguyễn Tử Hùng, ngực đau, máu đen." Tam thúc nói, "Nhưng không, hắn vẫn sống, vai trái vỡ nát, nằm trong ngục không rên một tiếng."
+"Ta tưởng hắn sẽ chết như Nguyễn Tử Hùng, ngực đau, máu đen. Nhưng không, hắn vẫn sống, vai trái vỡ nát, nằm trong ngục không rên một tiếng." Diệp Hoành Cương nói.
 
 Diệp Thần im lặng.
 
@@ -343,11 +323,11 @@ Lục Ẩn sống, vì con mẫu cổ đã chết.
 
 "Hắn có khai gì không?"
 
-"Có." Tam thúc nói, giọng trầm xuống, "Hắn khai một câu. Rồi không nói nữa."
+"Có, hắn khai một câu. Rồi không nói nữa." Diệp Hoành Cương nói, giọng trầm xuống.
 
 "Câu gì?"
 
-Tam thúc nhìn tiểu chất rất lâu.
+Diệp Hoành Cương nhìn tiểu chất rất lâu.
 
 "Hình bộ hỏi hắn vì sao đêm mưa tháng Năm, ám sát tam thiếu gia Diệp phủ. Một thằng bại tử say rượu, không có gì đáng giết."
 
@@ -365,13 +345,13 @@ Tiểu viện im phăng phắc.
 
 Diệp Thần đứng im. Người ở dưới ấy vẫn sống, vẫn giữ.
 
-"Đêm mưa ấy," Diệp Thần nói khẽ, "không phải để giết ta."
+"Đêm mưa ấy, không phải để giết ta." Diệp Thần nói khẽ.
 
 "Mà để giết phụ thân."
 
-Tam thúc không đáp. Người chỉ đứng đó, nắm chặt chuôi đao bên hông, các khớp ngón tay trắng bệch.
+Diệp Hoành Cương không đáp. Người chỉ đứng đó, nắm chặt chuôi đao bên hông, các khớp ngón tay trắng bệch.
 
-"Giết lòng người." Tam thúc nói, giọng khàn đặc, "Đại ca ở dưới ấy, giữ cái gì đó. Giữ vì Diệp gia. Giữ vì có người để trở về."
+"Giết lòng người, đại ca ở dưới ấy, giữ cái gì đó. Giữ vì Diệp gia. Giữ vì có người để trở về." Diệp Hoành Cương nói, giọng khàn đặc.
 
 "Chúng muốn đại ca biết, không còn ai để trở về."
 
@@ -391,11 +371,11 @@ Bằng cách giết đứa con út.
 
 "Chúng ta phải làm cho phụ thân biết điều ấy."
 
-Tam thúc nhìn hắn rất lâu.
+Diệp Hoành Cương nhìn hắn rất lâu.
 
 Rồi người gật đầu.
 
-"Ngày mai, đêm rằm, ngươi thắng Võ hội." Tam thúc nói, "Cả thiên hạ sẽ biết."
+"Ngày mai, đêm rằm, ngươi thắng Võ hội. Cả thiên hạ sẽ biết." Diệp Hoành Cương nói.
 
 "Có lẽ, người ở dưới ấy cũng biết."
 
@@ -409,19 +389,15 @@ Rồi khoác áo, trèo lên mái.
 
 Nữ nhân họ Nhậm ngồi trên mái ngói tiểu viện, áo xanh thẫm, cây đàn nhỏ đặt trên đùi.
 
-"Ngươi chưa chết." Nàng ta nói.
-
-"Chưa."
-
-"Ba phần độc, còn ở sau tai."
+"Ngươi chưa chết, nhưng ba phần độc vẫn còn ở sau tai." Nàng ta nói.
 
 "Ừ."
 
-"Ta không giải được ba phần ấy." Nàng ta nói, "Đó không phải độc của thế gian này."
+"Ta không giải được ba phần ấy. Đó không phải độc của thế gian này." Nàng ta nói.
 
 Diệp Thần quay sang nhìn nàng ta.
 
-"Ta không biết đó là gì." Nữ nhân họ Nhậm nói, mắt nhìn lên vầng trăng mười bốn đã gần tròn, "Nhật Nguyệt Thần Giáo biết hết các loại độc trong thiên hạ. Ba phần độc ấy, không có trong sách nào của Nhật Nguyệt."
+"Ta không biết đó là gì. Nhật Nguyệt Thần Giáo biết hết các loại độc trong thiên hạ. Ba phần độc ấy, không có trong sách nào của Nhật Nguyệt." Nữ nhân họ Nhậm nói, mắt nhìn lên vầng trăng mười bốn đã gần tròn.
 
 "Nó giống thứ độc trong người phụ thân ta."
 
@@ -431,7 +407,7 @@ Diệp Thần im lặng. Linh lực, người tu chân, thượng sư. Thứ đ�
 
 "Ngươi giải được không?" Nàng ta hỏi.
 
-"Giải được." Diệp Thần nói, "Không phải bây giờ. Cần thời gian."
+"Giải được, không phải bây giờ. Cần thời gian." Diệp Thần nói.
 
 "Bao lâu?"
 
@@ -439,7 +415,7 @@ Diệp Thần im lặng. Linh lực, người tu chân, thượng sư. Thứ đ�
 
 Nữ nhân họ Nhậm quay sang nhìn hắn.
 
-"Nếu ngươi giải được ba phần độc ấy." Nàng ta nói, giọng nhỏ, chậm, nhưng có gì đó khác hẳn mọi khi, "Ngươi có giải được độc trong người phụ thân ta không?"
+"Nếu ngươi giải được ba phần độc ấy. Ngươi có giải được độc trong người phụ thân ta không?" Nàng ta nói, giọng nhỏ, chậm, nhưng có gì đó khác hẳn mọi khi.
 
 Diệp Thần nhìn nàng ta.
 
@@ -449,13 +425,13 @@ Nàng ta im lặng rất lâu.
 
 Rồi nàng ta gảy một tiếng đàn. Một tiếng rất khẽ, rất trong, như giọt nước rơi xuống mặt hồ yên.
 
-"Ngày mai, đêm rằm, ta đến đòi nợ." Nàng ta nói, đứng dậy, ôm cây đàn, "Ngươi thắng Võ hội trước. Rồi mới trả nợ."
+"Ngày mai, đêm rằm, ta đến đòi nợ. Ngươi thắng Võ hội trước. Rồi mới trả nợ." Nàng ta nói, đứng dậy, ôm cây đàn.
 
 "Thua, thì không cần trả."
 
 "Vì sao?"
 
-"Vì thua, thì ngươi chết trên đài." Nàng ta nói, "Người chết, ta không đòi."
+"Vì thua, thì ngươi chết trên đài. Người chết, ta không đòi." Nàng ta nói.
 
 Rồi nàng ta nhảy xuống khỏi mái nhà.
 

@@ -47,7 +47,7 @@ Hai người, phụ vương và nữ nhi, đứng im rất lâu, nghe tiếng h�
 
 "Phụ vương biết?"
 
-"Hai mươi lăm năm trước, phụ vương ngồi trên khán đài, xem Diệp Hoành Viễn thắng Võ hội." Ông nói, "Trận cuối, hắn đánh với người của phủ ta. Hắn thắng. Ba nghìn lính Hắc Hổ đứng dưới đài hô như vậy."
+"Hai mươi lăm năm trước, phụ vương ngồi trên khán đài, xem Diệp Hoành Viễn thắng Võ hội. Trận cuối, hắn đánh với người của phủ ta. Hắn thắng. Ba nghìn lính Hắc Hổ đứng dưới đài hô như vậy." Ông nói.
 
 "Phụ vương ghen tị với hắn."
 
@@ -55,7 +55,7 @@ Hai người, phụ vương và nữ nhi, đứng im rất lâu, nghe tiếng h�
 
 Ông im lặng một lúc.
 
-"Hoành Viễn." Ông thì thào, như nói với một người không có ở đây, "Con trai ngươi chưa chết."
+"Hoành Viễn, con trai ngươi chưa chết." Ông thì thào, như nói với một người không có ở đây.
 
 Thanh Hòa quay lại nhìn phụ vương.
 
@@ -63,7 +63,7 @@ Thanh Hòa quay lại nhìn phụ vương.
 
 Không thành tiếng. Chỉ có nước mắt chảy dài trên khuôn mặt gầy rộc.
 
-"Thanh Hòa." Ông nói, giọng khàn đặc, "Ngày mai, phụ vương muốn viết một lá thư."
+"Thanh Hòa, ngày mai, phụ vương muốn viết một lá thư." Ông nói, giọng khàn đặc.
 
 "Thư gì ạ?"
 
@@ -83,7 +83,7 @@ Lê Văn Khiêm đặt lên quầy một tờ giấy cược năm đồng, một
 
 Chủ sòng nhìn tờ giấy, rồi nhìn thư sinh, mặt nhăn như khỉ ăn ớt. Lão lục lọi trong hòm, đếm ra năm trăm đồng, xếp thành năm cọc trên quầy.
 
-"Năm trăm đồng." Lão nói, giọng chua chát, "Ngươi là người thứ ba lấy tiền cửa này. Người thứ nhất họ Đỗ, một trăm lượng ăn một vạn. Người thứ hai họ Nhậm, một thỏi vàng, không đến lấy, nhắn là đem cho đồn Chèm."
+"Năm trăm đồng, ngươi là người thứ ba lấy tiền cửa này. Người thứ nhất họ Đỗ, một trăm lượng ăn một vạn. Người thứ hai họ Nhậm, một thỏi vàng, không đến lấy, nhắn là đem cho đồn Chèm." Lão nói, giọng chua chát.
 
 "Ngươi năm đồng."
 
@@ -99,7 +99,7 @@ Rồi y về nhà.
 
 Dưới gốc khế, mẫu thân y ngồi trên chiếc chõng tre, chống gậy, nghiêng tai về phía cổng.
 
-"Khiêm nhi? Về rồi à?"
+"Khiêm nhi về rồi à?"
 
 "Dạ, mẫu thân."
 
@@ -115,7 +115,7 @@ Viết xong, y đọc cho mẫu thân nghe.
 
 Bà lão ngồi nghe, rồi cười móm mém.
 
-"Hay. Hay lắm." Bà nói, "Khiêm nhi, đại phu trẻ ấy thắng chưa?"
+"Hay. Hay lắm, khiêm nhi, đại phu trẻ ấy thắng chưa?" Bà nói.
 
 "Thắng rồi, mẫu thân."
 
@@ -127,7 +127,7 @@ Lê Văn Khiêm im lặng một lúc.
 
 "Ừ?"
 
-"Đại phu ấy..." Y nói, giọng chậm lại, "Hai năm trước, là người đã giẫm gãy tay con."
+"Đại phu ấy... hai năm trước, là người đã giẫm gãy tay con." Y nói, giọng chậm lại.
 
 ...
 
@@ -139,7 +139,7 @@ Lê Văn Khiêm sững người.
 
 "Mẫu thân... biết?"
 
-"Già mù, chứ không điếc." Bà lão nói, "Hôm ấy, già nghe thấy tiếng con tát người ta. Nghe thấy tiếng người ta không tránh. Nghe thấy người ta nói 'đây là thứ duy nhất tiên sinh có thể đòi lại được'."
+"Già mù, chứ không điếc. Hôm ấy, già nghe thấy tiếng con tát người ta. Nghe thấy tiếng người ta không tránh. Nghe thấy người ta nói 'đây là thứ duy nhất tiên sinh có thể đòi lại được'." Bà lão nói.
 
 "Già nghĩ mãi. Kẻ nào đến nhà người ta chịu tát, mà nói được câu ấy."
 
@@ -153,7 +153,7 @@ Bà lão quay mặt về phía con trai, đôi mắt mờ đục như nhìn th�
 
 "Con chưa tha, mẫu thân."
 
-"Thì từ từ." Bà lão nói, rồi cười móm mém, "Già sống thêm được mấy năm nữa, nhờ thuốc của nó. Già chờ được."
+"Thì từ từ, già sống thêm được mấy năm nữa, nhờ thuốc của nó. Già chờ được." Bà lão nói, rồi cười móm mém.
 
 ...
 
@@ -177,7 +177,7 @@ Mộc Uyển Thanh đứng im, tay vẫn nắm dây cương.
 
 Hắn rút mũi tên ra, đưa cho nàng ta.
 
-"Tại hạ đã nói, về rồi trả." Hắn nói, "Tại hạ chưa về Đại Lý. Nhưng tại hạ không muốn đợi đến lúc về."
+"Tại hạ đã nói, về rồi trả. Tại hạ chưa về Đại Lý. Nhưng tại hạ không muốn đợi đến lúc về." Hắn nói.
 
 "Nàng hỏi đi."
 
@@ -217,7 +217,7 @@ Mai Văn Chính không ngẩng lên.
 
 Mai Văn Chính khâu thêm một mũi.
 
-"Không giận." Lão nói, "Phụ thân chỉ tiếc chiếc áo."
+"Không giận, phụ thân chỉ tiếc chiếc áo." Lão nói.
 
 "Áo này mẫu thân con mua cho con, năm con mười tám."
 
@@ -225,7 +225,7 @@ Mai Tuyết Yên khựng lại.
 
 Mai Văn Chính đặt kim chỉ xuống, ngẩng lên nhìn con gái.
 
-"Mẫu thân con mà còn sống." Lão nói, giọng khàn đi, "Chắc bà ấy sẽ nói, xé áo của mình quấn cho người ta, là đáng."
+"Mẫu thân con mà còn sống. Chắc bà ấy sẽ nói, xé áo của mình quấn cho người ta, là đáng." Lão nói, giọng khàn đi.
 
 "Phụ thân không biết có đáng không."
 
@@ -247,11 +247,7 @@ Nàng tháo hết những đường chỉ xiêu vẹo của phụ thân ra. Rồ
 
 Mai Văn Chính ngồi nhìn.
 
-"Cây đao ấy." Lão nói, nhìn cây đoản đao chữ "Viễn" giắt ở thắt lưng con gái, "Con vẫn giữ?"
-
-"Dạ."
-
-"Hắn đưa tay ra đòi. Con không trả."
+"Cây đao ấy." Lão nói, nhìn cây đoản đao chữ "Viễn" giắt ở thắt lưng con gái, "Con vẫn giữ? Hắn đưa tay ra đòi mà con không trả?"
 
 "Dạ."
 
@@ -265,7 +261,7 @@ Mai Văn Chính nhìn con gái rất lâu.
 
 Rồi lão Thái phó, ba mươi năm đứng thẳng lưng trước triều, bật cười.
 
-"Giữ thì giữ cho cẩn thận." Lão nói, đứng dậy, đi ra cửa, "Đao của Diệp Hoành Viễn đấy. Làm mất, Diệp Trấn Nam đến tận nhà đòi."
+"Giữ thì giữ cho cẩn thận. Đao của Diệp Hoành Viễn đấy. Làm mất, Diệp Trấn Nam đến tận nhà đòi." Lão nói, đứng dậy, đi ra cửa.
 
 ...
 
@@ -329,7 +325,7 @@ Lão Mặc cầm cây gậy lên, xoay qua xoay lại dưới ánh đèn, nhìn 
 
 Tiểu Đào và Trịnh Tam ngồi xổm bên cạnh, nhìn lão.
 
-"Lão Mặc." Tiểu Đào khẽ hỏi, "Sửa được không?"
+"Lão Mặc, sửa được không?" Tiểu Đào khẽ hỏi.
 
 Lão Mặc lắc đầu, rồi nhặt một cành củi viết lên nền đất:
 
@@ -371,7 +367,7 @@ Bên cạnh bà, một thiếu niên mười lăm tuổi đang ngồi gói kẹo
 
 Hứa Tôn ngẩng lên, nhìn về phía quán nước đầu làng, rồi gật đầu.
 
-"Dạ. Là huynh ấy."
+"Dạ, là huynh ấy."
 
 Lưu thị im lặng một lúc, rồi cúi xuống tiếp tục đan rổ.
 

@@ -41,7 +41,7 @@ Một khắc sau, nàng quay về tiểu viện, mặt mày tái mét, tay cầm
 
 "Ngươi lấy ở đâu?"
 
-"Trên bàn của Hứa gia gia." Tiểu Đào nói, giọng run run, "Nô tỳ vào, Hứa gia gia không có ở đó. Trên bàn có cuốn sổ kho để mở. Mảnh giấy này kẹp trong cuốn sổ, thò ra một nửa. Nô tỳ... nô tỳ thấy giấy có hoa sen, giống cái giấy thiếu gia hay soi dưới đèn, nên mới..."
+"Trên bàn của Hứa gia gia. Nô tỳ vào, Hứa gia gia không có ở đó. Trên bàn có cuốn sổ kho để mở. Mảnh giấy này kẹp trong cuốn sổ, thò ra một nửa. Nô tỳ... nô tỳ thấy giấy có hoa sen, giống cái giấy thiếu gia hay soi dưới đèn, nên mới..." Tiểu Đào nói, giọng run run.
 
 Diệp Thần cầm lấy mảnh giấy.
 
@@ -75,7 +75,7 @@ Tiểu Đào ngẩn ra.
 
 "Thiếu gia không giữ lại?"
 
-"Không giữ." Diệp Thần nói, "Hứa Trung để nó ở đó cho ta xem. Ta xem rồi. Bây giờ trả lại, để lão biết là ta đã xem."
+"Không giữ, hứa Trung để nó ở đó cho ta xem. Ta xem rồi. Bây giờ trả lại, để lão biết là ta đã xem." Diệp Thần nói.
 
 "Nhưng mà... sao lão phải làm thế? Lão muốn đưa thì đưa thẳng cho thiếu gia, cần gì phải..."
 
@@ -93,7 +93,7 @@ Diệp Thần im lặng.
 
 "Nô tỳ hỏi thật mà."
 
-"Ừ." Diệp Thần nói, "Có lẽ vậy."
+"Ừ, có lẽ vậy." Diệp Thần nói.
 
 Tiểu Đào cắn môi, không hỏi thêm. Nàng quay đi, chạy về phía kho.
 
@@ -163,15 +163,13 @@ Thư của Hàn Tố Vân rất ngắn.
 
 "Bảy thiếu nữ mất tích ở ngoại thành mấy tháng qua, Băng Tâm Cung đã tra được gia cảnh cả bảy. Tất cả đều sinh vào giờ Tý, đêm rằm. Bảy tháng khác nhau: tháng Chạp, tháng Giêng, rồi lần lượt đến tháng Sáu. Tháng Bảy còn thiếu."
 
-"Kẻ bắt cóc đang gom đủ bảy tháng âm. Không, có lẽ là tám. Hoặc mười hai. Ta chưa biết."
+"Kẻ bắt cóc đang gom đủ bảy tháng âm. Không, có lẽ là tám, hoặc mười hai. Ta chưa biết."
 
 "Tiểu tử, đêm rằm ngươi nói món đồ của Phật sống rời kinh thành đi về phía Tây Bắc. Người trên núi cần linh khí của địa mạch, cần thiếu nữ thể âm. Ta không biết họ cần để làm gì. Nhưng ta biết, thứ họ đang làm, chưa xong."
 
 Diệp Thần đọc xong, im lặng rất lâu.
 
-Bảy thiếu nữ. Bảy tháng. Từ tháng Chạp đến tháng Sáu.
-
-Tháng Bảy còn thiếu.
+Bảy thiếu nữ, bảy tháng, từ tháng Chạp đến tháng Sáu, còn thiếu tháng Bảy.
 
 "Diệp công tử?" Lục Ngọc Châu nuốt miếng bánh thứ ba, nhìn sắc mặt hắn, "Thư sư phụ viết gì vậy? Mặt huynh trắng bệch kìa."
 
@@ -191,7 +189,7 @@ Nàng chợt khựng lại, như vừa nhớ ra điều gì, rồi hạ giọng:
 
 "Sư tỷ sinh giờ nào?"
 
-"Giờ Tý." Lục Ngọc Châu đáp ngay, không nghĩ ngợi, "Đêm rằm tháng Bảy. Sư phụ nói, giờ Tý là giờ âm nhất trong ngày, rằm là đêm âm nhất trong tháng, tháng Bảy là tháng cô hồn, âm khí nặng nhất trong năm. Ba cái âm nhất chồng lên nhau, trăm năm mới có một người. Cho nên sư tỷ mới hợp với Băng Tâm Cung như vậy."
+"Giờ Tý, đêm rằm tháng Bảy. Sư phụ nói, giờ Tý là giờ âm nhất trong ngày, rằm là đêm âm nhất trong tháng, tháng Bảy là tháng cô hồn, âm khí nặng nhất trong năm. Ba cái âm nhất chồng lên nhau, trăm năm mới có một người. Cho nên sư tỷ mới hợp với Băng Tâm Cung như vậy." Lục Ngọc Châu đáp ngay, không nghĩ ngợi.
 
 "Năm nào sinh nhật sư tỷ, sư phụ cũng làm một bát chè..."
 
@@ -207,15 +205,11 @@ Diệp Thần đặt chén trà xuống.
 
 Hắn nhớ ra một chuyện.
 
-Hai tháng trước, trong thư phòng của gia gia, Mai Văn Chính đã đưa ra một bức thư uy hiếp. Viết trên giấy hoa sen. Bức thư ấy nói: nếu Thái phó không dâng sớ hặc tội Diệp gia, thì thiên kim của Thái phó sẽ là "người thứ tám".
+Hai tháng trước, trong thư phòng của Diệp Trấn Nam, Mai Văn Chính đã đưa ra một bức thư uy hiếp. Viết trên giấy hoa sen. Bức thư ấy nói: nếu Thái phó không dâng sớ hặc tội Diệp gia, thì thiên kim của Thái phó sẽ là "người thứ tám".
 
 Đêm ấy, hắn đã nghĩ, đó chỉ là một lời dọa. Kẻ đứng sau dùng bảy thiếu nữ mất tích để dọa Mai Văn Chính, rằng con gái ông cũng có thể biến mất như vậy.
 
-Bây giờ hắn mới hiểu.
-
-Đó không phải lời dọa.
-
-Đó là sự thật được viết ra trước.
+Bây giờ hắn mới hiểu đó không phải lời dọa, mà là sự thật được viết ra trước.
 
 Bảy thiếu nữ, bảy tháng, từ tháng Chạp đến tháng Sáu. Tháng Bảy còn thiếu. Và người sinh vào giờ Tý, đêm rằm tháng Bảy, "ba cái âm nhất chồng lên nhau, trăm năm mới có một người", đang đứng dưới mái hiên một tiệm vải ở đầu ngõ, giả vờ ngắm lụa.
 
@@ -245,7 +239,7 @@ Miếng bánh đậu xanh trong tay nàng rơi xuống bàn.
 
 "Sư tỷ..."
 
-"Đừng nói với sư tỷ cô nương." Diệp Thần nói nhanh, "Chưa phải lúc. Để Cung chủ quyết định."
+"Đừng nói với sư tỷ cô nương. Chưa phải lúc. Để Cung chủ quyết định." Diệp Thần nói nhanh.
 
 Lục Ngọc Châu cắn môi, gật đầu. Đôi mắt to tròn của nàng đã đỏ hoe.
 
@@ -289,7 +283,7 @@ Thiếp làm bằng giấy hoa văn chìm, hình sen chín cánh. Không phải 
 
 Diệp Thần đọc xong, đặt tấm thiếp xuống.
 
-"Không chỉ phụ thân ta." Đỗ Thiếu Khang nói, giọng trầm xuống, "Ta đã cho người hỏi. Cả triều văn võ, từ tứ phẩm trở lên, ai cũng nhận được. Thái phó Mai Văn Chính cũng nhận được."
+"Không chỉ phụ thân ta. Ta đã cho người hỏi. Cả triều văn võ, từ tứ phẩm trở lên, ai cũng nhận được. Thái phó Mai Văn Chính cũng nhận được." Đỗ Thiếu Khang nói, giọng trầm xuống.
 
 "Người ta nói, Thái phó là người mộ Phật. Từ khi phu nhân mất, năm nào cũng đi lễ Liên Hoa tự. Năm nay chắc chắn sẽ đi."
 
@@ -331,7 +325,7 @@ Và người bị nhắm đến, là nữ tử đã đá gãy hai cái răng c�
 
 Diệp Thần nhắm mắt lại.
 
-Ở Vạn Tinh Hải, hai trăm năm, Giang Tiểu Hà đã học được một điều: khi kẻ địch mạnh hơn mình quá nhiều, đừng đánh. Chạy. Trốn. Đợi đến khi đủ mạnh rồi quay lại.
+Ở Vạn Tinh Hải, hai trăm năm, Giang Tiểu Hà đã học được một điều: khi kẻ địch mạnh hơn mình quá nhiều, đừng đánh, hãy chạy, trốn, đợi đến khi đủ mạnh rồi quay lại.
 
 Hắn có thể làm vậy. Hắn có thể nói với Mai Văn Chính: đừng đi lễ. Có thể nói với Hàn Tố Vân: đưa Mai Tuyết Yên về Hoàng Liên Sơn. Có thể ngồi yên dưới đáy giếng này, tu luyện, chờ đợi.
 
@@ -349,23 +343,23 @@ Rồi hắn đứng dậy, giật dây ba lần.
 
 Không phải hai lần, nghĩa là "kéo ta lên".
 
-Ba lần. Nghĩa là "có chuyện".
+Ba lần nghĩa là "có chuyện".
 
-Trên miệng giếng, nhị ca và Lão Mặc đồng thời đứng bật dậy.
+Trên miệng giếng, Diệp Thần Phong và Lão Mặc đồng thời đứng bật dậy.
 
 ...
 
 Nửa canh giờ sau, trong thư phòng của Diệp Trấn Nam, đèn được thắp lên.
 
-Gia gia ngồi sau bàn, áo khoác vội trên vai. Tam thúc đứng bên trái, nhị ca đứng bên phải. Lão Mặc đứng ở góc phòng, cánh tay phải đã tháo băng.
+Diệp Trấn Nam ngồi sau bàn, áo khoác vội trên vai. Diệp Hoành Cương đứng bên trái, Diệp Thần Phong đứng bên phải. Lão Mặc đứng ở góc phòng, cánh tay phải đã tháo băng.
 
 Diệp Thần đứng giữa phòng, đặt lên bàn ba thứ: mảnh giấy hoa sen chép lại từ trí nhớ, bức thư của Hàn Tố Vân, và tấm thiếp đỏ của Liên Hoa tự.
 
-"Gia gia." Hắn nói, "Có chuyện. Tôn nhi không tự gánh."
+"Gia gia, có chuyện. Tôn nhi không tự gánh." Hắn nói.
 
-Diệp Trấn Nam nhìn ba thứ trên bàn, rồi ngẩng lên nhìn tôn nhi.
+Diệp Trấn Nam nhìn ba thứ trên bàn, rồi ngẩng lên nhìn Diệp Thần.
 
-Lão không hỏi gì. Chỉ nói một chữ:
+Lão không hỏi gì, chỉ nói một chữ:
 
 "Kể."
 

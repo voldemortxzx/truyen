@@ -7,7 +7,7 @@ Diệp Thần cởi áo ngoài, chỉ mặc một chiếc quần vải, ngồi x
 
 Lão Mặc đứng cách hắn ba bước, hai tay buông thõng, không cử động.
 
-"Lão Mặc." Diệp Thần nói, "Thức thứ tám, khác với thức thứ bảy."
+"Lão Mặc, thức thứ tám, khác với thức thứ bảy." Diệp Thần nói.
 
 Lão Mặc gật đầu, chờ hắn nói tiếp.
 
@@ -203,7 +203,7 @@ Lão Mặc đứng bên cạnh, nghe thấy câu ấy, ánh mắt khẽ lóe lê
 
 Diệp Thần bật cười.
 
-"Được rồi, được rồi. Về thôi. Mưa to rồi."
+"Được rồi, được rồi, về thôi, mưa to rồi."
 
 ...
 
@@ -227,7 +227,7 @@ Hắn nhẩm tính. Đêm hắn uống phần đan cuối cùng của viên Tẩ
 
 Còn hai ngày nữa, là mùng một.
 
-"Lão Mặc." Hắn quay sang, giọng nói rất khẽ giữa tiếng mưa, "Đêm mùng một, lão có thể dụ lão ấy ra khỏi từ đường không? Chỉ cần nửa canh giờ."
+"Lão Mặc, đêm mùng một, lão có thể dụ lão ấy ra khỏi từ đường không? Chỉ cần nửa canh giờ." Hắn quay sang, giọng nói rất khẽ giữa tiếng mưa.
 
 Lão Mặc nhìn hắn, như muốn hỏi: thiếu gia muốn làm gì?
 
@@ -287,7 +287,7 @@ Khai mở linh căn.
 
 ...
 
-Buổi sáng hôm ấy, khi hắn ra giáo trường xem tam thúc luyện thương như mọi ngày, Diệp Hoành Cương luyện xong một lượt, cắm thương xuống đất, rồi đột nhiên quay sang nhìn hắn.
+Buổi sáng hôm ấy, khi hắn ra giáo trường xem Diệp Hoành Cương luyện thương như mọi ngày, y luyện xong một lượt, cắm thương xuống đất, rồi đột nhiên quay sang nhìn hắn.
 
 Nhìn rất lâu.
 
@@ -303,7 +303,7 @@ Diệp Hoành Cương nheo mắt, lại đá thêm một cú nữa, lần này n
 
 Diệp Thần lùi lại nửa bước, rồi đứng vững.
 
-Tam thúc thu chân về, đứng im, nhìn hắn.
+Diệp Hoành Cương thu chân về, đứng im, nhìn hắn.
 
 "Mấy ngày nay ngươi luyện gì?"
 
@@ -315,11 +315,11 @@ Diệp Thần cười, không trả lời.
 
 Diệp Hoành Cương nhìn hắn rất lâu, rồi quay đi, nhổ cây thương lên, vác lên vai.
 
-"Xương cốt cứng như lính già mười năm." Ông nói, không quay đầu lại, "Ai đánh ngươi, thì người đó biết đánh."
+"Xương cốt cứng như lính già mười năm. Ai đánh ngươi, thì người đó biết đánh." Ông nói, không quay đầu lại.
 
 Nói xong, ông đi thẳng.
 
-Diệp Thần đứng ở giữa giáo trường, nhìn theo bóng lưng tam thúc, khóe miệng khẽ cong lên.
+Diệp Thần đứng ở giữa giáo trường, nhìn theo bóng lưng Diệp Hoành Cương, khóe miệng khẽ cong lên.
 
 ...
 
@@ -335,7 +335,7 @@ Tiểu Đào nhìn đống đồ ấy, mặt mũi lo lắng:
 
 "Giếng gì ạ?"
 
-"Một cái giếng rất cũ." Diệp Thần cười, "Trong ấy có thể có thứ tổ tiên Diệp gia để lại."
+"Một cái giếng rất cũ. Trong ấy có thể có thứ tổ tiên Diệp gia để lại." Diệp Thần cười.
 
 Tiểu Đào chớp chớp mắt, rồi bỗng nhiên tái mặt:
 
@@ -349,4 +349,4 @@ Diệp Thần khựng lại.
 
 Diệp Thần im lặng một lúc lâu. Mười năm nay, cứ mùng một và rằm, lại có tiếng người khóc.
 
-"Tiểu Đào." Hắn nói khẽ, "Đó không phải là ma đâu."
+"Tiểu Đào, đó không phải là ma đâu." Hắn nói khẽ.
