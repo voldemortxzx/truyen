@@ -37,7 +37,6 @@
   { "id": 40, "title": "Bạn vợ", "folder": "ban-vo", "isAdmin": true },
   { "id": 41, "title": "Cô gia sư dạy tiếng nhật", "folder": "co-gia-su-day-tieng-nhat", "isAdmin": true },
   { "id": 42, "title": "Tân tiếu ngạo giang hồ", "folder": "tan-tieu-ngao-giang-ho", "isAdmin": true },
-  { "id": 43, "title": "Cô vợ hư hỏng", "folder": "co-vo-hu-hong", "isAdmin": true },
   { "id": 44, "title": "Con vợ lăng loàn đĩ thõa", "folder": "con-vo-lang-loan-di-thoa", "isAdmin": true },
   { "id": 46, "title": "Cô vợ hư hỏng", "folder": "co-vo-hu-hong", "isAdmin": true },
   { "id": 48, "title": "Tuyết dung", "folder": "tuyet-dung", "isAdmin": true },
@@ -54,5 +53,12 @@
   { "id": 63, "title": "Chiều vợ dâm", "folder": "chieu-vo-dam", "isAdmin": true },
   { "id": 64, "title": "Vợ là giáo viên", "folder": "vo-la-giao-vien", "isAdmin": true },
   { "id": 65, "title": "Đưa vợ đi beer club", "folder": "dua-vo-di-beer-club", "isAdmin": true },
-  { "id": 66, "title": "Diệp Thần Truyện", "folder": "diep-than-truyen" }
+  { "id": 66, "title": "Diệp Thần Truyện", "folder": "diep-than-truyen" },
+  { "id": 67, "title": "Sự sa ngã của cô nhân viên văn phòng (NTR)", "folder": "su-sa-nga-cua-co-nhan-vien-van-phong", "isAdmin": true },
+  { "id": 68, "title": "Bí Mật Của Vợ Tôi (cheating...)", "folder": "bi-mat-cua-vo-toi", "isAdmin": true },
+  { "id": 69, "title": "ƯƠM MẦM DỤC VỌNG (CUCKOLD, CHEATING,...)", "folder": "uom-mam-duc-vong", "isAdmin": true },
+  { "id": 70, "title": "CHO VỢ NGOẠI TÌNH", "folder": "cho-vo-ngoai-tinh", "isAdmin": true },
+  { "id": 71, "title": "ĐỔI VỢ CHO NHAU (Cuckold, NTR, Cheating...)", "folder": "doi-vo-cho-nhau", "isAdmin": true },
+  { "id": 72, "title": "Chuyện Đời Tôi (Cuckold, NTR, Cheating...)", "folder": "chuyen-doi-toi", "isAdmin": true },
+  { "id": 73, "title": "Bản Năng", "folder": "ban-nang", "isAdmin": true }
 ]
