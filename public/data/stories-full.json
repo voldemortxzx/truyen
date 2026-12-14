@@ -23486,6 +23486,116 @@
         "id": 328,
         "title": "Chương 328: Qua khúc sông",
         "file": "chuong-328.txt"
+      },
+      {
+        "id": 329,
+        "title": "Chương 329: Hơi thở không đóng sương",
+        "file": "chuong-329.txt"
+      },
+      {
+        "id": 330,
+        "title": "Chương 330: Ba con số chữ người khác",
+        "file": "chuong-330.txt"
+      },
+      {
+        "id": 331,
+        "title": "Chương 331: Người không được học bắn",
+        "file": "chuong-331.txt"
+      },
+      {
+        "id": 332,
+        "title": "Chương 332: Tuyết tan trên vai",
+        "file": "chuong-332.txt"
+      },
+      {
+        "id": 333,
+        "title": "Chương 333: Bên trái, bên phải, phía sau",
+        "file": "chuong-333.txt"
+      },
+      {
+        "id": 334,
+        "title": "Chương 334: Ba ngày ba đêm",
+        "file": "chuong-334.txt"
+      },
+      {
+        "id": 335,
+        "title": "Chương 335: Người phụ thân nằm đợi",
+        "file": "chuong-335.txt"
+      },
+      {
+        "id": 336,
+        "title": "Chương 336: Ba đời người núi tuyết",
+        "file": "chuong-336.txt"
+      },
+      {
+        "id": 337,
+        "title": "Chương 337: Một ngày lò sưởi không có lửa",
+        "file": "chuong-337.txt"
+      },
+      {
+        "id": 338,
+        "title": "Chương 338: Chiếc lược đủ răng",
+        "file": "chuong-338.txt"
+      },
+      {
+        "id": 339,
+        "title": "Chương 339: Sư tử đá cầu Lư Câu",
+        "file": "chuong-339.txt"
+      },
+      {
+        "id": 340,
+        "title": "Chương 340: Trà Long Tỉnh, nước hồ Tây",
+        "file": "chuong-340.txt"
+      },
+      {
+        "id": 341,
+        "title": "Chương 341: Con sư tử nhỏ dưới chân con to",
+        "file": "chuong-341.txt"
+      },
+      {
+        "id": 342,
+        "title": "Chương 342: Ba bước đến cửa sổ",
+        "file": "chuong-342.txt"
+      },
+      {
+        "id": 343,
+        "title": "Chương 343: Nét ngang cuối hất lên",
+        "file": "chuong-343.txt"
+      },
+      {
+        "id": 344,
+        "title": "Chương 344: Ấm trà thứ nhất",
+        "file": "chuong-344.txt"
+      },
+      {
+        "id": 345,
+        "title": "Chương 345: Sợi dẫn trong ngón tay cầm bút",
+        "file": "chuong-345.txt"
+      },
+      {
+        "id": 346,
+        "title": "Chương 346: Chữ thẳng",
+        "file": "chuong-346.txt"
+      },
+      {
+        "id": 347,
+        "title": "Chương 347: Nốt đến muộn",
+        "file": "chuong-347.txt"
+      },
+      {
+        "id": 348,
+        "title": "Chương 348: Nhà có người về",
+        "file": "chuong-348.txt"
+      },
+      {
+        "id": 349,
+        "title": "Chương 349: Chữ để dành",
+        "file": "chuong-349.txt"
+      },
+      {
+        "id": 350,
+        "title": "Chương 350: Đại kết cục – Không có ngày nào không cần",
+        "file": "chuong-350.txt"
       }
     ]
   },
@@ -24142,6 +24252,108 @@
         "id": 26,
         "title": "Chương 26",
         "file": "chuong-26.txt"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "title": "Người Đến Sau",
+    "folder": "nguoi-den-sau",
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Chương 1: Chỗ trống bên cạnh",
+        "file": "chuong-1.txt"
+      },
+      {
+        "id": 2,
+        "title": "Chương 2: Số điện thoại phụ huynh",
+        "file": "chuong-2.txt"
+      },
+      {
+        "id": 3,
+        "title": "Chương 3: Bãi đất sau trường",
+        "file": "chuong-3.txt"
+      },
+      {
+        "id": 4,
+        "title": "Chương 4: Tờ giấy gấp tư",
+        "file": "chuong-4.txt"
+      },
+      {
+        "id": 5,
+        "title": "Chương 5: Dưới cột cờ",
+        "file": "chuong-5.txt"
+      },
+      {
+        "id": 6,
+        "title": "Chương 6: Cũng thường thôi",
+        "file": "chuong-6.txt"
+      },
+      {
+        "id": 7,
+        "title": "Chương 7: Cây xà một mét",
+        "file": "chuong-7.txt"
+      },
+      {
+        "id": 8,
+        "title": "Chương 8: Câu thứ mười hai",
+        "file": "chuong-8.txt"
+      },
+      {
+        "id": 9,
+        "title": "Chương 9: Sáu trăm nghìn",
+        "file": "chuong-9.txt"
+      },
+      {
+        "id": 10,
+        "title": "Chương 10: Sô cô la đen",
+        "file": "chuong-10.txt"
+      },
+      {
+        "id": 11,
+        "title": "Chương 11: Tờ giấy quỳ mất màu",
+        "file": "chuong-11.txt"
+      },
+      {
+        "id": 12,
+        "title": "Chương 12: Cuốn sổ bìa đen",
+        "file": "chuong-12.txt"
+      },
+      {
+        "id": 13,
+        "title": "Chương 13: Cái ghế trống ở buổi họp phụ huynh",
+        "file": "chuong-13.txt"
+      },
+      {
+        "id": 14,
+        "title": "Chương 14: Mười sáu tuổi",
+        "file": "chuong-14.txt"
+      },
+      {
+        "id": 15,
+        "title": "Chương 15: Hai giờ sáng",
+        "file": "chuong-15.txt"
+      },
+      {
+        "id": 16,
+        "title": "Chương 16: Trên cầu vượt",
+        "file": "chuong-16.txt"
+      },
+      {
+        "id": 17,
+        "title": "Chương 17: Những trang sổ bìa da",
+        "file": "chuong-17.txt"
+      },
+      {
+        "id": 18,
+        "title": "Chương 18: Từ phía sau",
+        "file": "chuong-18.txt"
+      },
+      {
+        "id": 19,
+        "title": "Chương 19: Chuyến bay đi Melbourne",
+        "file": "chuong-19.txt"
       }
     ]
   },
