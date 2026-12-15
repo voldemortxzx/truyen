@@ -49,6 +49,16 @@ Nguồn gốc: dàn ý của user ở `cap-3.txt` + các chỉnh sửa user ch�
 - **Uyên:** nhà giàu, học kém, ăn chơi. Lúc đầu chê Giang là "dân tộc", "người Bắc". Sau thấy hắn được theo đuổi nhiều nên đổi sang hâm mộ, nhưng bị bỏ lơ. Về sau yêu Bình (chỉ viết trong các cảnh cả nhóm).
 - **Bình:** tự xưng trùm lớp, học kém, thu tiền bảo kê bạn trong lớp. Được Giang cứu trong trận đánh với khối 11, từ đó theo hắn làm "đàn em" và vào nhóm.
 
+- **Ngọc Bích** (A3, hát hay, bàn đầu dãy cửa sổ): từ ch26 nhờ Huy quay phim hát đăng Góc nhạc; Huy–Bích chớm thích.
+- **Thùy** (thủ quỹ 12A3, nhỏ con, kính cận, cầm sổ thu quỹ, phạt đi trễ 5 nghìn): từ ch28 đi ăn kem Bạch Đằng với Tiến.
+- **Bình–Uyên** (từ ch28): xưng **anh – em** (Uyên nhõng nhẽo). **Tiến–Thùy** (từ ch31): vẫn mày–tao kiểu cãi nhau, tình cảm qua sổ quỹ/sổ phạt.
+- **Huy–Bích** (từ ch32): xưng tên "Huy – Bích".
+- **Thầy Lộc** (Tin học) và **cô Ngân** (bí thư Đoàn trường): nhận bàn giao diễn đàn ch33. **Bé Mây**: con gái cô Dung, sinh 10/5/2011. **Tuấn Anh**: em họ Hiền (con dì Út), thi Cơ khí ĐH Công nghiệp 2011.
+- **Giang–Hiền sau chia tay** (ch34): Giang "tớ – Hiền", Hiền "Hiền – Giang"; bạn bè, đã khép.
+- **Ba Thanh** (ch30): cao gầy, da sạm, tóc bạc hai bên thái dương, hút thuốc, giọng khàn; làm cầu đường ngoài Bắc, 3–4 tháng về một lần; ít nói, hỏi ngắn và thẳng; vẫn gọi ông ngoại là "ba"; về SG ngủ nhờ nhà chị ruột ở Gò Vấp. Xưng "chú – cháu" với Giang. Mua hộp màu nước 12 màu rẻ tiền, biết mình mua sai.
+- **Mẹ và chị gái Giang** (ch30): chị mở diễn đàn cho mẹ nghe nhạc Giang, giấu bố.
+- **Ngọc Trâm** (A7): sau ch24 đàng hoàng — status chúc mừng ch28; Thanh giữ lại trong bạn bè Facebook của Giang.
+
 ## Thầy cô
 - **Cô Dung:** dạy tiếng Anh, chủ nhiệm A3 ba năm. Trẻ, xinh. Nghiêm nhưng biết đùa.
 - **Thầy Tuấn:** dạy Toán, nghiêm khắc, hay mắng Giang vì không thuộc định lý. Thấy hắn giỏi thì đổi thái độ, thường gọi lên bảng chữa bài cho cả lớp. Câu cửa miệng: "Em đứng lên cho tôi."

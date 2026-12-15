@@ -37,7 +37,7 @@ Góc nhìn: phần đầu chủ yếu qua Giang và Hiền, từ năm 11 trở �
   - Ý 21–22: Thanh để lại bình luận đầu tiên bằng nick but_chi_xam dưới một bài thất tình, trước đêm say.
   - Ý 26 (công khai với Thanh): bài hát đầu tiên "Cho người vẽ váy" — cả trường biết but_chi_xam là ai.
   - Ý 28b: chuyển giao diễn đàn cho nhà trường khi ra trường.
-- Đã dùng: ch15 (làm diễn đàn, ra mắt, khung chat đời sống, cô Dung chấp thuận, but_chi_xam), ch17 ("Cho người chấm điểm"), ch18 (thầy cô + Bài toán của tuần; Thanh nghe nhạc), ch19 ("Ngày mai em đi"), ch20 (giờ đăng bài 3g sáng, Huy chép giờ; Hiền nghe từ Melbourne), ch21 (bình luận đầu tiên của but_chi_xam), ch22 (Giang xem 43 bức của but_chi_xam), ch24 (Thanh xóa hết 43 bức; Giang không khôi phục). Còn: Uyên nghe lại bài cũ; ý 26 "Cho người vẽ váy"; 28b chuyển giao.
+- Đã dùng: ch15 (làm diễn đàn, ra mắt, khung chat đời sống, cô Dung chấp thuận, but_chi_xam), ch17 ("Cho người chấm điểm"), ch18 (thầy cô + Bài toán của tuần; Thanh nghe nhạc), ch19 ("Ngày mai em đi"), ch20 (giờ đăng bài 3g sáng, Huy chép giờ; Hiền nghe từ Melbourne), ch21 (bình luận đầu tiên của but_chi_xam), ch22 (Giang xem 43 bức của but_chi_xam), ch24 (Thanh xóa hết 43 bức; Giang không khôi phục). ch28 ("Ba đường chỉ xanh" — "Cho người vẽ váy", chủ đề truy tìm, thầy Tuấn bình luận). ch32 (Bích "Cho người cầm máy quay"), ch33 (**BÀN GIAO XONG**: phong bì mật khẩu cô Dung giữ, Lãng tử Pleiku chỉ đọc, Hiền giữ quyền điều hành Tủ tài liệu). Còn: Uyên nghe lại bài cũ (có thể bỏ vì Uyên–Bình đã thành); Bích hát ở Góc nhạc; 28b chuyển giao.
 
 ## Phần 3: Lớp 12 (hè 2010–7/2011)
 20. Giang suy sụp: tránh nhóm bạn, vùi vào máy tính, game, bia rượu.
