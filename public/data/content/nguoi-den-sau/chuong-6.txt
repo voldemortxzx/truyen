@@ -58,7 +58,7 @@ Hắn có cái nick Yahoo này từ năm lớp tám, chủ yếu để nói chuy
 
 Lúc hắn ghi nick của mình vào tờ giấy của Hiền, cô đã đọc to cái tên ấy lên, giọng như không tin vào mắt mình.
 
-"Lãng tử Pleiku? Trời ơi, mày tự đặt cái nick này hả?"
+"Lãng tử Pleiku? Trời ơi, bạn tự đặt cái nick này hả?"
 
 "Năm lớp tám tao đặt đấy, giờ lười đổi. Thế nick mày là gì?" Hắn nói.
 
@@ -74,11 +74,11 @@ lang_tu_pleiku: Ban cán sự lớp làm việc đến tận nửa đêm giao th
 
 Đèn bên kia vẫn xanh, và phải gần một phút sau, ở dưới khung chat mới hiện lên dòng chữ nhỏ quen thuộc, báo rằng người bên kia đang gõ phím. Dòng chữ ấy hiện lên, biến mất, rồi lại hiện lên.
 
-meo_con_ngu_nuong: Chúc xong cả lớp thì thôi chứ. Mà sao giờ này mày còn thức?
+meo_con_ngu_nuong: Chúc xong cả lớp thì thôi chứ. Mà sao giờ này bạn còn thức?
 
 lang_tu_pleiku: Tao vừa đi xem pháo hoa ở Bạch Đằng về. Còn mày, con mèo ngủ nướng mà giờ này chưa ngủ à?
 
-meo_con_ngu_nuong: Tui đang canh nồi bánh tét giùm mẹ tui. Mà mày đi với ai vậy?
+meo_con_ngu_nuong: Tui đang canh nồi bánh tét giùm mẹ tui. Mà bạn đi với ai vậy?
 
 Giang nhìn câu hỏi ấy. Hắn có thể nói dối, có thể bảo hắn đi với cả nhà, với Huy, với Tiến, với một cô nào đó, và Hiền sẽ không bao giờ biết. Nhưng một giờ sáng mùng một, ngồi trong căn nhà vắng, hắn thấy mình không muốn tốn công nói dối với một người đang canh nồi bánh tét.
 
@@ -86,13 +86,13 @@ lang_tu_pleiku: Đi một mình. Tết mà đi một mình thì dễ kiếm ch�
 
 Bên kia im lặng lâu hơn. Dòng chữ báo đang gõ phím hiện lên rồi tắt, hiện lên rồi tắt, đến ba lần.
 
-meo_con_ngu_nuong: Mày không về Gia Lai hả?
+meo_con_ngu_nuong: Bạn không về Gia Lai hả?
 
 lang_tu_pleiku: Năm nay tao ăn Tết Sài Gòn cho biết. Mà nói thật, Tết Sài Gòn vui hơn tao nghĩ. Đường vắng, chạy xe sướng lắm, không có ai bắt tao chép bài.
 
 meo_con_ngu_nuong: =))
 
-meo_con_ngu_nuong: Mày ăn bánh tét chưa?
+meo_con_ngu_nuong: Bạn ăn bánh tét chưa?
 
 lang_tu_pleiku: Bà chủ nhà để lại cho tao một đòn, tao chưa biết cắt kiểu gì. Ở ngoài Bắc người ta ăn bánh chưng.
 
@@ -108,7 +108,7 @@ Họ nói chuyện thêm chừng nửa tiếng. Hiền kể nhà cô năm nào c
 
 Gần hai giờ sáng, cô gõ.
 
-meo_con_ngu_nuong: Mày ước gì lúc giao thừa vậy?
+meo_con_ngu_nuong: Bạn ước gì lúc giao thừa vậy?
 
 lang_tu_pleiku: Tao ước năm nay thầy Lộc quên thu tập. Còn mày?
 
@@ -166,7 +166,7 @@ Rồi cô dắt em trai đi tiếp, đi về phía bên kia đường, nơi đô
 
 ...
 
-"Bạn đó là ai vậy Giang? Lớp phó lớp mày hả? Nhìn dữ dằn ghê." Duyên hỏi, kéo kéo tay áo hắn.
+"Bạn đó là ai vậy Giang? Lớp phó lớp bạn hả? Nhìn dữ dằn ghê." Duyên hỏi, kéo kéo tay áo hắn.
 
 "Ừ, lớp phó học tập. Mày muốn chụp hình chỗ con trâu bằng hoa không, đằng kia có chỗ trống kìa." Giang nói.
 
@@ -174,7 +174,7 @@ Duyên vui vẻ kéo hắn đi. Hắn đứng cạnh con trâu bằng hoa cúc v
 
 Duyên nói cô vui lắm. Hắn tin là cô vui thật.
 
-Về đến nhà, hắn bật máy, mở Yahoo. Cái nick "meo_con_ngu_nuong" đang sáng, nhưng không phải màu xanh. Nó đang để chế độ bận, và dòng trạng thái bên cạnh, cái dòng mà người ta hay để một câu hát hay một câu nói bâng quơ cho bạn bè đọc, chiều hôm qua còn là "Tết ơi mau tới đi", bây giờ đã đổi thành bốn chữ.
+Về đến nhà, hắn bật máy tính lên và mở Yahoo. Cái nick "meo_con_ngu_nuong" đang sáng, nhưng không phải màu xanh. Nó đang để chế độ bận, và dòng trạng thái bên cạnh, cái dòng mà người ta hay để một câu hát hay một câu nói bâng quơ cho bạn bè đọc, chiều hôm qua còn là "Tết ơi mau tới đi", bây giờ đã đổi thành bốn chữ.
 
 Cũng thường thôi.
 

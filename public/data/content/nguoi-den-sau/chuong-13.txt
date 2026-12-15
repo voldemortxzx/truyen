@@ -64,7 +64,7 @@ Cô bấm lúc mười giờ rưỡi đêm, khi ba mẹ đã đi ngủ, khi th�
 
 Giọng hắn trong tai nghe nghe lạ lắm. Gần hơn, trầm hơn, như hắn đang nói ngay sát tai cô. Hiền nằm trong chăn, thấy tim mình đập như trống trường.
 
-"Mày nói nhỏ thôi, nhà tui ngủ hết rồi. Mày hứa kèm tui Speaking mà, giờ tui cần mày kèm nè." Cô thì thầm.
+"Bạn nói nhỏ thôi, nhà tui ngủ hết rồi. Bạn hứa kèm tui Speaking mà, giờ tui cần bạn kèm nè." Cô thì thầm.
 
 "Thế lớp phó cứ nói đi, tao nghe."
 
@@ -92,7 +92,7 @@ Không phải học Toán. Toán thì hắn không cần học. Hắn học Sử
 
 "Năm 938, Ngô Quyền đánh quân Nam Hán trên sông Bạch Đằng. Lớp phó, sao cái gì cũng Bạch Đằng thế? Đánh nhau xong lại ra Bạch Đằng xem pháo hoa à?" Hắn đọc, lần thứ năm.
 
-"Mày học cho đàng hoàng đi. Ba lần trên sông Bạch Đằng, năm 938, năm 981, năm 1288, mày nhớ cho tui, ba con số thôi mà." Hiền nói, gõ cây bút vào đầu hắn.
+"Bạn học cho đàng hoàng đi. Ba lần trên sông Bạch Đằng, năm 938, năm 981, năm 1288, bạn nhớ cho tui, ba con số thôi mà." Hiền nói, gõ cây bút vào đầu hắn.
 
 Thanh ngồi bên cạnh, vẽ một cái váy vào lề tập Văn, nghe đến đó thì bật cười. Uyên thì ngủ gục trên đống đề cương. Bình đứng cách cái bàn đá mười bước, như mọi khi, tay cầm ly nước mía, giả vờ nhìn sân trường mà thật ra là nhìn Uyên.
 
@@ -150,19 +150,19 @@ Tối hôm ấy, Hiền không bấm nút "Call". Cô chỉ ngồi trước màn
 
 Rồi cô gõ.
 
-meo_con_ngu_nuong: Hôm nay họp phụ huynh, cô Dung đọc điểm Toán của mày trước cả lớp. Cả lớp phụ huynh đều quay lại nhìn cái ghế của mày.
+meo_con_ngu_nuong: Hôm nay họp phụ huynh, cô Dung đọc điểm Toán của bạn trước cả lớp. Cả lớp phụ huynh đều quay lại nhìn cái ghế của bạn.
 
 Một lúc lâu sau mới có trả lời.
 
 lang_tu_pleiku: Thế à. Thế ghế tao có đẹp không?
 
-meo_con_ngu_nuong: Mày đừng có giỡn. Sử mày được sáu phẩy một đó, tui thấy rồi. Địa sáu phẩy hai.
+meo_con_ngu_nuong: Bạn đừng có giỡn. Sử bạn được sáu phẩy một đó, tui thấy rồi. Địa sáu phẩy hai.
 
 lang_tu_pleiku: Là nhờ ba lần Bạch Đằng của lớp phó đấy. 938, 981, 1288. Tao thuộc rồi nhé.
 
 Hiền nhìn ba con số ấy, cười, rồi mắt lại cay. Cô muốn gõ nhiều thứ lắm. Cô muốn kể chuyện Melbourne, chuyện sáu phẩy năm, chuyện ba nhìn tờ phiếu điểm của hắn rất lâu. Nhưng cô không gõ được chữ nào. Cô chỉ gõ một câu.
 
-meo_con_ngu_nuong: Hè này mày đi đâu không?
+meo_con_ngu_nuong: Hè này bạn đi đâu không?
 
 lang_tu_pleiku: Không đi đâu cả. Tao ở Sài Gòn, viết code, chơi game, đá banh với thằng Bình. Lớp phó cần kèm Speaking thì cứ gọi, giờ nào cũng được.
 
@@ -170,7 +170,7 @@ meo_con_ngu_nuong: Giờ nào cũng được thiệt hả?
 
 lang_tu_pleiku: Ừ, giờ nào cũng được. Cái này thì tao hứa.
 
-Hiền nhìn chữ "hứa" trên màn hình. Cô nhớ hôm Valentine, Thanh đứng trước bàn hắn mà hỏi rằng không hứa thì người ta không đau hả. Cô nhớ tờ phiếu IELTS, hắn viết bằng mực xanh rằng chuyện của mấy người thì tao không hứa được. Và bây giờ hắn hứa, một lời hứa nhỏ xíu, về chuyện kèm Speaking giờ nào cũng được.
+Hiền nhìn chữ "hứa" trên màn hình. Cô nhớ hôm Valentine, Thanh đứng trước bàn hắn mà hỏi rằng không hứa thì người ta không đau hả. Cô nhớ tờ phiếu IELTS, hắn viết bằng mực xanh rằng chuyện của mày thì tao không hứa được. Và bây giờ hắn hứa, một lời hứa nhỏ xíu, về chuyện kèm Speaking giờ nào cũng được.
 
 Cô không biết hắn có hiểu lời hứa ấy nặng đến thế nào với cô không. Cô chỉ biết rằng cô sẽ giữ nó, giữ như giữ mảnh giấy gấp tư trong hộp bút, như giữ thanh Kitkat có ngôi sao xanh lá mà cô đã mua hai thanh, một thanh cho hắn, một thanh cô vẫn để trong ngăn kéo, chưa ăn.
 

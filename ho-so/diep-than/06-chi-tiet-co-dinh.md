@@ -331,3 +331,77 @@ Mục đích: ghi những chi tiết NHỎ đã xảy ra (ai làm gì, vật gì
   - **Diệp đổi chỗ khi ngồi:** ngồi bên trái Mai để nắm tay đeo găng (đứng/đi thì Mai vẫn bên phải).
   - **Ngựa:** Ca Bích mua 5 ngựa Triệu Vương phủ (trả giá chợ Lương Hương). Sắp phải đổi lạc đà ở bờ Tây Hoàng Hà.
   - Mốc: yến Triệu Vương 19/8; tẩm điện 20/8; viết thư 21/8; rời Trung Đô 22/8; Cư Dung quan 22/8; Vân Cương 2/9–12/9; đông chí còn ~2 tháng.
+- **(ch314–318) Chi tiết cố định:**
+  - **Câu hỏi đêm:** 21/9 Diệp (lệnh bài → 4 đệ tử sư tổ), ~28/9 Mai (nguyên thai → "một ta khác về Thăng Long thay"), 14/10 Diệp (nửa sợi có đủ → "ta định đứng"), 20/10 Mai (cửa cần người lạnh ở lại → "băng ở lại, lửa ở lại cùng. Ta đứng bên trái nàng"). **Lượt kế tiếp: Diệp.** Mai còn 5 câu để dành. Mai có một câu muốn hỏi người áo trắng, chưa nói.
+  - **Lệnh bài Băng Tâm Cung:** trao ở ch246; chuyện 4 tấm sư phụ kể **đêm trước khi Mai xuống núi**, kể một lần.
+  - **Hàn khí Mai:** sợi 1–3 cạn, còn nửa sợi thứ 4. **Diệp:** bỏng vai trái (thương Lệnh Công); Kim Đan nứt, nguyên thai.
+  - **Mai tựa đầu vai Diệp ngủ** lần đầu từ Trung Đô (đêm sau câu hỏi nguyên thai); Diệp ngồi im đến sáng; Ca Bích thấy rồi trùm chăn.
+  - **Thông:** hát bài 5 nốt của Vân mỗi đêm, thôi hát từ đêm thứ 4 trước Hắc Thủy; câu đầu muốn nói với bọn trẻ: "Động được rồi". Vạch xóa hõm trống trên bản đồ cát.
+  - **Anh Lạc:** sổ đếm 2 hàng số (đông chí / Tết). **Ca Bích:** thư 3 trang chữ Nữ Chân cho phụ hoàng cất trong ủng cạnh dao găm cán sừng, Tết tự đọc.
+  - **Thác Bạt Cát** bảo con: 3 năm không viết thư thì cõng phụ thân đi 3 năm, mỗi năm 100 dặm.
+  - **Đoàn xe trẻ** rời Vân Cương 3/7 (đến Hắc Thủy ~6/10 theo lời lính: "chín ngày trước" tính từ 14–15/10).
+  - Mốc: Quân Độ 20–22/9; rời hẻm núi 24/9; giếng Sốt 28/9; giếng 22 ngày 9/10; giếng 24 ngày 11/10; giếng Ngồi 13–15/10; giếng 31 ngày 20/10; thấy Hắc Thủy sáng 21/10. Đông chí 5/11.
+- **(ch319–323) Chi tiết cố định:**
+  - **Câu hỏi đêm:** 21/10 Diệp (câu Mai muốn hỏi người áo trắng → "tên gì"), 23/10 Mai (hai cửa một nhà → "không mở, ta giữ"; câu 2 về việc thứ ba **không tính, để Diệp nghĩ**). **Lượt kế tiếp: Diệp.** Mai còn 5 câu để dành.
+  - **Lệnh bài:** sư tổ khắc 4 chữ **Hành / Tĩnh / Thủ / Quy**; Mai cầm Hành (tấm của người hay cười, từng thất lạc); A Ngưng cầm Thủ.
+  - **Diệp nói tên mình thành tiếng** mỗi năm vài lần trong một cái động không người ở kiếp trước (xem sửa ch319 bên dưới); nay "có nàng nhớ thay".
+  - **Vị trí ngồi:** Mai ngồi cách A Ngưng **một sải tay**; Lệnh Công cách A Ngưng 10 bước (22/10) → 9 (23) → … → 5 (27). Thông ngồi bên phải Mai trên cồn cát. Diệp vẫn ngồi bên trái Mai cầm tay găng; Mai tựa vai hắn (23/10); đêm 28/10 Mai đắp **áo lông cáo đỏ** lên vai Diệp ngủ ngồi dựa chân tháp.
+  - **Thành Hắc Thủy:** cửa Bắc mở 22/10; cửa Nam đào mở 23/10; tháp trắng 9 tầng chuông đồng 4 góc mỗi tầng; sân đá đen; hố 30 trượng bậc xoắn (10 trượng đất – 10 gạch – 10 đá men); ~200 người già chết trong 3 năm. Dân ra rừng hồ dương dựng lều.
+  - **Đinh thứ nhất** đóng ở mép ĐN (chỗ sợi 24) – buộc tơ Mười Ba. Mỗi đinh ~1/5 đan điền, đinh đầu ~1 canh giờ.
+  - **Thông:** giày cháy xém khi nhảy vào vòng đá ôm Mười Ba.
+  - **Chồi hồ dương** nhú cuối tháng Mười ở rừng ven sông (đất ấm) – Mười Ba mang về.
+  - Mốc: 21/10 cồn cát; 22/10 trưa vào thành, chiều Diệp xuống hố; 23/10 đinh 1–2; 24–28/10 mỗi ngày 2 đinh (12 xong); đêm 28/10 A Ngưng nhớ tên; gần sáng 29/10 phu nhân hát từ phía Đông. Đông chí 5/11 (tháng Mười đủ 30 ngày).
+- **(ch324–328) Chi tiết cố định:**
+  - **SỬA ch319:** Diệp kiếp trước là **tán tu nghèo nhặt sách rách ở bãi rác tông môn những năm đầu**, về sau leo cao (Hóa Thần đỉnh phong) – người ta gọi bằng tu vi/danh hiệu; từng tự nói tên mình trong "một cái động không người" (không phải "thằng tạp dịch 270 năm").
+  - **Câu hỏi đêm:** 1/11 Diệp ("Lấy hơi ấm, đừng lấy cửa" hiểu thế nào), 2/11 Mai (biết bà ta không? → mùi hương, người từng tin, có mặt đêm ta chết; câu 2 không tính "bên trái nàng"). **Lượt kế tiếp: Diệp.** Mai còn 5 câu để dành.
+  - **Đếm đinh/trẻ:** 23/10:2 · 24–28/10: 2/ngày (12) · 29/10: 2 (14) · 30/10: 1 · 1/11: 1 (16) · 2/11: 2 (18) · 3–4/11: 0 · đêm 5/11: Diệp giữ 5 sợi + ngồi hõm 24 · 7–9/11: 6 đinh (24). Tháng Mười đủ 30 ngày; Tết = 50 ngày sau 9/11 (tháng Chạp 29 ngày).
+  - **Mai:** hàn khí **cạn hết** đêm đông chí (hơi thở không đóng sương); đã tháo găng đặt tay trần lên miệng ống ("Sư phụ") và lên đất. Mai ngồi **sát vai** A Ngưng bên kia khúc sông (trước đó luôn một sải tay).
+  - **Diệp** mặc áo lông cáo đỏ của Mai sau khi áo cháy hết. Tay trái giữ 5 đầu tơ 2 ngày.
+  - **Mũi tên Ca Bích** cắm ngập nửa thân vào tường đất gian nhà phía Tây sân tháp trắng. Ca Bích chưa từng bắn người.
+  - **Phu nhân** uống nước Thác Bạt Cát 2 lần (lần 2 tay không còn đóng sương). Thác Bạt Cát có "con dâu + thằng bé nhà nó" ở hẻm núi.
+  - **Bài ru:** Hàn nhớ phu quân đặt tay lên bụng bà: "nếu là con gái thì đặt tên Băng Nhi, vì mẫu thân nó họ Hàn và lạnh như băng".
+  - **Không dùng "nhếch môi"** cho phu nhân/Diệp (tránh trùng tật Lục Trầm).
+  - Mốc: phu nhân vào thành nửa đêm 2/11; giờ Tý 5/11 lửa đến, giờ Dần hết; phu nhân đi sáng 5/11; Lệnh Công đi chiều 6/11; Diệp tỉnh 7/11; A Ngưng qua khúc sông chiều 9/11.
+
+## Thương tích & thủ phạm (tra trước khi nhắc lại)
+- **Phổi trái Diệp Trấn Nam:** chưởng âm hàn của **Viên Giác thiền sư** (trụ trì Liên Hoa tự) đêm thứ ba ở doanh trại Lạng Sơn quan; lúc ấy hắn mặc áo đen che mặt, nhưng ch31 Trấn Nam nhận ra chưởng lực và nói thẳng trước mặt mọi người, ch41 nhắc lại. "Phổi trái còn ba năm" nói công khai (ch31/36/55/86); Diệp đưa Mộc vào phổi trái (ch93), cho Dưỡng Phế Đan (ch240). Cả nhà biết, KHÔNG phải bí mật.
+- **(ch329–333) Chi tiết cố định:**
+  - **Câu hỏi đêm:** 10/11 Diệp (hàn khí mọc lại có muốn không → muốn, mọc chậm), 23/11 Mai (gọi Ca Bích là nàng có biết không → "lúc gọi không biết"); Mai **dùng 1 câu để dành** (gọi ta là nàng vì ta sợ? → "vì nàng không lùi"). **Mai còn 4 câu để dành**, một câu định dành cho "không muốn hắn đi xa hơn một bước". **Lượt kế tiếp: Diệp.**
+  - **Lệ hỏi đêm bắt đầu trên chiếc bè đường lên Hoàng Liên (ch135)** – KHÔNG phải Mẫu Sơn. "Ta quyết": Quất Tử châu, Cổ Mộ (hàn ngọc sàng).
+  - **Mai lên núi năm 8 tuổi** (đã sửa ch329 cho đúng).
+  - **Găng (ĐÃ SỬA ch329–338 cho khớp ch307):** Mai **chỉ có 1 chiếc găng len trắng ngà tay trái do Lâm phu nhân đan** (từ tháng Tám; trước đó chưa từng đeo găng; "tay phải đao giữ, tay trái hai thứ giữ"). 10/11 Ca Bích tặng **đôi găng da hươu lót lông cừu** (thừa 1 đốt ngón) → Mai cất găng len vào ngực áo cạnh lệnh bài Hành, đeo cả đôi da hươu 7 ngày; **16/11 cắt cụt 3 ngón chiếc da hươu phải, cho Anh Lạc** (cầm que than); Mai đeo chiếc da hươu trái, tay phải trần. Áo lông cáo đỏ đã trả lại Mai (10/11).
+  - **Lò sưởi tay đồng hoa mai:** than gỗ nhãn hết từ lâu, chỉ còn đốm Hỏa Diệp rót mỗi sáng từ tháng Năm.
+  - **Diệp chưa từng cầm cung** trước 23/11; 2 mũi: 30 bước / 50 bước cách cành 1 gang; vết dây quất cẳng tay trái (không chữa). Hứa "không học bắn".
+  - **Anh Lạc:** bút lông gãy ở giếng Sốt (đường lên), viết bằng que than; hàng số Tết – đếm: 10/11 còn 49 · 16/11 còn 43 · 20/11 còn 39 · 23/11 còn 36 · 5/12 còn 24 · 13/12 gạch số 17 (chữ Diệp). Mép sổ: "Mai cô nương đeo găng của Ca Bích" (10/11), "Mai cô nương cho Anh Lạc găng. Diệp công tử nói về Lâm An thì đến" (16/11).
+  - **A Ngưng:** Lệnh Công nói lúc đi: tìm được câu thơ, xuân mang đến đọc. Diệp cho mượn ủng ở Hoàng Hà → đổi sang **ủng da chồn Tiêu Đạt Lỗ** (định làm quà Tết cho vợ). A Ngưng "cất tên Diệp" (không biết tên Giang).
+  - **Mốc:** 10/11 rời Hắc Thủy · 16/11 giếng Ngồi · 20/11 giếng 22 đóng băng · 23/11 giếng 16 (hoàng dương) · 28/11 tuyết đầu, giếng 7 · ~29/11 giếng 6 (sương muối) · 4/12 hẻm núi · 5/12 qua Hoàng Hà trên băng (dày 3 thước) · 12/12 Vân Cương · rạng sáng 13/12 phóng ngựa về Trung Đô.
+  - **Vị trí ngày vào cung (đã hứa):** Diệp đi **bên trái Ca Bích**, Mai đi **phía sau Ca Bích**.
+- **(ch334–338) Chi tiết cố định:**
+  - **Câu hỏi đêm:** 21/12 Diệp ("nàng giận ta à?" → "Ừ"; câu 2 của Mai "câu gì?" bị Diệp gạt "không tính"); giao thừa 29/12 Mai ("năm mới ngươi muốn gì?" → "giao thừa năm sau vẫn ngồi chỗ này, bên trái nàng"). **Lượt kế tiếp: Diệp.** Mai còn **4 câu để dành**.
+  - **Lời hứa treo:** Diệp sẽ đứng trước **Mai Văn Chính nói "một câu"** khi về Thăng Long (Mai đứng bên phải nghe). Diệp hứa đến **Lâm An sau Tết**: chữa chân mẫu thân Anh Lạc + trả lời canh thiếp. Diệp hứa với Hoàng đế: "ai ép Ca Bích thì phải hỏi ta trước".
+  - **Quà Tết:** Mai → Diệp **áo dạ lông dê xanh đen** (vạt phải dài hơn trái nửa đốt ngón; cổ tay trái lót lụa chỗ vết bỏng). Diệp → Mai **mọc lại 2 răng lược gỗ** (lược của Băng Tâm Cung). Diệp → Anh Lạc **bút lông cán trúc Tương phi, đầu lông sói**. Diệp → A Ngưng **gỗ hồ dương khắc cây già khúc sông**. Ca Bích → Diệp **bao cẳng tay da hươu khắc chim ưng** (khâu gân hươu).
+  - **Vết giữ không chữa:** Diệp – vết dây cung cẳng tay trái; Mai – 11 vết kim đầu ngón trỏ trái.
+  - **Hàn Tố Vân:** ngồi đáy hồ ĐLV 28/10–17/12 (50 ngày); hàn khí tầng tám thành đĩa sương muối trắng. Hàn đặt trán lên đầu Mai (17/12).
+  - **Hoàng đế Kim:** 8/12 không ngồi dậy; 16/12 Diệp truyền Mộc → ngồi dậy chiều 16; 22/12 nửa bát cháo; 24/12 ngồi 1 canh giờ; 26/12 đóng cửa sổ phía Tây; giao thừa ăn hết bát sủi cảo.
+  - **Vị trí vào cung 16/12:** Diệp bên trái Ca Bích, Mai phía sau; Anh Lạc + A Ngưng ở cửa cung.
+  - **Mốc:** 13/12 rời Vân Cương · 16/12 rạng sáng đến Trung Đô · 17/12 ĐLV · 20/12 sứ đoàn Tống · 21/12 lò sưởi tắt · 29/12 giao thừa → **năm Canh Ngọ**.
+- **(ch339–343) Chi tiết cố định:**
+  - **Đồ vật:** Diệp giữ **dao găm cán sừng Bồ Sát→Ca Bích→Diệp** (cất ngực trái; dùng khắc gỗ). Mai giữ trong ngực áo: găng len trắng ngà (Lâm phu nhân), lệnh bài Hành, **chim gỗ dương A Ngưng khắc (mỏ lệch trái, thổi kêu được, dưới bụng chữ cổ "Về")**; lược gỗ đủ răng; trâm lim (hoa 5 cánh, cánh trên méo); lò sưởi đồng ống tay trái; găng da hươu tay trái. Anh Lạc: **đèn con thỏ giấy trắng** (Ca Bích tặng rằm tháng Giêng), canh thiếp đã trả. Ca Bích: **2 sư tử gỗ hòe** (gửi từ Dương Châu). Mẫu thân Anh Lạc: **gậy ngô đồng** (cành cây bên trái cổng phủ Triệu; cầm, không chống).
+  - **Cầu Lư Câu:** 485 sư tử (Diệp đếm), con nhỏ trốn dưới chân con to ở trụ 17 bên trái – không nói cho Ca Bích.
+  - **Phủ Triệu:** cổng gỗ sơn đen bạc màu, 2 cây ngô đồng; phòng mẫu thân cuối hành lang phía Đông, cửa sổ nhìn hồ sen nhỏ.
+  - **Lộ trình:** Trung Đô 16/1 → Biện Kinh 25/1 (tách Hàn/A Ngưng 26/1) → kênh Biện → Túc Châu 28/1 → Hu Dị 3/2 (sang đất Tống) → Lâm An 11/2. Doanh: Đàm Châu 7/2 → Lâm An 26/2.
+  - **Xưng hô:** Anh Lạc xưng "bản cung" lần đầu ở Hu Dị (thúc phụ dặn đừng xưng vì nhà Triệu mất Biện Kinh). Tương gọi Doanh "Doanh tỷ tỷ". Diệp vẫn gọi Doanh "Doanh Doanh".
+  - **Câu hỏi đêm:** mùng 3/1 Diệp (nghe Ca Bích nói nàng nghĩ gì → "nàng ấy dũng cảm hơn ta"); 15/2 Mai (nếu ta không đứng được nữa → "ta ngồi xuống… cần nàng ở bên phải, đứng hay ngồi hay nằm" – "lần này không dở"; đan tay lần đầu). Câu ngoài lượt mùng 1 (Diệp: năm mới nàng muốn gì → "Ca Bích không phải chọn"). **Lượt kế tiếp: Diệp.** Mai còn **4 câu để dành** (đợi Thăng Long).
+  - **Sửa liên tục:** ch337 "Quận chúa" → "Công chúa" (Anh Lạc là công chúa).
+- **(ch344–348) Chi tiết cố định:**
+  - **Ngực áo Mai:** găng len Lâm phu nhân, lệnh bài Hành, chim gỗ chữ Về, **giấy Hàn "Sư phụ đi trước…"**. Ống tay trái: lò sưởi đồng. Tay trái: găng da hươu (hay tháo khi đặt tay vào tay Diệp).
+  - **Sổ Doanh:** mép trang cuối – "Năm thứ nhất giữ nhà. Giáo chủ chưa về" (nhòe) + dưới là chữ Diệp **"Giáo chủ đang về."** Doanh "chưa viết" dòng nào về Diệp. Sổ Anh Lạc: dòng "thích Diệp" đã gạch, không xé.
+  - **Ngẩng Lên:** nốt thứ 4 chậm nửa nhịp; mất từ giao thừa Canh Ngọ, **có lại đêm 15/3** sau khi Diệp gọi "nàng".
+  - **Gậy ngô đồng** của mẫu thân Anh Lạc: từ 28/2 bắt đầu chống (trước chỉ cầm).
+  - **Thư mẫu thân Anh Lạc gửi Lâm phu nhân** (chữ thẳng, Anh Lạc giữ, đưa tận tay ở Thăng Long).
+  - **Hũ rượu Lý Tông Hiến** ở Ngạc Châu → 5 chén, chén 5 cho Ca Bích không ai uống.
+  - **Chim gỗ thứ hai** (A Ngưng khắc cho Tương, mỏ thẳng, cánh mỏng) cạnh đàn ở miếu.
+  - **Bồ câu phố Lưu Ly:** ống dây đỏ (Ca Bích, ký bằng hình mũi tên lông chim ưng), ống dây đen (Bồ Sát, ký tên).
+  - **Lộ trình:** Lâm An 12/3 → Kim Sơn/Trấn Giang 15/3 → Nghi Chân 16/3 → Giang Châu 29/3 → Hoàng Châu 3/4 → Ngạc Châu 5/4 → Đàm Châu 12/4.
+  - **Câu hỏi đêm:** 26/2 Diệp (sao ra cổng nhanh → người giữ nhà không nên đứng đợi; "bên phải là của ta"); 16/3 Mai (câu nói với phụ thân nghĩ xong chưa → "Xong rồi"; "dài không?" → "câu hỏi thứ hai, không tính"). **Lượt kế tiếp: Diệp.** Mai còn **4 câu để dành**.
+  - **Xưng hô:** Diệp gọi Doanh **"nàng"** (từ 15/3); Doanh vẫn gọi Diệp "ngươi"/"giáo chủ". Mai gọi Doanh "Doanh Doanh", Doanh gọi Mai "Mai Tuyết Yên".
