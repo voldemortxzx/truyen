@@ -64,7 +64,7 @@ Nguồn gốc: dàn ý của user ở `cap-3.txt` + các chỉnh sửa user ch�
 - **Nghề từ 2014:** Giang bảo mật, làm tại nhà; Bình thợ garage Tân Bình; Uyên dẫn tour; Huy kho cà phê Buôn Ma Thuột; Bích hát phòng trà; Tiến nhà máy Bình Dương; Thùy kiểm toán.
 - **Từ 2015:** Huy mở quán cà phê có sân khấu nhỏ ở Buôn Ma Thuột; Bích mỗi tháng lên 2 tuần, dạy hát ở Nhà thiếu nhi. Thanh tốt nghiệp loại khá, **đính hôn với Giang 27/6/2015**.
 - **Bí mật bỏ nhà của Giang:** Thanh đã biết từ ch46 (9/7/2015). Cô Dung biết từ đầu 2016 (ch49).
-- **Nhà Giang:** bố là **ông Bằng** (trung tá về hưu 2010, tóc húi cua bạc, chân đau, bỏ thuốc 4 năm; giận thì gọi con là "anh" xưng "tôi", thường thì "mày – bố"); mẹ nhỏ nhắn, hát tiếng Tày; anh trai bộ đội; chị gái có hai con. Thanh gọi "bác", từ 12/7/2015 gọi "bố". Nhà cuối dốc, tường gạch cao, cổng sắt xanh đậm, hàng thông, con gà trống dữ.
+- **Nhà Giang:** bố là **ông Bằng** (trung tá về hưu 2010, tóc húi cua bạc, chân đau, bỏ thuốc 4 năm; giận thì gọi con là "anh" xưng "tôi", thường thì "mày – bố"); mẹ nhỏ nhắn, hát tiếng Tày; anh trai bộ đội; chị gái có hai con. Thanh gọi "bác", từ 12/7/2015 gọi "bố". **Nhà khá giả (user chốt), không tả nghèo:** biệt thự hai tầng mái ngói đỏ cuối dốc, tường đá, cổng sắt xanh đậm, hàng thông, mẹ có vườn cà phê lớn, bố đi Land Cruiser đen; con gà trống dữ.
 - **Cưới 10/7/2016.** Giang–Thanh xưng anh – em, gọi "vợ ơi/chồng ơi".
 - **Mẹ và chị gái Giang** (ch30): chị mở diễn đàn cho mẹ nghe nhạc Giang, giấu bố.
 - **Ngọc Trâm** (A7): sau ch24 đàng hoàng — status chúc mừng ch28; Thanh giữ lại trong bạn bè Facebook của Giang.
