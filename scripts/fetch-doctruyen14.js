@@ -2,32 +2,87 @@
 // Usage:
 //   node scripts/fetch-doctruyen14.js --out public/data/content/vo-bi-hiep-tap-the --pages 14 https://doctruyen14.net/vo-bi-hiep-tap-the-truyen-sex-2024/
 //   node scripts/fetch-doctruyen14.js --out public/data/content/abc --pages 5 --merge 5 https://doctruyen14.net/abc/
+// node scripts/fetch-doctruyen14.js --browser --out public/data/content/<ten-truyen> <URL></URL>
 
 const https = require('https');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
 
 /**
  * Fetch nội dung HTML từ một URL (tự follow redirect, bỏ qua SSL)
  */
-function fetchPage(url) {
+function fetchPage(url, redirects = 0) {
   return new Promise((resolve, reject) => {
     const client = url.startsWith('https') ? https : http;
     const options = {
       headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
       rejectUnauthorized: false, // Bỏ qua SSL cert check
     };
-    client.get(url, options, (res) => {
+    const req = client.get(url, options, (res) => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
-        return fetchPage(res.headers.location).then(resolve).catch(reject);
+        res.resume();
+        if (redirects >= 5) return reject(new Error('Redirect quá nhiều lần'));
+        const next = new URL(res.headers.location, url).href;
+        return fetchPage(next, redirects + 1).then(resolve).catch(reject);
       }
+      if (res.statusCode !== 200) {
+        res.resume();
+        return reject(new Error(`HTTP ${res.statusCode}`));
+      }
+      res.setEncoding('utf8'); // Tránh vỡ ký tự tiếng Việt ở ranh giới chunk
       let data = '';
       res.on('data', (chunk) => (data += chunk));
       res.on('end', () => resolve(data));
       res.on('error', reject);
-    }).on('error', reject);
+    });
+    req.setTimeout(30000, () => req.destroy(new Error('Timeout sau 30s')));
+    req.on('error', reject);
   });
+}
+
+/**
+ * Mở Chrome kèm Secure DNS (DNS-over-HTTPS). Dùng khi mạng chặn trang:
+ * có Secure DNS thì Chrome mới bật được ECH, còn Node thì không hỗ trợ.
+ */
+async function openBrowser() {
+  const puppeteer = require('puppeteer');
+  const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'doctruyen14-'));
+  fs.writeFileSync(path.join(profile, 'Local State'), JSON.stringify({
+    dns_over_https: { mode: 'secure', templates: 'https://cloudflare-dns.com/dns-query' },
+  }));
+  const options = { headless: true, userDataDir: profile };
+  let browser;
+  try {
+    browser = await puppeteer.launch({ ...options, channel: 'chrome' });
+  } catch {
+    browser = await puppeteer.launch(options); // Không có Chrome thì dùng bản của puppeteer
+  }
+  const page = await browser.newPage();
+  return {
+    async fetch(url) {
+      const res = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+      if (!res) throw new Error('Không nhận được phản hồi');
+      if (!res.ok()) throw new Error(`HTTP ${res.status()}`);
+      return res.text();
+    },
+    async close() {
+      await browser.close();
+      try {
+        fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+      } catch { /* Chrome chưa nhả file, để hệ thống tự dọn thư mục tạm */ }
+    },
+  };
+}
+
+/**
+ * Mô tả lỗi mạng. Khi mọi IP đều lỗi, Node ném AggregateError có message rỗng,
+ * chi tiết nằm trong err.errors
+ */
+function describeError(err) {
+  if (err.errors && err.errors.length) return err.errors.map(e => e.message).join('; ');
+  return err.message || err.code || String(err);
 }
 
 /**
@@ -47,7 +102,8 @@ function extractTotalPages(html) {
   const lastMatch = html.match(/class="last"[^>]*href="[^"]*\/(\d+)\/"[^>]*>/);
   if (lastMatch) return parseInt(lastMatch[1]);
   // Fallback: tìm số lớn nhất trong page-numbers
-  const pages = [...html.matchAll(/title="Page (\d+)"/g)].map(m => parseInt(m[1]));
+  const pages = [...html.matchAll(/title="Page (\d+)"|<a[^>]*class="page[^"]*"[^>]*>(\d+)<\/a>/g)]
+    .map(m => parseInt(m[1] || m[2]));
   return pages.length > 0 ? Math.max(...pages) : 1;
 }
 
@@ -55,15 +111,12 @@ function extractTotalPages(html) {
  * Trích xuất nội dung từ entry-content div
  */
 function extractContent(html) {
-  // Lấy phần entry-content
-  const match = html.match(/<div[^>]*class="entry-content"[^>]*>([\s\S]*?)<\/div>\s*(?:<div class='wp-pagenavi'|<!-- \.entry-content)/i);
-  if (!match) {
-    // Fallback: lấy tất cả giữa entry-content và wp-pagenavi
-    const fallback = html.match(/class="entry-content">([\s\S]*?)(?:<div class='wp-pagenavi'|<!-- \.entry-content)/i);
-    if (!fallback) return '';
-    return fallback[1];
-  }
-  return match[1];
+  const start = html.match(/<div[^>]*class=["']entry-content["'][^>]*>/i);
+  if (!start) return '';
+  const rest = html.slice(start.index + start[0].length);
+  // Dừng ở thanh phân trang hoặc cuối bài, cái nào tới trước
+  const end = rest.search(/<div[^>]*class=["']wp-pagenavi["']|<!-- \.entry-content/i);
+  return end === -1 ? '' : rest.slice(0, end);
 }
 
 /**
@@ -126,15 +179,18 @@ async function main() {
   const merge = parseInt(parseArg(args, '--merge', '0')) || 0;
   let totalPages = parseInt(parseArg(args, '--pages', '0')) || 0;
 
+  const useBrowser = args.includes('--browser');
+
   const baseUrl = args.find(a => a.startsWith('http'));
   if (!baseUrl) {
-    console.log('Usage: node fetch-doctruyen14.js [--out <dir>] [--pages <n>] [--merge <n>] [--delay <ms>] <URL>');
+    console.log('Usage: node fetch-doctruyen14.js [--out <dir>] [--pages <n>] [--merge <n>] [--delay <ms>] [--browser] <URL>');
     console.log('');
     console.log('Options:');
     console.log('  --out <dir>      Output directory (default: current dir)');
     console.log('  --pages <n>      Total pages (auto-detect if 0)');
     console.log('  --merge <n>      Gộp n trang vào 1 file');
     console.log('  --delay <ms>     Delay between requests (default: 2000ms)');
+    console.log('  --browser        Tải qua Chrome + Secure DNS (khi mạng chặn trang)');
     console.log('');
     console.log('Example:');
     console.log('  node scripts/fetch-doctruyen14.js --out public/data/content/vo-bi-hiep-tap-the --pages 14 https://doctruyen14.net/vo-bi-hiep-tap-the-truyen-sex-2024/');
@@ -144,10 +200,14 @@ async function main() {
   // Chuẩn hóa base URL (chỉ bỏ trailing slash, giữ nguyên slug)
   const base = baseUrl.replace(/\/+$/, '');
 
+  const browser = useBrowser ? await openBrowser() : null;
+  const getPage = browser ? browser.fetch : fetchPage;
+
+  try {
   // Auto-detect số trang nếu chưa chỉ định
   if (!totalPages) {
     console.log('🔍 Auto-detecting total pages...');
-    const html = await fetchPage(`${base}/`);
+    const html = await getPage(`${base}/`);
     totalPages = extractTotalPages(html);
     console.log(`📄 Found ${totalPages} pages`);
   }
@@ -171,7 +231,7 @@ async function main() {
    */
   async function fetchOnePage(url, pageNum) {
     console.log(`\nFetching page ${pageNum}: ${url}`);
-    const html = await fetchPage(url);
+    const html = await getPage(url);
 
     if (pageNum === 1) {
       const title = extractTitle(html);
@@ -207,7 +267,7 @@ async function main() {
             failedUrls.push(batch[j]);
           }
         } catch (err) {
-          console.error(`✗ Error: ${err.message}`);
+          console.error(`✗ Error: ${describeError(err)}`);
           fail++;
           failedUrls.push(batch[j]);
         }
@@ -238,7 +298,7 @@ async function main() {
           failedUrls.push(urls[i]);
         }
       } catch (err) {
-        console.error(`✗ Error: ${err.message}`);
+        console.error(`✗ Error: ${describeError(err)}`);
         fail++;
         failedUrls.push(urls[i]);
       }
@@ -252,9 +312,12 @@ async function main() {
     console.log(`\n✗ Failed pages:`);
     failedUrls.forEach(u => console.log(`  ${u}`));
   }
+  } finally {
+    if (browser) await browser.close();
+  }
 }
 
 main().catch((err) => {
-  console.error('Error:', err.message);
+  console.error('Error:', describeError(err));
   process.exit(1);
 });
