@@ -13,7 +13,7 @@ Nguồn gốc: dàn ý của user ở `cap-3.txt` + các chỉnh sửa user ch�
 - **Thanh sinh 15/6.** Tháng 6/2012 hai người đi Đà Lạt (cả hai 19 tuổi).
 - Giang tốt nghiệp sau 3 năm (2014). Thanh tốt nghiệp năm 2015, hôm đó Giang cầu hôn. Ra mắt nhà Giang ở Pleiku. Năm 2016 cưới ở Sài Gòn.
 - Năm 30 tuổi (2023): họp lớp, Hiền giới thiệu chồng sắp cưới.
-- **Giới hạn nội dung:** suốt cấp 3 (dưới 18 tuổi) chỉ viết ôm, nắm tay, hôn ở mức cảm xúc, không tả cởi đồ hay sờ soạng cơ thể. Từ đại học (Đà Lạt) mới viết cảnh thân mật, theo lối lãng mạn, không trần trụi.
+- **Giới hạn nội dung:** suốt cấp 3 (dưới 18 tuổi) chỉ viết ôm, nắm tay, hôn ở mức cảm xúc, không tả cởi đồ hay sờ soạng cơ thể. Từ đại học (Đà Lạt) mới viết cảnh thân mật, theo lối lãng mạn, không trần trụi. **User chốt 2026-12-18:** cảnh thân mật được tả kỹ cơ thể hai người (da, hơi thở, đường cong, mồ hôi), cảm giác và suy nghĩ ham muốn của nhân vật; vẫn văn chương, dừng ở mức gợi, có fade, không tả trần trụi hành vi tình dục.
 
 ## Nhân vật chính
 **La Văn Giang** (Giang)
@@ -51,19 +51,23 @@ Nguồn gốc: dàn ý của user ở `cap-3.txt` + các chỉnh sửa user ch�
 
 - **Ngọc Bích** (A3, hát hay, bàn đầu dãy cửa sổ): từ ch26 nhờ Huy quay phim hát đăng Góc nhạc; Huy–Bích chớm thích.
 - **Thùy** (thủ quỹ 12A3, nhỏ con, kính cận, cầm sổ thu quỹ, phạt đi trễ 5 nghìn): từ ch28 đi ăn kem Bạch Đằng với Tiến.
-- **Bình–Uyên** (từ ch28): xưng **anh – em** (Uyên nhõng nhẽo). **Tiến–Thùy** (từ ch31): mày–tao kiểu cãi nhau, tình cảm qua sổ quỹ/sổ phạt; **từ ch43 (2014) xưng anh – em**.
-- **Giang–Thanh từ giữa ch36 (5/9/2011): xưng "anh – em"** thường xuyên, kể cả trước bạn bè. Thanh giận vẫn có thể "tui – mấy người".
+- **Bình–Uyên** (từ ch28): xưng **anh – em** (Uyên nhõng nhẽo). **Tiến–Thùy** (từ ch32): mày–tao kiểu cãi nhau, tình cảm qua sổ quỹ/sổ phạt; **từ ch50 (2014) xưng anh – em**.
+- **Giang–Thanh từ giữa ch38 (5/9/2011): xưng "anh – em"** thường xuyên, kể cả trước bạn bè. Thanh giận vẫn có thể "tui – mấy người".
 - **Lụa, Kiều, Phúc Hậu** (nam duy nhất): bạn lớp Thiết kế thời trang; **cô Phượng** dạy rập. Lụa–Thanh "bà – tui".
-- **Huy–Bích** (từ ch32): xưng tên "Huy – Bích".
-- **Thầy Nghĩa** (Tin học; thầy Lộc là dạy Sử) và **cô Ngân** (bí thư Đoàn trường): nhận bàn giao diễn đàn ch33. **Bé Mây**: con gái cô Dung, sinh 10/5/2011. **Tuấn Anh**: em họ Hiền (con dì Út), thi Cơ khí ĐH Công nghiệp 2011.
-- **Giang–Hiền sau chia tay** (ch34): Giang "tớ – Hiền", Hiền "Hiền – Giang"; bạn bè, đã khép.
+- **Minh Thư** (ch45): sinh viên CNTT khóa 2012, Giang trợ giảng tối thứ Tư; Giang xưng "mình – bạn" với Thư từ ch45, Thư gọi Thanh là "chị".
+- **Huy–Bích** (từ ch33): xưng tên "Huy – Bích".
+- **Thầy Nghĩa** (Tin học; thầy Lộc là dạy Sử) và **cô Ngân** (bí thư Đoàn trường): nhận bàn giao diễn đàn ch34. **Bé Mây**: con gái cô Dung, sinh 10/5/2011. **Tuấn Anh**: em họ Hiền (con dì Út), thi Cơ khí ĐH Công nghiệp 2011.
+- **Giang–Hiền sau chia tay** (ch35): Giang "tớ – Hiền", Hiền "Hiền – Giang"; bạn bè, đã khép.
 - **Ba Thanh** (ch30): cao gầy, da sạm, tóc bạc hai bên thái dương, hút thuốc, giọng khàn; làm cầu đường ngoài Bắc, 3–4 tháng về một lần; ít nói, hỏi ngắn và thẳng; vẫn gọi ông ngoại là "ba"; về SG ngủ nhờ nhà chị ruột ở Gò Vấp. Xưng "chú – cháu" với Giang. Mua hộp màu nước 12 màu rẻ tiền, biết mình mua sai.
-- **Má Thanh: bà Hồng** (ch39), khoảng 38 tuổi, con nhà bán vải, sống ở Bình Dương với chồng sau và con trai 6 tuổi. Giang gọi "dì", xưng "con".
+- **Má Thanh: bà Hồng** (ch42), khoảng 38 tuổi, con nhà bán vải, sống ở Bình Dương với chồng sau và con trai 6 tuổi. Giang gọi "dì", xưng "con".
 - **Thầy Khải** (Toán cao cấp), **cô Thu Cúc** (chủ xưởng áo dài quận Ba, cầm quạt giấy gõ thành ghế khi thấy sai).
-- **Chị Nga** (thợ chính bàn cắt), **bà Sáu** (kho vải chợ Bình Tây, bạn bà ngoại), **chị Vy** (cô dâu, y tá) – ch41. **Anh Raymond** (trưởng nhóm, công ty bảo mật Singapore) – ch42.
+- **Chị Nga** (thợ chính bàn cắt), **bà Sáu** (kho vải chợ Bình Tây, bạn bà ngoại), **chị Vy** (cô dâu, y tá) – ch46. **Anh Raymond** (trưởng nhóm, công ty bảo mật Singapore) – ch49.
+- **Bà chủ tiệm may Lê Văn Sỹ** (chừng 60, dọn tiệm về Long An với con gái): bán máy may cũ cho Giang – ch44. Chỉ xuất hiện một lần.
+- **Anh Vĩnh** (~28, người Huế, tóc đuôi ngựa, thợ ảnh tạp chí cưới): chụp bộ sưu tập xưởng cô Thu Cúc, chụp tay Thanh – ch48. Tốt tính, không phải tình địch thật; không quay lại.
+- **Bà bán hoa Bến Tre** (răng vàng, ghe sơn xanh từ Chợ Lách, bến Bình Đông): bán cúc mâm xôi cho Thanh từ Tết 2011 (ch30), năm nào cũng để dành chậu đẹp nhất (ch50).
 - **Nghề từ 2014:** Giang bảo mật, làm tại nhà; Bình thợ garage Tân Bình; Uyên dẫn tour; Huy kho cà phê Buôn Ma Thuột; Bích hát phòng trà; Tiến nhà máy Bình Dương; Thùy kiểm toán.
 - **Từ 2015:** Huy mở quán cà phê có sân khấu nhỏ ở Buôn Ma Thuột; Bích mỗi tháng lên 2 tuần, dạy hát ở Nhà thiếu nhi. Thanh tốt nghiệp loại khá, **đính hôn với Giang 27/6/2015**.
-- **Bí mật bỏ nhà của Giang:** Thanh đã biết từ ch46 (9/7/2015). Cô Dung biết từ đầu 2016 (ch49).
+- **Bí mật bỏ nhà của Giang:** Thanh đã biết từ ch53 (9/7/2015). Cô Dung biết từ đầu 2016 (ch56).
 - **Nhà Giang:** bố là **ông Bằng** (trung tá về hưu 2010, tóc húi cua bạc, chân đau, bỏ thuốc 4 năm; giận thì gọi con là "anh" xưng "tôi", thường thì "mày – bố"); mẹ nhỏ nhắn, hát tiếng Tày; anh trai bộ đội; chị gái có hai con. Thanh gọi "bác", từ 12/7/2015 gọi "bố". **Nhà khá giả (user chốt), không tả nghèo:** biệt thự hai tầng mái ngói đỏ cuối dốc, tường đá, cổng sắt xanh đậm, hàng thông, mẹ có vườn cà phê lớn, bố đi Land Cruiser đen; con gà trống dữ.
 - **Cưới 10/7/2016.** Giang–Thanh xưng anh – em, gọi "vợ ơi/chồng ơi".
 - **Mẹ và chị gái Giang** (ch30): chị mở diễn đàn cho mẹ nghe nhạc Giang, giấu bố.
