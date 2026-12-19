@@ -31,6 +31,21 @@
 </nav>
 }
 
+<!-- Scroll top / bottom buttons -->
+<div class="scroll-buttons" [class.theme-yellow]="view() === 'chapter' && bgTheme() === 'yellow'"
+  [class.theme-dark]="view() === 'chapter' && bgTheme() === 'dark'">
+  <button class="scroll-btn" [class.visible]="canScrollTop()" (click)="scrollToTop()" title="Lên đầu trang"
+    aria-label="Lên đầu trang">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none"
+        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+  </button>
+  <button class="scroll-btn" [class.visible]="canScrollBottom()" (click)="scrollToBottom()" title="Xuống cuối trang"
+    aria-label="Xuống cuối trang">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none"
+        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+  </button>
+</div>
+
 <!-- Login Panel -->
 @if (showLoginPanel()) {
 <div class="login-panel">

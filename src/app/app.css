@@ -719,6 +719,82 @@
   opacity: 0.35;
 }
 
+
+/* ===== Scroll top / bottom buttons ===== */
+.scroll-buttons {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 98;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.scroll-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  background: rgba(255, 255, 255, 0.92);
+  color: #334155;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(0.8);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s, background 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.scroll-btn.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+  pointer-events: auto;
+}
+
+.scroll-buttons.theme-yellow .scroll-btn {
+  background: rgba(247, 236, 217, 0.95);
+  border-color: #e8d9b8;
+  color: #5b4636;
+}
+
+.scroll-buttons.theme-dark .scroll-btn {
+  background: rgba(42, 42, 42, 0.92);
+  border-color: #444444;
+  color: #e2e8f0;
+}
+
+@media (hover: hover) {
+  .scroll-buttons .scroll-btn:hover {
+    background: #3b82f6;
+    border-color: #3b82f6;
+    color: #ffffff;
+  }
+}
+
+.scroll-btn.visible:active {
+  transform: scale(0.92);
+}
+
+@media (max-width: 640px) {
+  .scroll-buttons {
+    right: 12px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    gap: 8px;
+  }
+
+  .scroll-btn {
+    width: 40px;
+    height: 40px;
+  }
+}
+
 /* ===== Responsive ===== */
 @media (max-width: 640px) {
   .page {

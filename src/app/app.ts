@@ -48,6 +48,10 @@ export class App implements OnInit {
   protected readonly showHeader = signal(true);
   private lastScrollY = 0;
 
+  // Nút cuộn nhanh lên đầu / xuống cuối trang
+  protected readonly canScrollTop = signal(false);
+  protected readonly canScrollBottom = signal(false);
+
   protected readonly showReaderSettings = signal(false);
   protected readonly bgTheme = signal<BgTheme>(this.readStored('readerBgTheme', 'light') as BgTheme);
   protected readonly fontSize = signal<number>(Number(this.readStored('readerFontSize', '16')));
@@ -98,6 +102,10 @@ export class App implements OnInit {
   });
  
   ngOnInit() {
+    // Cập nhật nút cuộn khi chiều cao trang thay đổi (tải xong nội dung chương, đổi cỡ chữ...)
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(() => this.updateScrollButtons()).observe(document.body);
+    }
     this.http.get<Story[]>('data/stories-full.json').subscribe(stories => {
       this.stories.set(stories);
       this.restoreFromUrl(stories);
@@ -109,8 +117,26 @@ export class App implements OnInit {
     });
   }
  
+  @HostListener('window:resize')
+  protected updateScrollButtons() {
+    const doc = document.documentElement;
+    const y = window.scrollY;
+    const maxY = doc.scrollHeight - window.innerHeight;
+    this.canScrollTop.set(y > 300);
+    this.canScrollBottom.set(maxY - y > 300);
+  }
+
+  protected scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  protected scrollToBottom() {
+    window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+  }
+
   @HostListener('window:scroll')
   onWindowScroll() {
+    this.updateScrollButtons();
     if (this.view() !== 'chapter') return;
     const y = window.scrollY;
     const delta = y - this.lastScrollY;
