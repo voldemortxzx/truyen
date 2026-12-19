@@ -65,5 +65,6 @@
   { "id": 75, "title": "Người Đến Sau", "folder": "nguoi-den-sau" },
   { "id": 76, "title": "Cho Vợ Đi Học Lái Xe, Kết Quả Thầy Đụ Mất Vợ", "folder": "cho-vo-di-hoc-lai-xe-ket-qua-thay-du-mat-vo", "isAdmin": true },
   { "id": 77, "title": "Cô Vợ Là Huấn Luyện Viên Gym", "folder": "co-vo-la-huan-luyen-vien-gym-ntr", "isAdmin": true },
-  { "id": 78, "title": "Ngày hôm qua...đã từng", "folder": "ngay-hom-qua-da-tung" }
+  { "id": 78, "title": "Ngày hôm qua...đã từng", "folder": "ngay-hom-qua-da-tung" },
+  { "id": 79, "title": "Người Đi Trước", "folder": "nguoi-di-truoc" }
 ]
