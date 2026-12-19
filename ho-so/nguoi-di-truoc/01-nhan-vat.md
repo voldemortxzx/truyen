@@ -29,6 +29,8 @@ Mọi chi tiết đã có trong "Người Đến Sau" là chuẩn, xem `ho-so/ng
 - **Tật:**
   - Cười nửa miệng.
   - Xoay cái bật lửa Zippo của mẹ để lại (không hút thuốc).
+  - Mẹ tên **Hạnh** (bà Hạnh), mất năm Phong 12 tuổi. Nhà cũ: căn nhà ba lầu cuối hẻm đường Huỳnh Văn Bánh, Phú Nhuận; sáng nào bà cũng dắt Phong ra xe **bánh mì ông Sáu** đầu hẻm (ông Sáu mất ~2009, con trai bán tiếp), Phong ghét hành. Hiền biết tên bà từ 7/7/2011 qua con ông Sáu nhưng giấu, chờ Phong tự kể (ch20).
+  - Ba Phong cưới vợ mới (dì) 15/5/2011, tiệc khách sạn Q1.
   - Gọi Hiền là "lớp phó" để chọc.
 - Sau khi về nước không quen ai, dù rất nhiều cô gái chủ động.
 - **Bá đạo, mạnh mẽ:** nhận lỗi thẳng, không quỳ, không xin. Trước ba Hiền, Phong giữ lễ nhưng không nhún: "Con không tới để xin. Con tới để thưa là con sẽ cưới Hiền."
