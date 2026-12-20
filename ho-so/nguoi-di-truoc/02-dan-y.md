@@ -350,6 +350,7 @@
     - Ở công ty xưng tôi–anh, lạnh và đúng mực. Trả lại quà, không đi một mình với hắn.
     - Mỗi lần động lòng thì người đọc thấy rõ là cô động lòng, ví dụ một câu bút tím, một ánh nhìn bị bắt gặp. Ngay sau đó cô từ chối lại, cứng hơn, để sự giằng co hiện ra trên trang.
   - **Mốc chuyển giữa các giai đoạn phải có một cảnh rõ, có thoại:** ghét sang bạn, bạn sang yêu, yêu sang chia tay, từ chối sang đồng ý. Không chuyển giai đoạn bằng một câu tóm tắt.
+- **Văn phong (user nhắc 2026-12-20):** không báo trước sự kiện ("Hiền gặp Phong lần đầu vào…", "Sau này cô mới biết…") — vào thẳng cảnh; không băm câu kể cả dòng ghi sổ/tin nhắn; nhân vật không biết điều chưa được kể (Phong không biết Hiền là lớp phó học tập thật). **Nhà Hiền khá giả** (canon: Innova bạc, ba kính gọng vàng dáng ra lệnh) — không tả nghèo; Hiền đi làm thêm vì muốn có tiền riêng ngoài "cuốn sổ đầu tư" của ba, không phải vì nhà thiếu.
 - **Tránh:**
   - Phong ăn năn kiểu quỳ lụy.
   - Hiền tha thứ quá nhanh: phải sau một năm tán lại, và đã động lòng từ ch35.
