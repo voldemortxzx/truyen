@@ -335,6 +335,12 @@
   - Hiền phải đáp trả gắt ngay tại chỗ: "Lịch của tui kín tới cuối đời", "tui dán luôn cái miệng ông", "nói chữ hẹn thêm lần nữa là tui về".
   - Giới hạn khi Hiền chưa đủ 18 tuổi (trước 9/1/2011): chỉ trêu tán tỉnh, hẹn hò, ghen. Không bình phẩm cơ thể, không gợi dục.
   - Từ Phần 3 (người lớn) được trêu bạo hơn. Ở công ty (Phần 5) giữ là trêu chọc giữa hai người cũ, không thành quấy rối.
+- **Phong không có ý định quen ai nghiêm túc khi còn ở Úc** (user chốt 2026-12-20).
+  - Hắn xác định mấy năm ở Úc là quãng thời gian chơi bời, không giữ ai, không tính chuyện lâu dài.
+  - Vì vậy hắn **không chủ động tán tỉnh Hiền**. Hắn giúp Hiền như giúp mọi người Việt mới qua còn yếu, bị bắt nạt (cùng kiểu với cách hắn từng giúp người khác — có thể cài thêm một hai người Việt khác hắn từng giúp).
+  - Các câu trêu lưu manh là thói quen miệng, trêu cho vui, cho Hiền tức; không đi kèm hành động theo đuổi (không tặng quà để tán, không tỏ tình, không ghen ra mặt, không giành giật).
+  - Hắn tự nói với mình (và có thể nói với Linh hoặc Hiền) rằng Hiền là "con nhỏ mới qua cần người che", không phải đối tượng. Hiền là người chủ động trước (mục tỏ tình bị từ chối ở Phần 2 khớp với ý này: hắn từ chối vì đã định ở Úc thì không nghiêm túc với ai).
+  - Khi viết lại hoặc viết tiếp: những việc hắn làm cho Hiền (đón sân bay, dù, bánh kem) phải đọc được như lòng tốt kiểu anh lớn với đồng hương, người đọc thấy nhiều hơn thế nhưng hắn không thừa nhận.
 - **Thái độ của Hiền với Phong phải rõ ràng ở từng giai đoạn** (user chốt 2026-12-19). Người đọc phải thấy được Hiền đang ghét, đang yêu hay đang từ chối qua lời nói, hành động và cử chỉ, không chỉ qua suy nghĩ mơ hồ kiểu "cô không biết vì sao".
   - **Lúc ghét (Phần 1, đầu Phần 2):**
     - Nói thẳng, nói gắt: "Tui không cần ông", "Ông càng giúp, tui càng khổ".
