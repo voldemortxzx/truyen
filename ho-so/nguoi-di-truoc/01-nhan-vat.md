@@ -27,7 +27,7 @@ Mọi chi tiết đã có trong "Người Đến Sau" là chuẩn, xem `ho-so/ng
   - Phong tin rằng giữ ai lâu thì người đó sẽ đi, nên không giữ ai.
   - Xác định những năm ở Úc là để chơi bời, không quen ai nghiêm túc. Không chủ động tán Hiền; giúp Hiền như giúp những người Việt mới qua còn yếu, bị bắt nạt. Trêu lưu manh chỉ là thói quen miệng.
   - Những người Việt mới qua Phong từng che (cài ở ch11, ch13): **thằng Tùng** Year 10, ba mẹ ở Cần Thơ (bị nhốt phòng thay đồ; sinh nhật cũng được nhờ chú Lâm mua bánh); **một chị du học sinh ở Footscray** bị chủ nhà giữ tiền cọc. Gốc: năm 15 tuổi mới qua, Phong bị ba thằng chặn trong hẻm ở Box Hill lột ví, không ai che. Lý do bỏ con nhỏ váy trắng (ch21): nó bắt đầu hỏi giờ giấc, rủ về Thượng Hải ra mắt — "đứa nào bắt đầu tính thì anh thôi sớm".
-- Học rớt nhiều môn, lặp lại năm, mãi 2019 mới xong cử nhân. Ba kéo về làm Giám đốc khối Phân tích – Đầu tư, đúng khối Hiền đang làm.
+- Dự bị rớt 2 môn (2011); cử nhân Thương mại xong cuối 2013 (4 H1 năm cuối); 2/2014 làm môi giới ở Melbourne; 7/2014 học thạc sĩ Tài chính bán thời gian do ba ép, rớt 2 môn cuối 2014, học lại đậu giữa 2015, rớt 2 môn + cảnh cáo học vụ cuối 2015 sau chia tay; học lại kéo dài, mãi 2019 mới xong thạc sĩ. Ba kéo về làm Giám đốc khối Phân tích – Đầu tư, đúng khối Hiền đang làm.
 - **Tật:**
   - Cười nửa miệng.
   - Xoay cái bật lửa Zippo của mẹ để lại (không hút thuốc).

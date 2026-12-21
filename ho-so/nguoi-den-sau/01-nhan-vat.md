@@ -34,7 +34,7 @@ Nguồn gốc: dàn ý của user ở `cap-3.txt` + các chỉnh sửa user ch�
 - **Tật:** ghi chép bằng bút nhiều màu, gạch chân ngay ngắn. Khi giận thì mím môi rồi nói rất lịch sự.
 
 **Lê Phương Thanh** (Thanh)
-- Cao ráo, rất xinh, hay trừng mắt nên con trai không dám lại gần. Bạn thân của Hiền.
+- Cao ráo (cao nhất đám con gái), rất xinh, da trắng (dù ở Sài Gòn nắng; khi đi nắng thì cháy đỏ chứ không đen), hay trừng mắt nên con trai không dám lại gần. Bạn thân của Hiền.
 - Ở với ông bà ngoại (nhà ở Tân Bình). Ba mẹ ly hôn, ba hay đi công tác, mẹ có gia đình mới.
 - Bề ngoài dữ dằn, nội tâm thiếu tình thương. Học không giỏi, thích vẽ áo quần ra lề tập (sau học thiết kế thời trang).
 - **Tật:** khi xúc động thì quay đi nhìn chỗ khác. Nhéo hông người khác. Nói "kệ tui" với bạn gái, "kệ tao" với con trai. Lỡ nói "tui – mấy người" với Giang là dấu hiệu cô mất bình tĩnh (ch3).
