@@ -33,6 +33,8 @@ Mọi chi tiết đã có trong "Người Đến Sau" là chuẩn, xem `ho-so/ng
   - Xoay cái bật lửa Zippo của mẹ để lại (không hút thuốc).
   - Mẹ tên **Hạnh** (bà Hạnh), mất năm Phong 12 tuổi. Nhà cũ: căn nhà ba lầu cuối hẻm đường Huỳnh Văn Bánh, Phú Nhuận; sáng nào bà cũng dắt Phong ra xe **bánh mì ông Sáu** đầu hẻm (ông Sáu mất ~2009, con trai bán tiếp), Phong ghét hành. Hiền biết tên bà từ 7/7/2011 qua con ông Sáu nhưng giấu, chờ Phong tự kể (ch20).
   - Ba Phong cưới vợ mới (dì) 15/5/2011, tiệc khách sạn Q1.
+  - (ch27) Bà Hạnh hát nhạc Trịnh ở phòng trà đường Tự Do cũ, giọng trầm. Ba Phong hồi đó nghèo, làm văn phòng nhỏ, để dành 3 tháng lương mua Zippo khắc chữ H–N tặng. Má không hút thuốc, dùng thắp nhang và đốt nến sinh nhật cho Phong. Ung thư máu 14 tháng, mất tháng 3 năm Phong lớp 7. Phong kể cho Hiền 15/12/2011 ở bờ sông Yarra.
+  - ATAR Hiền 96,7 (15/12/2011), học Tài chính ĐH Melbourne. Linh 91,4.
   - Gọi Hiền là "lớp phó" để chọc.
 - Sau khi về nước không quen ai, dù rất nhiều cô gái chủ động.
 - **Bá đạo, mạnh mẽ:** nhận lỗi thẳng, không quỳ, không xin. Trước ba Hiền, Phong giữ lễ nhưng không nhún: "Con không tới để xin. Con tới để thưa là con sẽ cưới Hiền."
@@ -47,7 +49,7 @@ Mọi chi tiết đã có trong "Người Đến Sau" là chuẩn, xem `ho-so/ng
 - **Linh:** bạn cùng lớp ở Úc, nhà Footscray, giỏi Toán, thẳng tính, ăn phở đường Hopkins. Ghét Phong trước cả Hiền, và là người đầu tiên thấy Phong đổi.
 - **Nhóm bắt nạt ở trường trung học:**
   - **Chloe** (người Úc, đội trưởng đội bóng lưới).
-  - **Vivian Lê** (Việt kiều đời thứ hai, chê giọng "mới qua" của Hiền, ghét Hiền vì từng bị Phong bỏ sau một đêm năm 2009; ba mẹ là thuyền nhân làm móng ở Springvale; có chương góc nhìn riêng (ch14), từ đó thôi gây chuyện).
+  - **Vivian Lê** (Việt kiều đời thứ hai, chê giọng "mới qua" của Hiền, ghét Hiền vì từng bị Phong bỏ sau một đêm năm 2009; ba mẹ là thuyền nhân làm móng ở Springvale; có chương góc nhìn riêng (ch14), từ đó thôi gây chuyện). (ch32: tên ở nhà Vân; tiệm Lê's Nails đường Springvale; ba má vượt biển 1981; chính nó tung tin đám cưới ba Phong 5/2011; học năm nhất Thương mại ĐH Melbourne 2012)
 - **Ở Nam Thiên:**
   - **Chị Diễm:** trưởng phòng, người dìu Hiền.
   - **Anh Khôi:** đồng nghiệp ganh, đồn Hiền "leo giường sếp".
