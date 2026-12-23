@@ -69,6 +69,7 @@ Mọi chi tiết đã có trong "Người Đến Sau" là chuẩn, xem `ho-so/ng
   - Riêng hai người: Phong "anh – lớp phó", Hiền "tui – ông" hoặc "tôi – anh" khi giận (lạnh, lịch sự).
 - **Yêu lại (từ 2021):** "anh – em", không đổi nữa.
 - Hiền với bạn gái: "tui – bà". Ba Hiền: "ba – con".
+- Hiền và cả nhà Hiền gọi mẹ Hiền là "mẹ" (ba Hiền nói "mẹ con"). Chữ "má" chỉ dùng cho má Phong (bà Hạnh) và má của Linh, Tùng, Vivian, Trâm.
 
 ## Giới hạn
 

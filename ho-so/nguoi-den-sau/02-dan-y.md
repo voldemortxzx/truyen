@@ -18,6 +18,8 @@ Góc nhìn: phần đầu chủ yếu qua Giang và Hiền, từ năm 11 trở �
 12. Tổng kết lớp 10: Toán 10.0, phụ huynh và cả lớp bất ngờ.
 - **Chú ý chống lặp:** đánh nhau tối đa 3 trận cả phần 1, mỗi trận một lý do và một kiểu kết khác nhau (trận 1 chứng tỏ bản lĩnh; trận 2 vì người khác → thành trùm; trận 3 cứu Bình → có thêm bạn). Văn nghệ, thể dục mỗi thứ viết kỹ một lần rồi lướt.
 
+- **Chèn thêm (user chốt 2026-12-23, làm dày giai đoạn yêu thầm):** ch13 "Đĩa cơm tấm một người" (Thanh, 3/2009): hàng vạch giữ lời hứa, ba tối thứ Bảy thấy Giang ăn cơm tấm một mình, tối mưa ngồi ghế nhựa đỏ. Nội tâm kỹ, Thanh tự gọi mọi thứ bằng tên khác ("tội nghiệp", "lịch sự").
+
 ## Phần 2: Hè 10 → lớp 11 (6/2009–6/2010)
 13. Hè: nhóm đi học thêm, Giang ở nhà chơi game, viết code. Rảnh thì cả nhóm đi ăn, cà phê.
 14. Đầu năm 11: lao động dọn vệ sinh lớp, hát khai giảng. Giang không đi sinh nhật Thanh (15/6, hè) và Uyên.
@@ -26,6 +28,9 @@ Góc nhìn: phần đầu chủ yếu qua Giang và Hiền, từ năm 11 trở �
 17. **Các buổi hẹn hò (thêm theo ý user):** giấy chọc nhau trong lớp, chở đi học chính và học thêm, ăn uống, công viên. **Giang yêu thật lúc nào không hay. Đây là mối tình đầu hắn nghiêm túc, nên rất sâu đậm.** Cần một khoảnh khắc hắn tự nhận ra (ví dụ lần đầu ghen, lần đầu sợ mất).
 18. Thanh nhìn sự chăm sóc của Giang dành cho Hiền (giảng toán, mua nước giờ thể dục, chỉ kỹ thuật), thay đổi cách nhìn, yêu thầm, chỉ âm thầm dõi theo.
 19. Cuối năm 11: học lực Hiền giảm, gia đình cấm, cho đi Úc du học rồi định cư. Hiền nghe lời, chia tay, không muốn yêu xa. Hè 2010 ra sân bay: Giang và Thanh đứng xa, không dám lại gần.
+
+- **Chèn thêm (user chốt 2026-12-23):** ch17 "Vẽ tiếp đi" (Thanh, 8–10/2009): nghe Lãng tử Pleiku trên máy ông ngoại, lập but_chi_xam, bình luận 3g12. ch18 "Ba mươi hai phút" (Thanh, 17/10/2009–7/1/2010; tách từ ch17 theo user): sinh nhật Uyên ("Giang nói có"), đo may gi lê hội diễn 20/11/2009, may đầm xanh rêu, 32 phút. ch22 "Mười bảy tuổi" (Thanh, 5–16/6/2010): giữ bí mật Melbourne cho Hiền 10 ngày, sinh nhật 17 ở nhà ông bà ngoại (Giang đến, tặng thước dây), Thanh thoáng nghĩ xấu rồi tự hứa lần hai, Hiền nhờ "để ý nó giùm".
+- **Đánh số lại:** sau khi chèn, truyện có 63 chương (ch17 tách đôi thành 17–18); số chương trong cả ba file hồ sơ đã đổi theo (so với bản 59 chương: cũ 13–15 → 14–16, cũ 16–18 → 19–21, cũ 19–59 → 23–63).
 
 ## Tuyến phụ: diễn đàn gocphuong.net (user chốt 2026-12-15)
 - **Chỉ chèn khi có sự kiện, không lạm dụng.** Không viết cảnh khung chat/diễn đàn ở mọi chương; tối đa một đoạn ngắn khi diễn đàn gắn với một chuyện đang xảy ra.
@@ -37,7 +42,7 @@ Góc nhìn: phần đầu chủ yếu qua Giang và Hiền, từ năm 11 trở �
   - Ý 21–22: Thanh để lại bình luận đầu tiên bằng nick but_chi_xam dưới một bài thất tình, trước đêm say.
   - Ý 26 (công khai với Thanh): bài hát đầu tiên "Cho người vẽ váy" — cả trường biết but_chi_xam là ai.
   - Ý 28b: chuyển giao diễn đàn cho nhà trường khi ra trường.
-- Đã dùng: ch15 (làm diễn đàn, ra mắt, khung chat đời sống, cô Dung chấp thuận, but_chi_xam), ch17 ("Cho người chấm điểm"), ch18 (thầy cô + Bài toán của tuần; Thanh nghe nhạc), ch19 ("Ngày mai em đi"), ch20 (giờ đăng bài 3g sáng, Huy chép giờ; Hiền nghe từ Melbourne), ch21 (bình luận đầu tiên của but_chi_xam), ch22 (Giang xem 43 bức của but_chi_xam), ch24 (Thanh xóa hết 43 bức; Giang không khôi phục). ch28 ("Ba đường chỉ xanh" — "Cho người vẽ váy", chủ đề truy tìm, thầy Tuấn bình luận). ch33 (Bích "Cho người cầm máy quay"), ch34 (**BÀN GIAO XONG**: phong bì mật khẩu cô Dung giữ, Lãng tử Pleiku chỉ đọc, Hiền giữ quyền điều hành Tủ tài liệu). Còn: Uyên nghe lại bài cũ (có thể bỏ vì Uyên–Bình đã thành); Bích hát ở Góc nhạc; 28b chuyển giao.
+- Đã dùng: ch16 (làm diễn đàn, ra mắt, khung chat đời sống, cô Dung chấp thuận, but_chi_xam), ch17 (Thanh nghe "I'm Yours", lập but_chi_xam, "Đẹp. Vẽ tiếp đi." từ phía Thanh), ch20 ("Cho người chấm điểm"), ch21 (thầy cô + Bài toán của tuần; Thanh nghe nhạc), ch23 ("Ngày mai em đi"), ch24 (giờ đăng bài 3g sáng, Huy chép giờ; Hiền nghe từ Melbourne), ch25 (bình luận đầu tiên của but_chi_xam), ch26 (Giang xem 43 bức của but_chi_xam), ch28 (Thanh xóa hết 43 bức; Giang không khôi phục). ch32 ("Ba đường chỉ xanh" — "Cho người vẽ váy", chủ đề truy tìm, thầy Tuấn bình luận). ch37 (Bích "Cho người cầm máy quay"), ch38 (**BÀN GIAO XONG**: phong bì mật khẩu cô Dung giữ, Lãng tử Pleiku chỉ đọc, Hiền giữ quyền điều hành Tủ tài liệu). Còn: Uyên nghe lại bài cũ (có thể bỏ vì Uyên–Bình đã thành); Bích hát ở Góc nhạc; 28b chuyển giao.
 
 ## Phần 3: Lớp 12 (hè 2010–7/2011)
 20. Giang suy sụp: tránh nhóm bạn, vùi vào máy tính, game, bia rượu.
