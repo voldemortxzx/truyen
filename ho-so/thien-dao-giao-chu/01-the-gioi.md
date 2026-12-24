@@ -101,7 +101,7 @@ Mỗi cảnh giới từ Trúc Cơ có sơ kỳ, trung kỳ, hậu kỳ, viên m
 | Kim Sang Linh Cao | Cầm máu, liền xương | | Về sau bán ra ngoài, gây tiền cho Thiên Đạo giáo |
 | Diên Thọ Đan | Kéo dài tuổi thọ | | **Chỉ cho vợ và người thân** |
 
-- **Trận đã dùng (tới ch36):** Tiểu Tụ Linh trận (đá cuội → nâng thành **Tụ Linh trận 9 đinh sắt** ở ch36), Mê Tung trận, Noãn Dương trận, trận giữ hỏa, cấm trận báo động (đồng tiền; 8 đá cuội quanh tường ch31), **Tỏa Túc trận** (ch28), **Chướng Nhãn trận** (3 lá trúc, ch33).
+- **Trận đã dùng (tới ch36):** Tiểu Tụ Linh trận (đá cuội → nâng thành **Tụ Linh trận 9 đinh sắt** ở ch36), Mê Tung trận, Noãn Dương trận, trận giữ hỏa, cấm trận báo động (đồng tiền; 8 đá cuội quanh tường ch31), **Tỏa Túc trận** (ch28), **Chướng Nhãn trận** (3 lá trúc, ch33), **Mê Tung trận lớn** 12 đá cuội phủ 3 mẫu (ch42, bị Huyết Ngô phá bằng tai), **Tĩnh Âm trận** 9 đinh nuốt mọi âm thanh (ch47).
 - **Đan dược, thuốc đã dùng:** Tẩy Tủy Đan, Thanh Tâm Đan, Ôn Mạch Đan, **Kim Sang cao** (+ biến thể thuốc bỏng), **Tẩy Tủy thang** (1/10 Tẩy Tủy Đan, cho gia binh).
 
 ### Thiên tài địa bảo, linh mạch (bản đồ tài nguyên = bản đồ đường đi của truyện)
@@ -109,6 +109,9 @@ Mỗi cảnh giới từ Trúc Cơ có sơ kỳ, trung kỳ, hậu kỳ, viên m
   - Giếng cổ hậu viện Diệp phủ: một **linh nhãn nhỏ**, vốn là móng một đạo quán đời trước đã sụp, Diệp phủ xây đè lên.
   - (ch36) **Sợi mạch linh khí mảnh dưới đáy hồ Tây**, nuôi linh nhãn giếng cổ, chạy qua đáy hồ Trúc Bạch (chỗ cách bờ nam 30 sải, sâu 2 con sào — nước bùn nhà thợ rèn Vũ Đồng dùng tôi thép, thép màu xanh xám như lưng cá trắm, hợp làm trận khí).
   - Hầm Tống ở mỏ Bình Gia: sâu 7 trượng, vách có linh thạch vụn (ch29; Diệp Chiến gửi về ~3 cân ở ch36).
+  - **Hầm Tống ở Bình Gia (ch59)**: có tu sĩ Tống đào xuyên đoạn đã lấp (lỗ tròn vách nhẵn như nung), lấy 1 túi linh thạch đêm 28 tháng Sáu; vòng cấm trận 7 đinh quanh miệng hầm (đinh 4 bị sửa, rồi hắn gài vòng văn tán tu làm bẫy).
+  - **Ải Chi Lăng (ch58–60)**: thung lũng hẹp giữa 2 dãy núi đá vôi; quan đạo rộng 5 ngựa, khúc hẹp 2 ngựa (suối sát chân tây); 3 hang sườn tây (hang 2 chứa 50 người); rừng trúc lưng chừng sườn đông; miếu đá ong không tên thờ tử sĩ; đường mòn hái thuốc lên núi.
+  - **Đáy hồ Trúc Bạch** (ch49): cách bờ nam 30 sải, sâu 2 con sào; khe linh mạch trong đất sét; **linh sa** (hạt to bằng hạt đậu, xám vàng, mỗi hạt ~1/10 mảnh linh thạch vụn, hàng nghìn hạt; đã lấy 1 vốc rải vào Tụ Linh trận). Có **cá chình 3 trượng có linh tính** (nửa cá nửa linh thú) canh giữ — sinh vật linh tính đầu tiên ở thế giới này.
   - Tản Viên sơn: một nhánh linh mạch.
   - Mỏ vàng biên Lạng Sơn có **linh thạch lẫn trong quặng**: đây là lý do Tống thèm mỏ, và là thứ Diệp Thần cần.
 - **Đại Tống:** Nga Mi sơn (linh mạch trung phẩm, phái Nga Mi chiếm mà không biết), Huyết Sâm ở Thục Trung, Long Tiên Thảo ở Động Đình.
@@ -136,8 +139,11 @@ Mỗi cảnh giới từ Trúc Cơ có sơ kỳ, trung kỳ, hậu kỳ, viên m
     - "Tuyết Áp Chi Đầu": từ trên chém xuống, lực dồn mũi kiếm.
     - "Nhất Điểm Hàn Tâm": đâm điểm huyệt Đản Trung.
     - (ch16) Mai bước trên nước để lại hoa băng năm cánh. Chỗ hở của Mai: hơi thở chậm hơn kiếm nửa nhịp, Diệp Thần chỉ "thở trước, rồi mới ra kiếm".
-  - Tâm pháp **Băng Cơ Quyết**: nội lực hàn, làm chậm khí huyết đối thủ.
+    - **"Hàn Mai Thổ Nhụy"** (ch63, Mai tự nghĩ từ Dẫn Tức pháp): xoay vòng, thở ra 5 nhịp, kiếm làm hơi ẩm đông thành vườn hoa băng năm cánh sắc như dao, mọc tới đầu gối, khép vào giữ chân đối thủ.
+  - Tâm pháp **Băng Cơ Quyết**: nội lực hàn, làm chậm khí huyết đối thủ. (ch64) **Nguồn gốc**: sư tổ khai phái (ni cô Yên Tử, ~200 năm trước) học từ một người lạ phương bắc "đi trên tuyết không để lại dấu chân"; tâm pháp 3 trang, chỉ chép được 2 trang rưỡi, **thiếu nửa trang cách thở ra** → váng băng ở Lao Cung, Khí Hải, "nửa nhịp" của mọi đệ tử Hàn Mai. Là bản thiếu của một tâm pháp tu chân (→ Băng Linh Quyết).
 - **Tản Viên kiếm phái:** kiếm nặng, chính khí, thân võ tướng.
+- (ch52) **Chỗ yếu của Băng Cơ Quyết**: dạy hít và giữ, không dạy thở ra → khí lạnh đọng ở Lao Cung, Khí Hải thành váng băng → nửa nhịp chậm của đệ tử Hàn Mai. Dẫn Tức pháp (thở ra 5 nhịp) chữa được.
+- (ch52–54) **Độc chưởng Thiết Sa + nước độc rết** (Ngô Công đường): tay đỏ thẫm, nứt, gặp nước sủi; mạnh lên rất nhanh, 1 năm độc ăn vào xương, 2 năm không cầm được đũa. Chữa: nước vôi trong + linh khí đẩy độc.
 - **Phi Vân sơn trang** (núi Tản Viên, nhà của Tô Mộ Vân): khinh công đứng đầu Đại Việt. **Phi Vân kiếm pháp**: kiếm hẹp dài mỏng như lá lúa, kiếm khí có hình mây. Các thức đã dùng: "Bạch Vân Xuất Tụ" (dải kiếm khí như mây cuộn ra ống tay áo), "Lưu Vân Trảm Nguyệt" (lộn trên không, kiếm khí trăng khuyết). Thêm (ch16): "Vân Bộc Thiên Trùng" (kiếm khí đổ như thác mây). Ch12: "Nhạn Trận Hoành Không" (7 đạo kiếm khí như đàn nhạn). Sau núi có **vách Ôn Tuyền** (30 trượng, đá nóng, hồ nước nóng dưới chân) mọc **Xích Dương Sâm**; **suối Ngọc Tuyền** có linh khí; dược viên do **lão Lã** giữ 40 năm. Trang chủ **Tô Hành Vân** (ch21): ~50 tuổi, **Tông sư**, áo xám vải thô, đi trên mặt nước không gợn sóng, khí hóa hình **hạc trắng**; nuôi một con hạc 12 năm (hạc bay tới đâu, ông tới đó); mẫu thân Tô đã mất, để lại 3 vò rượu nếp cái hoa vàng (còn 2). Dự trữ: "Vạn Lý Vân Thâm" (kiếm khí giăng thành biển mây, chỉ dùng khi Tô Mộ Vân lên Tông sư).
 - **Kim Bảng lâu**: trung gian treo bảng thưởng giang hồ ở Thăng Long. Người treo thưởng gửi hồ sơ, kiếm khách nhận việc, lầu lấy phần trăm. Ngô Công đường dùng nó để mượn tay người khác (ch6).
 - **Lương thị thương hội** (bến Hà Khẩu): dãy kho gạo, lụa, hương liệu; thuyền đi Khâm châu (Tống) 2 chuyến mỗi tháng. Kho số 3 xây đá ong, mái hai lớp ngói, 2 ô thông gió sát nóc, đêm có người Ngô Công đường canh (ch10–12).
@@ -156,6 +162,10 @@ Mỗi cảnh giới từ Trúc Cơ có sơ kỳ, trung kỳ, hậu kỳ, viên m
   - **Đã bắt đầu (ch17):** 5 người đầu tiên — A Phúc, Trịnh Cương, Đinh Sửu, Lý Bảo, Mặc Nhi; Trịnh bá dạy quyền, Diệp Thần dạy **Dẫn Tức pháp** (hít 3 – giữ 2 – thở 5, nền thấp nhất của Thái Huyền Kinh, không cần linh căn).
 - **Giai đoạn 2 (biên ải):** "Hắc Giáp doanh" 500 người.
   - Trận pháp tu chân giản lược thành trận hình quân sự: Cửu Cung trận, Bát Môn Kim Tỏa.
+  - **Hộ Viện trận (ch67)**: trận lớn nhất của Diệp Thần ở thế giới này, quanh giếng cổ Diệp phủ — vòng ngoài 12 đá cuội (tường vườn sau, cách 30 bước), vòng trong 9 đinh thép xanh (cách giếng 9 bước), 9 đường văn khắc chìm dưới gạch phủ rêu; **trận nhãn = linh nhãn đáy giếng** (giếng còn thở thì trận còn đứng). Kẻ không mang dấu trận thấy đường dài vô tận, chân nặng dần tới gần giếng; giữ chân, không giết. Dấu trận: đồng tiền 9 vòng văn (Mai giữ). Báo động: 1 viên đá cuội nhỏ trong tay áo hắn.
+  - **Điện Thiên An (ch68–69)**: trước điện là sân chầu (bày sa bàn cờ trận); sau long sàng treo tranh lụa Chi Lăng lần 1 (46 năm trước, góc dưới trái có Diệp Khang trẻ). Vua hỏi chuyện riêng ở **Cần Chánh điện**. Vua soi gương đồng đời tiên đế trong tẩm cung.
+  - **Cần Chánh điện (ch72)**: gian nhỏ, án thư đầy sớ, giá sách, chậu lan kiếm, cửa sổ nhìn ra hồ sen trong cung. **Phố Hàng Bồ**: hiệu thuốc mới của Huyết Ngô.
+  - **Tu sĩ ở thế giới này (ch70–71)**: dùng đồ tán tu rẻ của Thiên Huyền giới (Dạ Minh đăng) như báu vật; phương bắc cũng thiếu linh thạch; Biện Kinh có người "cần đá sáng" sai tu sĩ LK9 đi lấy.
   - Vũ khí luyện bằng quặng có linh thạch, sắc hơn đao thường.
 - **Giai đoạn 3 (Tống):** Thiên Đạo giáo lập ở Giang Nam.
   - Bên ngoài là giáo phái chữa bệnh, bán thuốc, cứu đói.
