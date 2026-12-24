@@ -6,6 +6,7 @@ Truyện trinh thám kiếm hiệp, bối cảnh Đại Việt thời Lê Thánh
 - Lúc tra án thì nghiêm túc, chặt chẽ. Manh mối phải hiện ra trước mắt người đọc trước khi được giải.
 - Lúc ngoài án (đi đường, ăn uống, nghỉ trọ) thì đùa giỡn, vui vẻ.
 - Tình cảm nhẹ nhàng.
+- **Ghi sổ (user nhắc 2026-12-24):** sổ của Vy ghi chứng cứ thì giữ, vì là manh mối. Trò đùa "Cẩn mở sổ bệnh án ghi một dòng" chỉ dùng ở mốc lớn của tuyến tình cảm hoặc lúc kết vụ, khoảng 3–4 vụ một lần, không dùng ở hai chương liền nhau. Đã gỡ ở ch45, 76, 81, 84, 95, 102.
 - Xưng hô theo văn phong kiếm hiệp, xem memory `wuxia-xung-ho`: ta, ngươi, tại hạ, huynh, đệ, cô nương, lão, tiểu nhân, tiểu nữ. Không dùng em, tôi, mẹ, cha.
 
 ## Bộ ba chính

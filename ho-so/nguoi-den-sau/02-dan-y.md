@@ -72,3 +72,5 @@ Góc nhìn: phần đầu chủ yếu qua Giang và Hiền, từ năm 11 trở �
 39. Một năm sau cưới ở Sài Gòn: ba mẹ hai bên, bạn cấp 3, bạn đại học, thầy cô cũ. Hiền đến, Thanh khựng lại; Giang nắm tay cô. Hiền chúc phúc rồi đi về phía nhóm bạn cũ.
 40. Con gái đầu lòng (hay cười nhếch mép), ba năm sau con trai (hay trừng mắt). Chuyển về Gia Lai. Giang vào Viettel, có đóng góp quan trọng, được đặc cách phong quân hàm Thượng úy. Ba hắn xúc động không nói nên lời. Khúc mắc năm nào đã hết.
 41. Năm 30 tuổi: gửi con cho ông bà, quay lại Sài Gòn. Thăm trường Nguyễn Chí Thanh, đứng ngoài trường Công nghiệp. Họp lớp ở quán cà phê; Hiền giới thiệu chồng sắp cưới là Phong (bạn thời du học, nay là sếp của Hiền). Cả nhóm chúc mừng.
+
+- **Ghi sổ (user nhắc 2026-12-24):** sổ quỹ của Thùy chỉ mở ở các mốc của tuyến "Giang nợ" (ch56, ch60) và trang Tết (ch54). Không chêm "Thùy mở sổ ghi thêm" vào mọi cảnh tụ tập. Đã gỡ ở ch49 và ch55.
