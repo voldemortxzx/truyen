@@ -8,6 +8,7 @@
   - Với người nhà gọi "phụ thân", "mẫu thân", "đại ca", "tổ mẫu", "Ngưng nhi". Trước mặt tổ mẫu và mẫu thân hắn xưng "con", "tôn nhi".
 - **Người kể:** gọi Diệp Thần là "hắn", nữ nhân là "nàng", kẻ địch là "y" hoặc "gã".
 - **Gọi nữ nhân trong thoại** (user chốt 2026-12-24): khi **chưa thân thiết**, Diệp Thần và người khác gọi **"cô nương", "Mai cô nương", "Mai tiểu thư", "Tô cô nương"**; nhắc tới ngôi thứ ba thì "cô ấy", "cô ta", "tiểu thư ấy". **Không gọi "nàng" trong lời thoại** khi chưa thân (chữ "nàng" chỉ dùng trong lời người kể). Chỉ khi đã đính ước hoặc rất thân mới chuyển sang gọi "nàng". Đã rà và sửa ch2–32.
+- **Sau khi cưới (từ ch101, đề xuất của Claude, chờ user xác nhận):** Diệp Thần gọi Mai là **"nàng"** trong thoại, riêng tư có thể gọi **"Tuyết Yên"**, trêu thì **"phu nhân"**; Mai gọi hắn **"ngươi"** khi thường/khi cáu, **"phu quân"** khi nghiêm hoặc xúc động. Các nữ nhân chưa thân (Tô…) vẫn là "cô nương".
 - **Gọi thiếu nữ nhỏ tuổi** (user chốt 2026-12-24): trong lời kể và lời thoại dùng **"tiểu cô nương"** (con nhà quan, công chúa, Ngưng nhi, Ngọc Khuê…), nha hoàn thì "tiểu nha đầu"; **không dùng "cô bé"**. Trẻ con nghèo ngoài phố (Mít, Hến) có thể gọi "con bé" trong lời người lớn bình dân. Đã sửa ch3, 5, 34, 36, 39, 48, 56, 57, 62.
 - **Võ quan, người giang hồ:** "tại hạ", "lão phu", "bổn tướng", "bổn cô nương"...
 - **Không dùng từ hiện đại trong thoại**, trừ khi Diệp Thần độc thoại so sánh với Thiên Huyền giới. Hắn không đến từ thế giới hiện đại.
@@ -207,6 +208,14 @@
   - Đường chủ là **Huyết Ngô**: chưa ai thấy mặt, Tuyệt đỉnh. **(ch30) Lộ diện có chủ đích: là lão bộc cầm ô của Hoàng phủ** (gầy, tóc hoa râm, lưng còng, áo vải xám, mắt đục như mắt cá chết; liễm tức tới mức thần thức trượt qua như chỗ trống; khí cơ hẹp, sâu, lạnh như máu đông, tanh như sắt gỉ). Nghe lén được thì thầm cách 10 bước ở văn đài. Để lại con rết đỏ bẻ gập trên bậc thềm Diệp phủ.
   - Sát thủ xăm rết đỏ cổ tay, dùng Truy Hồn Đao.
 - **Đại Việt có một Đại tông sư:** Quốc sư Tuệ Minh, chùa Phổ Minh. Không rõ phe; là người duy nhất ở Đại Việt về sau nhận ra Diệp Thần "không phải võ giả".
+
+## Vùng biên và phía Tống (bổ sung ch149–158)
+- **Giám chính Tư Thiên giám họ Chu**: 70 tuổi, **người thường, không tu**; gậy trúc, mắt đục, phổi yếu. Cân đá cho đèn ăn suốt 30 năm, ghi vào **sổ bìa đen**. Sợ đèn sắp tắt thì cửa sẽ mở. Đã ghi "Chặt cây: sai". Không thở ("người cân đá thì không được ăn đá"). Định xin vua Tống mời sứ bộ Đại Việt sang Biện Kinh vào mùa xuân. Rời Ung châu ngày 2/10.
+- **Tôn Dịch**: nói tiếng Việt lơ lớ. Gọi DT là "thằng béo". Hay nói "ta là lính". Thở được 5 nhịp. Bị Kinh lược sứ giữ ở Ung châu, "bị bảo là bệnh" (từ 10/10). Từ tháng Mười một bị giáng làm người giữ đồn biên 60 người, mất thẻ bài; mùa xuân không dẫn quân lên Chi Lăng được. Có con trai 12 tuổi ở Ung châu.
+- **Lão Hà**: lính già 30 năm ở đồn Tống, nay nấu cơm cho đồn. Nói tiếng Hán lẫn tiếng Tày. Ngồi ở mặt bắc cột mốc, ủ rơm cho chồi dẻ.
+- **Thạch**: thân binh của Diệp Chiến, đi theo DT.
+- **Đội trưởng trại thứ ba**: khoảng 30 tuổi, mất vành một bên tai, thiếu một chiếc răng. Là người đã đáp "thở" và giơ ngón tay đếm nhịp cho lính Tống.
+- **Mẹ Cát**: người Tày, ở bản Thất Khê. Nhớ bài lượn ru đất. Hay chê DT gầy. Đã về lại bản để dạy lượn.
 
 ## Không có phản diện từ thế giới cũ
 - Thiên Huyền giới không xuất hiện trong truyện, trừ ký ức (user chốt 2026-12-24).
