@@ -13,7 +13,7 @@
   - Kiểm `wc -w`.
 - **Kiểm giọng kiếm hiệp — chạy trên TOÀN TRUYỆN sau mỗi đợt, không chỉ trên chương mới.** Kết quả phải là 0, trừ các ngoại lệ đã ghi ở mục "Quy tắc văn phong":
   ```
-  perl -CSD -Mutf8 -ne 'print "$ARGV:$.: $&\n" while /(?<!\p{L})(?<!tuyên )(?<!công )(?:tôi|cậu|bố|anh ấy|chị ấy|cô ấy|cô ta|cô bé|gian chái|đại tẩu|mẹ hắn|mẹ nàng|em gái hắn)(?!\p{L})/g; close ARGV if eof' chuong-*.txt
+  perl -CSD -Mutf8 -ne 'print "$ARGV:$.: $&\n" while /(?<!\p{L})(?<!tuyên )(?<!công )(?:tôi|cậu|bố|anh ấy|anh ta|em trai|em gái|anh em|chị em|chị ấy|cô ấy|cô ta|cô bé|gian chái|đại tẩu|mẹ hắn|mẹ nàng|em gái hắn)(?!\p{L})/g; close ARGV if eof' chuong-*.txt
   ```
   Gọi trống họ: trong lời kể (dòng không mở bằng `– `) và câu dẫn thoại, tìm `Mai`, `Tô`, `Tạ`, `Lý`, `Đào`, `Thẩm` đứng một mình, không kèm tên hay chức danh.
 - **Đăng ký vào `public/data/stories-full.json`** (truyện id 81): chèn sau chương N−1, khớp theo tiêu đề. Sao lưu trước khi sửa. Kiểm JSON bằng `perl -MJSON::PP`.
@@ -22,6 +22,7 @@
   - Thêm bullet theo từng đợt 5 chương.
   - Thêm "kiểu mở chương" `  - chN: …` (đặt trước cụm "Chưa dùng:").
 - **Cứ 5 chương rà lỗi một lần:** đối chiếu chương cũ về ngày tháng, tên, tuổi, ai biết gì.
+- **Cứ 5 chương đếm tỉ lệ tình cảm** (user nhắc 28/12/2026): ít nhất 2/5 chương lấy tình cảm, gia đình làm trục chính, và chương nào cũng có một cảnh riêng tư thật (xem 03-dan-y, "Tình cảm phải thành trục"). Thiếu thì đợt sau phải bù trước khi viết tiếp tuyến đánh nhau, âm mưu. Ghi kết quả đếm vào bullet đợt ở 04-theo-doi.
 
 ## Quy tắc văn phong
 - **Phụ nữ chưa thân:**
@@ -29,11 +30,17 @@
   - Con gái nhỏ nhà tử tế là "tiểu cô nương"; nha hoàn là "tiểu nha đầu".
   - **Không bao giờ dùng "cô bé".** "Con bé" chỉ được dùng trong lời của người lớn bình dân nói về trẻ nghèo.
 - **Không dùng từ "gian chái".** Không dùng từ hiện đại (phút, giây, đường ray…).
+- **Không dùng "cảm ơn", "cám ơn"** (user chốt 28/12/2026). Thay bằng "đa tạ"; khi cần danh từ thì dùng "lời đa tạ". Áp cho mọi tầng lớp.
 - **Không tách câu vụn.** Lời kể không để quá 2 câu cụt (≤3 chữ) liền nhau. Hãy nối bằng dấu phẩy hoặc liên từ. Câu cụt chỉ dùng cho câu chốt, cho lệnh, cho nhịp đếm, hoặc câu mở cảnh.
 - **Gọi tên, không gọi trống họ (lời kể và câu dẫn thoại).** Mai Tuyết Yên → "Tuyết Yên"; Tô Mộ Vân → "Mộ Vân"; Tạ Vô Cấu, Lý Văn Chính, Đào Văn Hựu, Thẩm Tri Viễn → gọi đủ họ tên; "Thôi tiên sinh". Dạng có chức danh vẫn được: "ông Nghiêm", "Kỷ lão", "Phùng lão", "lão Tôn", "Kinh lược sứ Tiêu", "quản sự Giản". **Trong lời thoại và thư từ** thì giữ cách người nói tự gọi: Mộ Vân gọi Tuyết Yên là "Mai" (chi tiết từ ch231/261); thư của Mộ Vân ký "Mai"/"Tô". Cẩn thận chữ "Mai" đầu câu nghĩa là *ngày mai* ("Mai ta đi", "Mai là rằm").
 - **Xưng hô quý tộc, võ lâm theo lối kiếm hiệp.** Không dùng "mẹ hắn", "em gái hắn", "bố", "ông nội", "bà nội" cho nhà họ Diệp, Mai, Tô, quan lại. Thay bằng: lời kể "mẫu thân hắn", "muội muội hắn", "tổ phụ", "tổ mẫu". DT và Tuyết Yên gọi "mẫu thân". Mẫu thân tự xưng "nương". Ngưng nhi gọi "nương". Tổ mẫu tự xưng "ta" (không "bà"). Phạm Đức Lân gọi mẹ mình là "gia mẫu". Mộ Vân: "vò rượu của mẫu thân", "điệu của mẫu thân". **Dân thường** (Cát, Hồ Sinh, Mạnh Thất, bà bán chè, làng muối, lò vôi…) vẫn nói "mẹ", "cha", "ông nội"; không dùng "bố".
 - **Không gọi "cô".** Diệp Thần gọi Tô và Mai là "cô nương"; nhắc tới người khác thì "nàng ấy", "nàng ta"; lời kể gọi thị nữ là "nàng". Chỉ dân thường, trẻ con mới nói "cô" (biệt danh "cô dạy thở" ở làng muối giữ nguyên). "Ni cô" giữ nguyên. Mai là vợ *nhị* ca nên Ngưng nhi gọi "nhị tẩu" (ch72 có câu đùa "đại tẩu" thì DT sửa ngay, giữ).
 - **Dân thường cũng nói giọng kiếm hiệp.** Không dùng "tôi", "cậu", "anh ấy", "chị ấy", "bố".
+- **Anh em, chị em theo lối kiếm hiệp (mọi tầng lớp).** Không dùng "em", "em trai", "em gái", "anh", "anh ta", "anh em", "chị em", "em ruột", "anh họ".
+  - Thay bằng: "đệ đệ", "muội muội" ("tiểu muội"), "huynh đệ", "tỷ muội", "bào đệ", "biểu huynh", "huynh trưởng".
+  - Diệp Hạo gọi Diệp Thần là "đệ", tự xưng "huynh"; nhắc với người ngoài thì "đệ đệ ta". Lời kể gọi Diệp Hạo là "y", không gọi "anh".
+  - Lời kể gọi đàn ông thường dân là "y" (không gọi "anh ta"). Ở làng Quân Sơn, "anh Tư" đổi thành "Tư ca", "anh Thủy" thành "Thủy ca". Diệp Thần gọi dân thường là "ngươi".
+  - Giữ nguyên: "con em thế gia", "Nguyên Anh", "thạch anh".
   - Tự xưng: dân thường xưng "ta". Khi nói với quan hay quý tộc, đàn ông xưng "tiểu nhân", bà già xưng "lão thân". Vợ nói với chồng, hoặc phu nhân nói khiêm, xưng "thiếp".
   - Gọi Diệp Thần: "công tử", "nhị công tử", "quan".
   - Nhắc tới người vắng mặt: "y", "huynh ấy", "nàng ấy".
@@ -67,6 +74,15 @@ Từ đầu truyện đã quy ước viết theo lối kiếm hiệp. Dù vậy,
 | "đại tẩu" thay vì "nhị tẩu" | 4 chương | ch3, 9, 15, 23 |
 | "gian chái" (đã cấm từ trước) | 6 chương | ch4–9 |
 | Lặt vặt | | "anh ấy", "chị ấy", "bố"; tổ mẫu tự xưng "bà" |
+
+**Rà Q4 (ch265–354), ngày 28/12/2026:** lệnh kiểm toàn truyện ra 0 lỗi, trừ "tôi thép" và câu đồng dao ch15. Bộ lọc cũ không bắt được các lỗi sau, phải sửa tay:
+- **"đại tẩu" thay vì "nhị tẩu"** trong thư Ngưng nhi (ch344, 3 chỗ). "Tiểu muội Linh Lung" sửa thành "Triệu tỷ tỷ", vì Linh Lung lớn tuổi hơn.
+- **Mẫu thân tự xưng "ta"** (ch352, 354). Đúng là: nói với con, dâu thì xưng "nương" và gọi "Yên nhi", "Vân nhi"; nói với Diệp Chiến thì xưng "thiếp".
+- **Diệp Hạo xưng "ta" với Diệp Thần** (ch344, 352). Đúng là "huynh".
+- **Tổ mẫu gọi chồng là "tổ phụ con", "ông ấy"** (ch351, 352). Đúng là "tiên phu". Diệp Chiến nhắc cha mình thì nói "phụ thân ta".
+- **Dân thường nói "mẫu thân"**: bà bán chè, người chân thọt (ch350), Hốt Ca (ch326), A Tát (ch327); lời kể "mẫu thân y", "mẫu thân A Tát" (ch324, 327). Đúng là "mẹ".
+- **"con bé" trong lời Tuyết Yên** (ch332, 333). Sửa thành "đứa nhỏ".
+- Bổ sung vào danh sách cần grep: `nương|thiếp` (xưng hô của mẫu thân), `Diệp Hạo nói` (xem Diệp Hạo có xưng "ta" không), `mẫu thân` (xem người nói có phải dân thường không), `con bé`.
 
 **Nguyên nhân:**
 1. **Quy ước "kiếm hiệp" chỉ được ghi thành vài quy tắc lẻ** (cô nương, cô bé, gian chái, xưng hô một số cặp nhân vật), không có danh sách đầy đủ. Ở chỗ không có quy tắc, người viết trượt về giọng văn xuôi Việt hiện đại: "mẹ hắn", "tôi", "cậu", "ông nội".

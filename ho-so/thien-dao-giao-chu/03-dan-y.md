@@ -12,6 +12,13 @@
   - Luyện đan, song tu, thiên tài địa bảo và linh mạch.
   - **Trận pháp**: tụ linh là cách tu hằng ngày; bảo vệ và tấn công dùng trong chiến đấu; trận dân sinh dùng để làm giàu.
 - **Tỉ lệ dự kiến:** khoảng 35% võ hiệp và tu luyện, 25% quân sự và thế lực, 40% tình cảm, gia đình, đời sống.
+- **Tình cảm phải thành trục, không chỉ là gia vị** (user nhắc 28/12/2026: Q1–Q3 thực tế nặng về đánh nhau, âm mưu, chưa đủ cảnh tình cảm). Từ Q4:
+  - **Mỗi đợt 5 chương có ít nhất 2 chương lấy tình cảm, gia đình làm trục chính.** Vụ án, trận đánh chỉ chạy nền hoặc nghỉ hẳn trong các chương ấy.
+  - **Mỗi chương có ít nhất một cảnh riêng tư thật**: hai người nói chuyện không phải bàn việc, có cử chỉ và nội tâm. Bút ký của Tuyết Yên không thay được cảnh này.
+  - **Sau mỗi trận lớn hay mỗi vụ mưu lớn có một chương "thở"**: đời thường, ăn cơm, chữa thương, lễ tết, thư nhà.
+  - **Tình cảm nhiều chiều:** không chỉ Diệp Thần với các nàng, mà cả các nàng với nhau (Tuyết Yên với Mộ Vân, với Linh Lung), Diệp Thần với phụ thân, đại ca, tổ mẫu, mẫu thân, Ngưng nhi, và bạn bè, đồng đội.
+  - **Chất liệu cảnh tình cảm** (đổi luân phiên, không lặp): dạy tu và song tu; chăm khi bị thương; nấu ăn, may vá, sửa đồ cho nhau; quà nhỏ; ghen nhẹ, cãi vặt rồi làm lành; kể chuyện quá khứ, ký ức nghìn năm; thư từ khi xa nhau; lễ tết, sinh nhật, ngày cưới; ba người chung một mái nhà; người nhà chọc ghẹo; một lời hứa nhỏ được giữ.
+  - **Mỗi nàng có cung tình cảm chia bước** (như 6 bước của Tuyết Yên trong 02-nhan-vat), ghi vào hồ sơ trước khi viết quyển nàng xuất hiện; mỗi bước là một cảnh có thật, không tóm tắt.
 
 ## Văn phong (user chốt)
 - **Xưng hô kiếm hiệp, giọng Hán Việt:** ta, ngươi, tại hạ, cô nương, công tử, lão phu, bổn cung... Thoại mở bằng "– ".
@@ -225,6 +232,7 @@ Tuổi: 18–19. Tu vi: **Trúc Cơ sơ kỳ → trung kỳ**. Mai LK2 → LK4. 
 - **Để dành cho các quyển sau:** sợi chỉ tây nam từ bông năm cánh; mặt hồ Tản Viên gợn đêm rằm Chạp; Thôi tiên sinh LK9 đi xuống; việc "hai mươi năm trước mẫu thân cũng gật trước một việc".
 
 ### Quyển 4 — Thảo Nguyên Thiết Kỵ (Đại Liêu, dự kiến ch265–354; Q5–Q8 dời theo khoảng +25 chương)
+- **✅ KẾT QUYỂN 4 ở ch354 "Kịp lúc canh còn nóng"** (đúng 90 chương, ch265–354)
 Tuổi: 20–21. Tu vi: Trúc Cơ viên mãn, chuẩn bị Kết Đan.
 - **Mở Q4 (nối từ kết Q3):** mùa xuân, khi cây dẻ cạnh giếng có 4 lá, DT (19, Trúc Cơ trung kỳ) + Mai (LK4) + Tô lên **Hùng châu** trả mũi tên cho Hồng Ngọc, mang túi đá. Trục: "đất Liêu có ăn được hơi thở không" — mạch bắc Thượng Kinh đang chết, ngọn đèn xưa trong chùa không còn sư. LL vẫn đếm năm thứ nhất của cuộc cá ở phía Tống (thư qua lại; rằm Chạp năm ấy LL ngồi cạnh Giám chính). Tuổi trong Q4 tính lại: 19–20 lúc mở quyển.
 - **Hàn Ngọc Tủy ở Âm Sơn.** Liêu nội tranh, hắn đỡ một phe lên ngôi.
@@ -233,11 +241,100 @@ Tuổi: 20–21. Tu vi: Trúc Cơ viên mãn, chuẩn bị Kết Đan.
   - Hắn thắng cả ba, mỗi trận bằng một cách khác nhau.
   - Nàng dạy Thiên Đạo quân kỵ chiến.
 
-### Quyển 5 — Phá Kim (Kim, ch331–420)
+- **Tuyến tình cảm Q4** (user nhắc 28/12/2026, ưu tiên ngang tuyến Liêu):
+  - **Mộ Vân những tháng đầu làm vợ:** cưới ở ch261 nhưng chưa có cảnh đời thường. Viết cảnh nàng tập ở chung một mái nhà, lần đầu được gọi "phu nhân", cái kiêu của kiếm khách độc hành gặp chuyện vụn vặt trong nhà.
+  - **Dạy Mộ Vân nhập môn tu tiên rồi song tu lần đầu** (mức cảm xúc). Kiếm khí của nàng chuyển dần sang linh khí; Tuyết Yên đứng giữ trận hoặc chỉ đường, vì nàng là người "gật đầu trước". Gọi lại câu "Mái nhà ấy rộng… Bao giờ mỏi chân thì xuống. Cửa không khóa." (ch104, lộ đủ ở ch116, Mộ Vân đáp "Chân ta chưa mỏi"): ch265 Mộ Vân nói "Hôm nay chân ta mỏi rồi".
+  - **Tuyết Yên:** nhắc lại song tu (Q3 không nhắc lần nào), có ít nhất một chương chỉ có hai người, không có việc gì phải làm. Nàng làm chính thất: cảm xúc khi nhường một phần chỗ cạnh hắn, và chỗ nàng không nhường.
+  - **Tuyết Yên và Mộ Vân:** tình tỷ muội có cãi, có giữ thể diện cho nhau, có những chuyện hai nàng giấu hắn.
+  - **Gia Luật Hồng Ngọc:** chia bước như Tuyết Yên (đối thủ → nể → thấy một mặt khác của hắn → thua tim → hai vợ trước chấp nhận). Mỗi bước là một cảnh, ba trận thua chỉ là bước đầu.
+  - **Triệu Linh Lung qua thư:** thư qua lại giữa hai nước, tình cảm chớm nở qua những dòng ngoài sổ sách, chuẩn bị cho nàng vào nhà.
+  - **Gia đình qua thư nhà và một lần về Thăng Long:** tổ mẫu, mẫu thân, Ngưng nhi, Diệp Hạo, Diệp Chiến; mỗi người một cảnh nhỏ.
+
+- **KẾ HOẠCH CHI TIẾT Q4** (Claude lập 28/12/2026 khi bắt đầu viết; năm Q4 = năm sau Q3, từ tháng Hai tới Tết):
+  - **Mốc thời gian lớn:** đi khi cây dẻ có 4 lá (cuối tháng Hai) → cột mốc đầu tháng Ba → rằm Ba ở Ung châu → rằm Tư ở Quân Sơn → Biện Kinh đầu tháng Năm → Hùng châu cuối tháng Năm → thảo nguyên mùa hè → **rằm tháng Bảy: hết hạn cuộc cá một năm** (hạc Thẩm Tri Viễn, thư Linh Lung) → Thượng Kinh mùa thu → trận lớn đầu đông → về qua Biện Kinh → rằm Chạp ở giếng nhà, sinh nhật 20 tuổi → Tết.
+  - **Tu vi:** DT Trúc Cơ trung kỳ → hậu kỳ (giữa quyển, ở Âm Sơn) → viên mãn (cuối quyển, chuẩn bị Kết Đan ở Q5). Tuyết Yên LK4 → LK5 (băng hồ Âm Sơn) → LK6. **Mộ Vân dẫn khí ở ch265, lên LK1 rằm Tư ở Quân Sơn, LK2–3 trên thảo nguyên.**
+  - **Tình cảm (≥2/5 chương làm trục):** dạy Mộ Vân và song tu lần đầu với nàng (Tuyết Yên giữ trận; ch265 Mộ Vân đáp lại câu ch116: "Hôm nay chân ta mỏi rồi."); Tuyết Yên – Mộ Vân tỷ muội; Tuyết Yên có chương riêng với DT; Linh Lung gặp lại ở Biện Kinh, chớm nở, hẹn "đếm xong năm thứ nhất"; **cung Hồng Ngọc 5 bước:** (1) đòi mũi tên, ba trận thua; (2) nể; (3) thấy mặt khác của hắn (ngồi với con ngựa già sắp chết, với đứa trẻ chăn ngựa); (4) thua tim trong trận lớn; (5) Tuyết Yên chọn ("vợ cả chọn") và Mộ Vân bằng lòng. Gia đình qua thư số bát cơm, Diệp Chiến ở cột mốc.
+  - **Phần A – Đi bắc (ch265–278):** 265 dạy Mộ Vân dẫn khí; 266 vào chầu, vua cho đi không danh sứ, thư riêng gửi quan gia Tống; 267 đêm cuối ở nhà, lên đường; 268 cột mốc, cha con DT – Diệp Chiến; 269 rằm Ba kho lương Ung châu; 270 đường sông, Tuyết Yên – Mộ Vân; 271 Quân Sơn đất gốc; 272 rằm Tư Mộ Vân LK1; 273 song tu với Mộ Vân; 274 Ngạc châu, Tương Dương, Thôi tiên sinh; 275–277 Biện Kinh (Linh Lung, triều Tống, Thủ Hỏa quán, tiễn); 278 Hùng châu, trả mũi tên.
+  - **Phần B – Thảo nguyên (ch279–300):** ba trận với Hồng Ngọc, mỗi trận một nguyên lý (cưỡi ngựa bắn cung: thở theo ngựa; vật: Thiết Bích quyền "Bế Môn" + đọc hơi thở; bày binh: địa hình + người chăn ngựa biết thở); trại của Hồng Ngọc, thúc phụ nàng (Tấn vương, bịa); cỏ vàng, ngựa gầy; **Âm Sơn – Hàn Ngọc Tủy dưới băng hồ là "tủy" của mạch đang chết: lấy thì mạch chết hẳn → DT không lấy**, Tuyết Yên cảm được hàn khí, lên LK5; DT lên Trúc Cơ hậu kỳ nhờ hàn khí thừa chứ không nhờ Tủy.
+  - **Phần C – Thượng Kinh (ch301–322):** chùa không còn sư, bà già giữ đèn xưa; nội tranh Gia Luật: phe muốn đánh nam lấy cỏ (đối thủ trí tuệ: một Bắc viện đại thần, bịa) với phe Tấn vương muốn giữ đất; **"chuỗi di động": người Khiết Đan đi theo mùa (nại bát), DT nghĩ cách cho đất ăn hơi thở của người đi chứ không chỉ người ngồi**; rằm Bảy: kết quả cuộc cá; Đại tông sư Liêu (trùm quyển) đấu với DT – võ đạo thuần túy, DT thắng sát nút và kính.
+  - **Phần D – Trận lớn (ch323–342):** phe đánh nam khởi binh; trận trên thảo nguyên quanh mạch chết (địa hình, binh số, điểm lật thế, thương vong thật); kỵ binh của Hồng Ngọc + người chăn ngựa biết thở; Hồng Ngọc thua tim; Tấn vương giữ được Thượng Kinh, chủ mới của Liêu.
+  - **Phần E – Về (ch343–354):** đất bắc Thượng Kinh bắt đầu ấm; Hồng Ngọc đính ước theo lệ Khiết Đan (Tuyết Yên chọn), xin dạy Thiên Đạo kỵ; về qua Biện Kinh, Linh Lung nói thật lòng; rằm Chạp ở giếng nhà, DT 20 tuổi; Tết. Kết Q4.
+  - **Danh sách chương B–E (Claude lập 28/12/2026, khi viết liền mạch tới hết Q4):**
+    - **B:** 280 trận 1 (ngựa – bắn): DT trúng 3 bia, không giữa, qua; HN bắt đầu nể. 281 nhổ trại đi bắc; vệt vàng; Mộ Vân luyện trên lưng ngựa (cảnh riêng DT – Mộ Vân). 282 trại Tấn vương (thúc phụ HN, ~55, mất một mắt, thở chậm như người chăn ngựa già); thư nhà tới qua lão Ngụy – Khương Tự (tổ mẫu: số bát). 283 trận 2 (vật): đô vật Mạc Hạ Đốt; "Bế Môn" + đọc hơi thở, DT thắng bằng lúc đối thủ hít vào. 284 trận 3 (bày quân, 100 đấu 100 kỵ ở bãi Hồ Lô): địa hình + người chăn ngựa biết thở; DT thắng không ai ngã ngựa; HN nể hẳn. 285 con ngựa già sắp chết, DT ngồi với nó suốt đêm, A Lỗ ngồi cùng; HN thấy (bước 3). 286 rằm Sáu ở trại: người chăn ngựa ngồi thở; đất ăn hơi thở nhưng hơi đi mất về phía đông bắc (Âm Sơn). 287 lên Âm Sơn, hồ băng giữa hè. 288 Tuyết Yên lên LK5 ở hồ băng (chương tình cảm, DT giữ trận). 289 Hàn Ngọc Tủy = tủy của mạch; DT không lấy. 290 DT Trúc Cơ hậu kỳ nhờ hàn khí thừa; song tu với Tuyết Yên bên hồ. 291 xuống núi; Mộ Vân LK2; HN hỏi Mai chuyện "vợ cả". 292 Bắc viện xu mật sứ **Tiêu Hãn** (bịa; ~60, nói nhỏ, "người thử bằng lời") tới trại Tấn vương. 293 Tiêu Hãn thử DT bằng lời trước các bộ trưởng; DT đáp bằng số đào đá (chín trượng). 294 "chuỗi di động": người Khiết Đan đi theo mùa, mỗi bãi dừng ngồi một đêm. 295 thư LL (hai ngày, sổ đá bắc ở cung Thái hậu). 296 đường tới Thượng Kinh; HN – DT cưỡi ngựa đêm (HN cười lần 3). 297 trại bị đốt kho cỏ (người của Tiêu Hãn); Mộ Vân đuổi kẻ đốt. 298 cứu kho cỏ; Tấn vương nợ DT. 299 đầu tháng Bảy, cỏ quanh trại xanh lại 1 vạt (lần đầu). 300 cổng Thượng Kinh. Hết B.
+    - **C (301–322):** 301 Thượng Kinh (thành gỗ và đá, lều trong thành). 302 chùa không còn sư, **bà già giữ đèn = vợ của người đeo thẻ "Tĩnh"** (Tĩnh ở lại, cưới người Khiết Đan, mất 20 năm trước; ngồi chết trước đèn); đèn bắc lớn, cũ, sắp tắt. 303 rằm Bảy: hạc Thẩm bay qua thảo nguyên — **cuộc cá Đại Việt thắng** (kho còn ~3 thùng), câu của quan gia; ở Liêu, tin ấy thành vũ khí của Tiêu Hãn ("Tống không cần đá, Tống mạnh lên"). 304 đặt thẻ "Tĩnh" lên chỗ ngồi; bà già kể. 305 Liêu chủ (già, bệnh) gặp DT. 306 Tiêu Hãn ở triều. 307 Mộ Vân LK3 dưới đèn bắc. 308–309 Đại tông sư Liêu **Hách Liên Bá** (bịa, 70, võ đạo thuần túy, nội công) đấu với DT, DT thắng sát nút, kính. 310 Tuyết Yên – Mộ Vân (tỷ muội, chuyện HN). 311–313 cho đèn bắc ăn hơi thở: cần "chuỗi di động", người đi theo mùa ngồi ở các bãi; HN đi các bộ. 314 Liêu chủ mất. 315–318 Tiêu Hãn tranh ngôi qua một hoàng tử nhỏ, Tấn vương bị vu; HN bị giữ. 319–322 DT cứu HN ra khỏi Thượng Kinh; Tiêu Hãn khởi binh đánh nam lấy cỏ. Hết C.
+    - **D (323–342):** đầu đông; Tiêu Hãn 3 vạn kỵ đi nam về Hùng châu; Tấn vương 1 vạn + người chăn ngựa biết thở + Thiên Đạo kỵ của HN; trận ở bãi quanh mạch chết (sông Hoàng thượng nguồn, đất lạnh); DT dùng địa hình, đêm dài, hơi thở của người; điểm lật thế: kỵ của Tiêu Hãn ngựa gầy, bãi băng; thương vong thật (A Lỗ bị thương; một người của HN chết); HN thua tim (bước 4) khi DT đỡ một mũi tên cho nàng; DT Trúc Cơ viên mãn. Tấn vương giữ Thượng Kinh, lên làm chủ; Tiêu Hãn chết hay bị bắt (bị bắt, đày). Khương Tự ở bờ nam không qua sông. Hết D.
+    - **E (343–354):** 343–344 đất bắc ấm lên (đèn bắc ăn hơi thở đêm đầu tiên); 345 HN đính ước theo lệ Khiết Đan, **Tuyết Yên chọn**, Mộ Vân bằng lòng; HN xin đi nam dạy Thiên Đạo kỵ (đi sau, sang xuân). 346 qua sông Cự Mã, Khương Tự rót rượu. 347–348 Biện Kinh hai ngày: Linh Lung nói thật lòng, Tuyết Yên đếm thêm một bát; báo Ân, quan gia. 349–351 đường nam nhanh (ngựa trạm). 352 rằm Chạp ở giếng nhà, DT 20 tuổi (khắc vạch cột nhà). 353 thư từ Liêu và Biện Kinh. 354 Tết. Kết Q4.
+
+### Quyển 5 — Phá Kim (Kim, dự kiến ch355–444; dời +24 vì Q4 kết ở ch354)
 Tuổi: 21–23. Tu vi: **Kết Đan.**
 - **Hoàn Nhan Tuyết Cơ:** công chúa tự xin đi sứ, bày ba trò lừa hắn và thua cả ba.
 - **Thiết Phù Đồ:** trận lớn nhất từ đầu truyện. Thiên Đạo quân lên 5 vạn.
 - **Thiên kiếp Kết Đan:** cả nhà đứng ngoài trận hộ pháp, các vợ cùng giữ trận nhãn.
+- **KẾ HOẠCH CHI TIẾT Q5** (Claude lập 28/12/2026 khi bắt đầu viết; năm Q5 = năm sau Q4, từ mùng 2 Tết tới Tết năm sau; DT 20 → 21 ở rằm Chạp):
+  - **Trục:** sau khi Liêu "ngồi", Kim (nước của quân kỷ sắt) nhìn thấy một Thượng Kinh có đứa trẻ mười tuổi ngồi ghế và một nhiếp chính già. Kim tin vào nhịp quân lệnh, không tin vào hơi thở. Câu hỏi của quyển: **người thở theo lệnh và người thở cùng nhau, ai đứng lâu hơn.**
+  - **Địa lý Kim (đặt cho Q5):** Kim ở phía đông bắc Hùng châu, sau dãy Yên Sơn. Kinh đô Yên Kinh. Phía bắc giáp Liêu, phía tây nam giáp Tống. Yên Sơn có Hỏa Diễm Thạch, là lửa của lò rèn giáp Thiết Phù Đồ; mỏ đào quá sâu nên núi nóng lên. Kho Kim cung giữ **Long Huyết Quả**, cướp từ Liêu ba mươi năm trước.
+  - **Nhân vật mới:**
+    - **Hoàn Nhan Tuyết Cơ** (19): công chúa Kim, tinh nghịch, nhiều mưu, cưỡi ngựa giỏi, thở theo nhịp quân lệnh bốn tiếng trống từ nhỏ. Tự xin theo sứ đoàn.
+    - **Đồ Đan Khắc** (~50): phó tướng của Kim, đối thủ trí tuệ của quyển. Người Hán lai Nữ Chân, tính sổ giỏi như Linh Lung, tin "trật tự cứu người nhiều hơn lòng tốt". Về sau thành người giữ hòa ước.
+    - **Hoàn Nhan Liệt** (~60): Đại tông sư Kim, thúc phụ Tuyết Cơ, thống lĩnh Thiết Phù Đồ, trùm của quyển. Võ đạo "Thiết Tỏa" (khóa gân, khóa nhịp thở); đứng ở Đại tông sư ba mươi năm.
+  - **Tu vi:**
+    - DT Trúc Cơ viên mãn → **Kết Đan ở Phần C** (rằm tháng Bảy).
+    - Tuyết Yên LK6 → LK7.
+    - Mộ Vân LK3 → LK4.
+    - **Linh Lung và Hồng Ngọc dẫn khí sau cưới** (LL dẫn khí bằng đếm, HN dẫn khí trên lưng ngựa), lên LK1 trong quyển.
+    - Ngưng nhi LK2 → LK3.
+  - **Tình cảm (≥2/5 chương làm trục):**
+    - Hai đám cưới mùa xuân: LL, HN.
+    - Bốn nàng chung một mái nhà: chia phòng, chia sổ, cãi, giữ thể diện cho nhau.
+    - Mộ Vân về Tản Viên pha chè với phụ thân ("chờ hai đứa về pha").
+    - Tuyết Yên vẫn có chương riêng với DT.
+    - **Cung Tuyết Cơ** (5 bước, Q5 làm tới bước 4, đính ước ở E, cưới ở Q6): (1) ba trò lừa, thua cả ba; (2) nể; (3) thấy mặt khác của hắn (hắn không giết người nàng cài để bị giết); (4) đứng giữa hai bên trong chiến tranh, chọn mở cửa cho người ngồi; (5) Tuyết Yên chọn, các nàng bằng lòng.
+  - **Phần A – Mùa xuân, hai đám cưới (ch355–372):**
+    - 355 mùng 2 Tết: Diệp Chiến sang Mai phủ đón Mai Thừa An về ăn Tết muộn; hai ông bạn già uống rượu; câu đối Ngưng nhi dán ở cột lim.
+    - 356 mùng 4–6: DT và Mộ Vân về Phi Vân sơn trang (Tản Viên), pha gánh chè "chờ hai đứa về pha" với Tô Hành Vân.
+    - 357 mùng 10: vua gọi vào Cần Chánh điện; quốc thư Kim qua đường Tống ("xin sang xem người làm thảo nguyên ngồi"); vua chuẩn cho mười kỵ Khiết Đan vào doanh.
+    - 358 rằm Giêng (Thượng Nguyên): đèn Thăng Long, Tuyết Yên – DT; canh ba LL rời Biện Kinh.
+    - 359 **chương của LL**: sổ đường (Biện Kinh → Quân Sơn).
+    - 360 mùng 8 tháng Hai: LL đi bộ qua cột mốc; trao sổ thứ ba.
+    - 361 chia phòng (Tuyết Yên định), Diệp Hạo đóng giá cung.
+    - 362 LL tới Thăng Long; rằm Hai LL ngồi bên phải DT.
+    - 363 LL và sổ chi tiêu hai mươi năm của mẫu thân.
+    - 364 cây dẻ 4 lá: HN cùng mười kỵ và Tháng Tư qua cột mốc, Diệp Chiến đón ở ải.
+    - 365 HN ở Diệp phủ; tổ mẫu cưỡi Tháng Tư; Diệp Hạo học cung.
+    - 366 mùng 3 tháng Ba: giỗ mẫu thân Mộ Vân, bốn nàng ở gian tây.
+    - 367 **cưới LL và HN** (mùng 8 tháng Ba): LL qua cổng chính, HN cưỡi ngựa tới cổng rồi xuống ngựa đi bộ; Tuyết Yên xuống hai bậc đón.
+    - 368 sau cưới.
+    - 369 rằm Ba: LL, HN dẫn khí, Tuyết Yên giữ trận.
+    - 370 Lạng Sơn: HN dạy kỵ cho Hắc Giáp.
+    - 371 LL lập sổ Thiên Đạo giáo.
+    - 372 sứ đoàn Kim qua Biện Kinh; thư quan gia: "người Kim không ngồi". Hết A.
+  - **Phần B – Ba trò của Tuyết Cơ (ch373–390):**
+    - Sứ đoàn Kim tới Thăng Long đầu tháng Tư. Chánh sứ là Đồ Đan Khắc; Tuyết Cơ cải trang làm thông sự.
+    - **Trò 1:** giả làm người bán hoa ở cổng sau, thử xem "giáo chủ" là người hay quỷ. Hắn nhận ra vì nàng thở theo bốn tiếng trống.
+    - **Trò 2:** dâng Long Huyết Quả làm quà, thử xem hắn có nhận của cướp không. Hắn không nhận, xin trả về Liêu.
+    - **Trò 3:** buổi săn ở Tam Đảo, cài người giả làm thích khách cho hắn giết. Hắn không giết; người ấy là thị vệ nhũ mẫu của nàng.
+    - Đồ Đan Khắc xin Đại Việt đứng ngoài khi Kim "giữ trật tự" cho Liêu. DT không nhận, nói thẳng: "Thượng Kinh có người ngồi."
+    - Đoan Ngọ ở Thăng Long. Tuyết Cơ đi, để lại một câu báo trước: "Thiết Phù Đồ ra Yên Sơn khi lúa mạch chín."
+  - **Phần C – Kết Đan (ch391–402):**
+    - Đan điền đầy tới miệng; hắn không dùng đá. Rằm tháng Bảy (một năm sau hội Thượng Kinh), mọi chỗ ngồi cùng thở một đêm: Thăng Long, bông 14, Ung châu, Quân Sơn, Biện Kinh, Thượng Kinh, Mộc Diệp.
+    - **Thiên kiếp ở Diệp phủ:** Hộ Viện trận. Bốn nàng giữ bốn trận nhãn: Tuyết Yên phía bắc (lạnh), Mộ Vân phía tây (kiếm), LL phía nam (đếm), HN phía đông (ngựa). Cả nhà đứng ngoài trận hộ pháp. Vua cải trang lần nữa. **Quốc sư Tuệ Minh** (Đại tông sư duy nhất của Đại Việt) xuống núi xem lần đầu.
+    - Chín đạo lôi; đạo thứ chín DT không đỡ một mình. **Kết Đan.**
+    - Tin dữ: Kim đã ra Yên Sơn.
+  - **Phần D – Phá Kim (ch403–432):**
+    - Đầu thu, Thiết Phù Đồ (3.000 trọng kỵ, ba ngựa một xích) cùng 6 vạn quân Kim chia hai đường: một đường lên Thượng Kinh, một đường chặn Cự Mã.
+    - **Thiên Đạo quân lên 5 vạn**, không phải quân một nước mà là những người đã ngồi:
+      - 500 Hắc Giáp + mười kỵ của HN (Đại Việt)
+      - 11 bộ Liêu (~1,8 vạn)
+      - Tấn vương 8.400, Bắc viện 6.000 (Tiêu phi giữ kho), Hắc Thủy 800
+      - Khương Tự cho 2.000 lính Hùng châu "đi săn" cùng 1.000 nỏ thần tý (quan gia làm ngơ)
+    - Trận ở **bãi sông Lang Hà dưới chân Yên Sơn**: Thiết Phù Đồ cần đất phẳng và cứng, còn lòng sông là đá cuội. Điểm lật thế: ba ngựa một xích phải thở chung một nhịp; người ngồi làm nhịp thở của ngựa lệch đi, xích thành gánh nặng.
+    - Thương vong thật: người của HN, lính Hùng châu, người Hắc Thủy; Diệp Hạo bị thương.
+    - DT đấu Hoàn Nhan Liệt: Kết Đan đối với Đại tông sư ba mươi năm, hắn thắng, giữ mạng, kính người ấy.
+    - Thiết Phù Đồ hàng; Tuyết Cơ mở cửa trại cho người ngồi (bước 4).
+  - **Phần E – Hòa ước, về (ch433–444):**
+    - Hòa ước ở Yên Kinh; Long Huyết Quả trả Liêu; mỏ Hỏa Diễm Thạch đóng bớt; Đồ Đan Khắc giữ hòa ước.
+    - Tuyết Cơ xin làm sứ thường trú ở Thăng Long; **Tuyết Yên chọn** (đính ước, cưới ở Q6).
+    - Về nhà; rằm Chạp DT 21 (vạch 21 trên cột); Tết. Kết Q5.
 
 ### Quyển 6 — Trường Bạch Thiên Trì (Đại Thanh, ch421–500)
 Tuổi: 23–24. Tu vi: Kết Đan hậu kỳ.
