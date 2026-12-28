@@ -117,7 +117,17 @@ Tuổi Diệp Thần: 16 → 17. Tu vi: hồn nhập xác → Luyện Khí 6.
 9. **Cao trào:** hắn lật án trên triều, đứng thẳng không quỳ. Lý do bề ngoài là "Diệp gia đứng trước vua, không quỳ trước gian thần"; thật ra là vì hắn không quỳ ai.
    - Hoàng gia sụp. Mai Tuyết Yên tự đến Diệp phủ, đặt hôn thư lên bàn: "Hẹn một năm, ta không cần đợi đủ."
 
-### Quyển 2 — Biên Quan (Lạng Sơn, ch73–150)
+### Quyển 2 — Biên Quan (Lạng Sơn, ch73–179) — ĐÃ KẾT (ch179)
+- **✅ KẾT QUYỂN 2 ở ch179 "Bước qua cột mốc"** (thực tế 107 chương, ch73–179, dài hơn dự kiến ch73–150). Những chỗ thực tế khác dàn ý:
+  - **Ba trận đã viết:**
+    - ch172, Nặm Cáp: bẫy sương, 9 hòn đá Bình Gia.
+    - ch173, Nà Phầy: đốt kho lương. **Bè người Tày trên sông Kỳ Cùng thay cho Hồng Hà bang**, vì Hồng Hà bang ở dưới xuôi, không hợp địa hình. Hồng Hà bang để dành cho Q3 hoặc lúc về.
+    - ch174, giữ ải: tấm màn thở chặn nỏ Thần Tý.
+  - **Tô Mộ Vân mới đính ước, chưa cưới** (ch178). Mai gật trước. Tô Hành Vân bằng lòng. Cưới khi về, "về cổng chính".
+  - **Tổ mẫu mới có 3–4 sợi tóc đen.** Chuỗi "trẻ ra, cả phủ kinh hãi" kéo dài sang Q3.
+  - **Trúc Cơ ở ch177:** không ở cột mốc, theo lời vua dặn. 500 Hắc Giáp ngồi thở, Mai đếm, Tạ ngồi phía bắc cột mốc. Đạo cơ là **đá ong** chứ không phải ngọc.
+  - **Trúc Cơ Đan:** nhụy hàn mai (Yên Tử), thạch tủy (hang Bình Gia), Xích Dương Sâm (Tản Viên). Viên đan tự thở 4-2-5.
+  - **Mỏ Bình Gia không dựng tụ linh trận.** Chín hầm đá sáng vẫn để kín, vì Tư Thiên giám Tống muốn lấy.
 - **Mở Q2 (đề xuất ch73–80):** chuẩn bị cưới (tháng Chín – mùng 6 tháng Chạp: Đoan Hòa đòi đánh lại cờ, Ngọc Khuê viết thoại bản về "kỳ nhân", Mai ghi sổ câu trêu); **đám cưới + đêm tân hôn** (kể thân phận, Băng Linh Quyết, Mai "tính sổ"); Tết; lên Lạng Sơn qua Tết cùng Mai, Tô; giếng cổ hồi sức (ai giữ? mẫu thân + Dẫn Tức). Treo: Thôi tiên sinh/người Biện Kinh cần đá sáng; Hoàng Thiên Kỳ chờ Tam pháp ti (có thể bị diệt khẩu/được Tống cứu); Hoàng Khải; Tôn Dịch chưa trả.
 Tuổi: 17–18. Tu vi: Luyện Khí 7 → Trúc Cơ.
 - **Cưới Mai Tuyết Yên:**
@@ -130,19 +140,93 @@ Tuổi: 17–18. Tu vi: Luyện Khí 7 → Trúc Cơ.
 - **Tô Mộ Vân thành vợ thứ hai:** Mai Tuyết Yên là người gật đầu trước.
 - **Tổ mẫu và mẫu thân bắt đầu tu dưỡng sinh:** tổ mẫu trẻ ra, tóc đen lại, cả phủ kinh hãi. Đây là chuỗi tình tiết vui.
 
-### Quyển 3 — Thiên Đạo Sơ Lập (Đại Tống, ch151–240)
-Tuổi: 18–20. Tu vi: Trúc Cơ trung kỳ → viên mãn.
-- **Thiên Đạo giáo lập ở Giang Nam:**
-  - Bán Kim Sang Linh Cao, trà linh và lúa linh trồng trên ruộng tụ linh.
-  - Có y quán chữa bệnh. Đây là một giáo phái giàu và được lòng dân, không phải tà giáo.
-- **Triệu Linh Lung:**
-  - Quận chúa giỏi tính toán. Lúc đầu nàng là đối thủ thương mại, giành mối trà với Thiên Đạo giáo.
-  - Về sau nàng thành người nắm tài chính của giáo, và cãi nhau với Mai Tuyết Yên rồi thành chị em.
-- **Linh mạch Nga Mi:** hắn thương lượng với phái Nga Mi, đổi trận pháp hộ sơn lấy quyền tu luyện. Chỉ đánh khi bị ép.
-- **Giang hồ Tống:** Thanh Thành, Kim Đao môn, Thiên Cơ các.
+### Quyển 3 — Thiên Đạo Sơ Lập (Đại Tống, ch180–264) — **ĐÃ XONG** (kết ở ch264 "Mũi tên đòi lại")
+Tuổi: 18–19. Tu vi: **Trúc Cơ sơ kỳ → trung kỳ**. Mai LK2 → LK4. Ngưng nhi (ở nhà) LK1 → LK2.
 
-### Quyển 4 — Thảo Nguyên Thiết Kỵ (Đại Liêu, ch241–330)
+**Trục chính của Q3:**
+- **Nối nốt chuỗi hoa.** Phía bắc cột mốc: bông 14 sống nhờ Tạ; bông 15–23 đã chết; bông 24 là **cái cửa dưới Thủ Hỏa quán ở Biện Kinh**, đèn Trường Minh đặt trên cửa.
+  - "Đèn ăn đá vì chuỗi đứt; chuỗi liền thì đèn ăn hơi thở" (Huyền văn của người khắc hoa, ch128).
+- **Thiên Đạo giáo** ra đời từ những người được dạy ngồi thở để giữ từng bông hoa.
+  - Tên đặt đối lại "Tư Thiên giám": giám là *coi giữ trời*; Thiên Đạo là *đường của trời, ai cũng đi được*.
+- **Hòa nghị ở Biện Kinh** kết bằng một cuộc cá:
+  - Trong một năm, nếu đèn trên cửa ăn được hơi thở thay đá, Tư Thiên giám thôi lấy đá phương nam, Nà Phầy và cột mốc giữ như cũ.
+  - Nếu thua, chín hầm Bình Gia giao cho Tống.
+
+**Bản đồ chuỗi phía bắc (bịa, theo đường sứ bộ):**
+- 14: cách cột mốc nửa ngày (tảng đá bên suối, chỗ người khắc hoa dạy đứa trẻ chăn trâu).
+- 15: Ung châu (giếng cổ đã lấp sau dinh Kinh lược sứ).
+- 16: miếu bỏ hoang bên sông Liễu (Liễu châu).
+- 17: Linh Cừ (đẩu môn cổ, Hưng An).
+- 18: Hành Sơn – Nam Nhạc (sân một đạo quán).
+- 19: Nhạc Lộc sơn, Đàm châu.
+- 20: Quân Sơn giữa hồ Động Đình → **đất gốc của Thiên Đạo giáo**.
+- 21: bến Ngạc châu.
+- 22: Tương Dương.
+- 23: Hứa châu.
+- 24: cửa ở Biện Kinh.
+
+**A. Đường lên (ch180–199, 21/2 – cuối tháng Tư):**
+- 180: Trạm đầu và bông 14 (Tạ kể đứa trẻ chăn trâu).
+- 181–185: Ung châu.
+  - Kinh lược sứ Quảng Nam Tây lộ, chưa có tên → đặt tên ở ch182.
+  - DT "tự đi mà hỏi" Tôn Dịch. Con trai Tôn Dịch 12 tuổi.
+  - Tôn Dịch được đưa lên Biện Kinh làm nhân chứng vụ Lục Chẩn, đi cùng sứ bộ dưới sự canh giữ.
+  - Bông 15 sống lại: cha con Tôn Dịch ngồi.
+- 186–189: Liễu châu (bông 16).
+  - Đêm trên đường, kẻ được thuê đến giết Tôn Dịch: giang hồ **Kim Đao môn**. Có trận nhỏ, có thương vong.
+  - Quế châu: gặp Lục Chẩn trong ngục. Y nói về "người trong kinh hứa đá Bình Gia".
+  - Linh Cừ (bông 17).
+- 190: Chương góc nhìn người ngoài (thông sự sứ bộ).
+- 191–194: Nam Nhạc (bông 18, đạo sĩ bán "đá trời"); Nhạc Lộc (bông 19, Lý Văn Chính đấu lý với nho sinh); Động Đình (bông 20, bão hồ, **Mai lên LK3**).
+- 195–199: Ngạc châu (21), Tương Dương (22), Hứa châu (23); vào Biện Kinh, ở Hoài Viễn dịch.
+
+**B. Biện Kinh (ch200–222, tháng Năm – tháng Bảy):**
+- Hồ Sinh, Giám chính Chu, Thủ Hỏa quán (Quán chủ, Thẩm Tri Viễn); đèn trên cửa và đèn Lư đặt cạnh nhau.
+- Triều kiến: vua Tống gọi là "quan gia", không nêu tên. **Tể tướng họ Ân** (bịa) chống. **Xu mật phó sứ họ Đặng** (bịa) chống lưng Lục Chẩn và buôn đá.
+- **Triệu Linh Lung**: quận chúa lo sổ mua đá Liêu và Tây Hạ cho Tư Thiên giám, giỏi tính toán, lúc đầu là đối thủ.
+- **Sứ đoàn Liêu**: bắn cung ở Ngọc Tân viên. Gieo mầm Gia Luật Hồng Ngọc (nữ tướng trẻ trong sứ đoàn).
+- DT xuống cửa (bông 24). Cảm thấy "thứ ở bên kia": một thứ lạnh đục **không có chủ**, như nước đọng dưới đáy giếng bị đậy nắp quá lâu (một linh mạch chết, thối của thế giới này; không phải người hay thế lực Thiên Huyền giới, đúng chốt "không có phản diện từ thế giới cũ"). Ở ch199 DT thoạt tưởng giống thứ lạnh đêm cuối kiếp trước, rồi tự biết là không phải ("thứ lạnh kiếp trước có chủ, thứ này không"). Đèn đặt trên cửa để giữ giếng chết khỏi tràn ra; chuỗi liền thì hơi người thở chảy tới, đèn ăn hơi thở thay đá.
+- Tôn Dịch làm chứng → Đặng đổ. **Hòa ước + cuộc cá một năm.** Lý Văn Chính mang hòa ước về.
+- DT ở lại theo thư riêng của vua (hiệu thư tra 12 cuốn sách). Triều Tống cử **Triệu Linh Lung đi theo để "đếm"** cuộc cá. Tạ đi cùng.
+- Tên **Thiên Đạo giáo** ra đời ở Biện Kinh (khi phải khai tên hội với phủ Khai Phong).
+
+**C. Đường về, lập giáo (ch223–254, tháng Tám – tháng Chạp):**
+- Đi ngược chuỗi từ 23 về 15. Mỗi bông để lại người giữ, mỗi rằm đo lửa đèn (hạc giấy của Thẩm báo số).
+- **Động Đình làm đất gốc:**
+  - Ruộng tụ linh, trà linh, y quán, Kim Sang Linh Cao.
+  - Ngư dân và người cày theo.
+  - Triệu Linh Lung giữ sổ, cãi nhau với Mai rồi thành chị em. Tô lập ám vệ ("người cầm kim").
+- Kẻ chống:
+  - Buôn đá mất mối, thuê Kim Đao môn.
+  - Đạo quán Nam Nhạc.
+  - Thiên Cơ các bán tin.
+  - Nga Mi chỉ nhắc tới (để dành).
+- Cao trào rằm tháng Chạp: chuỗi 14–24 liền. **Đèn trên cửa ăn hơi thở, không ăn đá, ăn thử một đêm.** DT lên **Trúc Cơ trung kỳ**. Cửa "thở" một nhịp từ phía bên kia (để ngỏ).
+
+**D. Về (ch255–264, tháng Giêng – tháng Hai năm sau):**
+- Qua cột mốc bằng đường cũ. Hạt dẻ ở bước 21 nảy mầm. Tôn Dịch về đồn. DC vẫn ngồi.
+- Về Thăng Long: **cưới Tô qua cổng chính**. Mai **trừ nợ 291 câu**.
+- Thư hay lời thách của Gia Luật Hồng Ngọc mở sang Q4.
+- **Kết Q3.**
+
+**ĐÃ VIẾT (ch180–264) — chỗ lệch so với kế hoạch và việc mới:**
+- **Phân phần thực tế:** A đường lên ch180–199; B Biện Kinh ch200–222; C đường về, lập giáo ch223–254 (rằm Chạp ở ch253–254); D về ch255–264.
+- **Đổi so với kế hoạch:**
+  - Đất gốc Quân Sơn có thêm Tụ Linh trận 9 đinh thuyền, quỹ làng (tiền trà vào quỹ, Rô giữ sổ), y quán Kim Sang Linh Cao, ám vệ "người cầm kim" (lão Khuất, Nghiêm Thủy, Rô, Phó Thất).
+  - Kẻ chống chính là **Phùng Lục** (cháu hội thủ Thạch hội) chứ không phải Thạch hội: **Phùng Thế Xương thành đồng minh**, đổi sổ Phùng Viễn lấy việc DT dạy 2.000 người Thạch hội thở; 30 thùng đá về **hang thứ 3 Bình Gia**.
+  - Thiên Cơ các bán tin qua **Liễu Như Yên** (giá: một câu trả lời "Cần ít hơn, không phải không cần").
+  - **12 cuốn sách** thành trục phụ xuyên suốt phần C–D; cuốn 12 (bìa da, vẽ than) là của người khắc hoa, trả cho hậu duệ đứa trẻ chăn trâu.
+  - **Hộp đá phiến dưới bông 14** (dùi sắt + phiến đá năm cánh) → **đứa trẻ chăn trâu không chết**, về Sơn Nam khắc **bông năm cánh** (mở chuỗi thứ hai đi về tây nam — để dành).
+  - Tô cưới ở ch261 (đi Tản Viên ch260; Tô Hành Vân không xuống núi). Mai xóa nợ 291 ở ch262; sổ câu mới bắt đầu từ 1.
+  - Hạt dẻ bước 21 mọc ở ch256; cây dẻ của Ngưng nhi cạnh giếng (mọc tháng Ba) là nơi Mai đòi "câu ở cây dẻ".
+  - Hồng Ngọc không gửi lời thách mà **gửi thư đòi lại mũi tên** (ch264), mở Q4 ở Hùng châu.
+- **Nhân vật mới của Q3 còn dùng được:** Triệu Linh Lung (đi đếm năm thứ nhất), Tạ Vô Cấu (đi trả sách), Tiêu Khải Chi, Tôn Bình, bà bán chè Ung châu, Mạnh Thất, Hầu đội trưởng, Hà Văn Tám, Liễu Như Yên, Phùng Thế Xương, Ứng Sùng, Rô (Tư Lý), thím Lương, ông Nghiêm, Nông Văn Khải, bà Lã, họ Mạnh Tân châu, Đào Văn Hựu, Thẩm Tri Viễn, Hồ Sinh, Giám chính Chu, Quán chủ Thủ Hỏa quán.
+- **Mầm đưa sang Q4:** thư Hồng Ngọc (Hùng châu, mùa xuân, mang vợ cả, túi đá, mũi tên); mạch bắc Thượng Kinh đang chết (5 → 7 trượng); ngọn đèn xưa ở Thượng Kinh (chùa không còn sư, bà già giữ chùa, lửa đổi trắng đêm rằm Chạp); 12 viên đá xám sứ bộ Liêu để lại; câu hỏi thứ hai "đất của ta có ăn được không"; người mua ở Đại Lý; Lục Chẩn.
+- **Để dành cho các quyển sau:** sợi chỉ tây nam từ bông năm cánh; mặt hồ Tản Viên gợn đêm rằm Chạp; Thôi tiên sinh LK9 đi xuống; việc "hai mươi năm trước mẫu thân cũng gật trước một việc".
+
+### Quyển 4 — Thảo Nguyên Thiết Kỵ (Đại Liêu, dự kiến ch265–354; Q5–Q8 dời theo khoảng +25 chương)
 Tuổi: 20–21. Tu vi: Trúc Cơ viên mãn, chuẩn bị Kết Đan.
+- **Mở Q4 (nối từ kết Q3):** mùa xuân, khi cây dẻ cạnh giếng có 4 lá, DT (19, Trúc Cơ trung kỳ) + Mai (LK4) + Tô lên **Hùng châu** trả mũi tên cho Hồng Ngọc, mang túi đá. Trục: "đất Liêu có ăn được hơi thở không" — mạch bắc Thượng Kinh đang chết, ngọn đèn xưa trong chùa không còn sư. LL vẫn đếm năm thứ nhất của cuộc cá ở phía Tống (thư qua lại; rằm Chạp năm ấy LL ngồi cạnh Giám chính). Tuổi trong Q4 tính lại: 19–20 lúc mở quyển.
 - **Hàn Ngọc Tủy ở Âm Sơn.** Liêu nội tranh, hắn đỡ một phe lên ngôi.
 - **Gia Luật Hồng Ngọc:**
   - Nữ tướng kỵ binh, đấu với hắn ba trận: cưỡi ngựa bắn cung, vật, bày binh.

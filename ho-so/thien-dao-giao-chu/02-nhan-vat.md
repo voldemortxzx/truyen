@@ -217,6 +217,19 @@
 - **Đội trưởng trại thứ ba**: khoảng 30 tuổi, mất vành một bên tai, thiếu một chiếc răng. Là người đã đáp "thở" và giơ ngón tay đếm nhịp cho lính Tống.
 - **Mẹ Cát**: người Tày, ở bản Thất Khê. Nhớ bài lượn ru đất. Hay chê DT gầy. Đã về lại bản để dạy lượn.
 
+## Trạng thái cuối Quyển 3 (ch264)
+- **Diệp Thần:** 19 tuổi (sinh nhật đúng đêm rằm Chạp ở bông 14), **Trúc Cơ trung kỳ**. Vẫn là hiệu thư; "phó sứ" chỉ còn là cách người cũ gọi.
+- **Mai Tuyết Yên:** **LK4**. Sổ câu cũ dừng ở 163, nợ 291 đã xóa, sổ mới câu 3. Bút ký sổ 2. Gọi Tô là "Tô muội muội". Viết thư cho tổ mẫu, mẫu thân, LL. Sẽ đi Liêu để "đếm".
+- **Tô Mộ Vân:** **đã cưới qua cổng chính** (12 tháng Giêng). Gọi Mai là "Mai". Từ đêm cưới chưa lên mái lần nào nữa. Giữ sáo của mẹ, kiếm gỗ đào vua cho. DT vẫn gọi "cô nương". Sẽ đi Liêu, "không đi để đứng canh".
+- **Triệu Linh Lung** (quận chúa Vĩnh Gia, Tống): về Biện Kinh theo đường cũ, mỗi rằm đếm một bông, năm thứ nhất của cuộc cá. Hai sổ. Gọi Mai "Mai"/"Tuyết Yên", gọi DT "ngươi". Không đỏ tai; ngòi bút đứng yên khi bị trêu.
+- **Tạ Vô Cấu:** 231 tuổi; đi trả 12 cuốn sách; sang năm ngồi phía nam bông 14, Khải ngồi phía bắc. Cười ra tiếng hai lần ở nhà họ Diệp. Tin tổ mẫu.
+- **Tổ mẫu:** tóc đen một vạt thái dương trái; ngồi giếng (chỗ 25). Đếm Tô nhảy tường 47 lần. Chỉ cần thư ghi số bát cơm.
+- **Diệp Hạo:** bắt đầu ngồi ở giếng (thở "như lúc đứng gác").
+- **Ngưng nhi:** 15; sổ bìa lụa đỏ; học ghi từ Mai ("ghi điều thấy"); dạy Đoan Hòa đếm vua cười.
+- **Nông Văn Khải:** 9–10, Tày, chăn trâu ở bản cạnh bông 14; giữ dùi sắt của người khắc hoa (để khắc vạch); sẽ nhận cuốn sách bìa da. Biết một chữ Việt: "ấm".
+- **Tôn Dịch:** giữ đồn Tống phía bắc cột mốc ("Không giáng. Giữ"), có vợ con ở cùng; "Ta là lính. Ta không đếm."
+- **Gia Luật Hồng Ngọc:** chờ ở Hùng châu mùa xuân; đòi lại mũi tên; cầm sổ trong sứ bộ Liêu lần 2; đã ngồi một đêm ở Thủ Hỏa quán.
+
 ## Không có phản diện từ thế giới cũ
 - Thiên Huyền giới không xuất hiện trong truyện, trừ ký ức (user chốt 2026-12-24).
 - Đối thủ ở cuối truyện là người của thế giới này. Một số người tự "ngộ" ra linh khí khi linh mạch các nước thức tỉnh (xem 03-dan-y).
