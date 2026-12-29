@@ -89,6 +89,13 @@ Từ đầu truyện đã quy ước viết theo lối kiếm hiệp. Dù vậy,
 - **"con bé" trong lời Tuyết Yên** (ch332, 333). Sửa thành "đứa nhỏ".
 - Bổ sung vào danh sách cần grep: `nương|thiếp` (xưng hô của mẫu thân), `Diệp Hạo nói` (xem Diệp Hạo có xưng "ta" không), `mẫu thân` (xem người nói có phải dân thường không), `con bé`.
 
+**Rà toàn truyện sau Q5, ngày 29/12/2026:**
+- Xưng hô: còn sót "Em gái ngươi" (ch386), "chị bếp" (ch102 → "thím bếp"), "mẹ chồng" trong nhà quan (ch93, ch98 → "nhà chồng", "lão phu nhân nhà ngươi"). Gọi trống họ: "Mai không quên" (ch151), "nói với Lý" (ch214).
+- **Câu vụn dồn ở Q5:** 73 dòng có từ 3 câu cụt liền nhau, trong khi Q1, Q3, Q4 cộng lại chỉ có 29. Đã nối 69 dòng. Chỉ giữ nhịp đếm ("Một. Hai. Ba."), lời khắc mộ, nguyên văn lệnh và dòng đầu bút ký. Nguyên nhân: mỗi đợt chỉ chạy `cut.pl` trên chương mới và coi "câu ngắn chấp nhận được" là đạt, nên lỗi tích dần.
+- **"rất lâu" lặp:** Q5 dùng 12,8 lần mỗi vạn chữ (Q4 là 6,7), phần lớn thành công thức "nhìn hắn rất lâu.", "không nói gì rất lâu.". Mỗi chương giữ lần đầu; từ lần thứ hai đổi thành "hồi lâu", "một lúc lâu", "hồi lâu không nói gì" (158 chỗ). Từ nay mỗi chương dùng "rất lâu" tối đa 1–2 lần.
+- **Xưng hô giữa hai anh em:** 27 lượt thoại từ ch7 tới ch420 còn để Diệp Hạo xưng "ta" (ch258 còn gọi Diệp Thần là "ngươi"), và Diệp Thần xưng "ta" với "đại ca". Đã đổi hết thành "huynh"/"đệ". Diệp Hạo nói với tổ mẫu thì xưng "con" (ch40). Mẫu thân nói với dâu thì xưng "nương" (ch361, ch363). Giữ "ta" khi Diệp Hạo nói với đệ muội hay người ngoài, và giữ "đệ đệ ta" khi nhắc với người khác.
+- Chạy `cut.pl` trên toàn truyện sau mỗi đợt, giống lệnh kiểm giọng.
+
 **Nguyên nhân:**
 1. **Quy ước "kiếm hiệp" chỉ được ghi thành vài quy tắc lẻ** (cô nương, cô bé, gian chái, xưng hô một số cặp nhân vật), không có danh sách đầy đủ. Ở chỗ không có quy tắc, người viết trượt về giọng văn xuôi Việt hiện đại: "mẹ hắn", "tôi", "cậu", "ông nội".
 2. **Các đợt rà trước chỉ kiểm theo danh mục đã có** (ngày tháng, tuổi, nguồn tin, xưng hô vài cặp, lặp từ, câu cụt) và chỉ trên 5 chương vừa viết. Không ai quét lại toàn truyện. Vì vậy quy tắc ra đời sau không được áp ngược: "gian chái" đã cấm nhưng ch4–9 vẫn còn.

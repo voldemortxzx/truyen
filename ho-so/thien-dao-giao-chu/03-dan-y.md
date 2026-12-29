@@ -335,8 +335,15 @@ Tuổi: 21–23. Tu vi: **Kết Đan.**
     - Hòa ước ở Yên Kinh; Long Huyết Quả trả Liêu; mỏ Hỏa Diễm Thạch đóng bớt; Đồ Đan Khắc giữ hòa ước.
     - Tuyết Cơ xin làm sứ thường trú ở Thăng Long; **Tuyết Yên chọn** (đính ước, cưới ở Q6).
     - Về nhà; rằm Chạp DT 21 (vạch 21 trên cột); Tết. Kết Q5.
+    - **Kế hoạch chi tiết Phần D (viết 29/12/2026).** Mốc thời gian chỉnh: nước Lang Hà rút muộn (mưa tháng Bảy lớn) → Kim đợi tới **đầu tháng Chín**; trận khoảng **mùng 5 tháng Chín**.
+      - 403 rời nhà (22/7): Ngưng, tổ mẫu, mẫu thân ở lại giữ cổng sau. 404 Lạng Sơn: HN dẫn 10 kỵ đi trước tới Hùng châu (12 ngày) đưa 2.000 người của Khương Tự ra trước khi Cự Mã đóng. 405 qua đất Tống, Ung châu (512 người). 406 Biện Kinh, Thủ Hỏa quán; quan gia làm ngơ. 407 thư HN: Khương Tự đã ra 29/7, Cự Mã đóng 2/8. 408 Hùng châu, Khương Tự. 409 vượt Cự Mã ở thượng nguồn ban đêm. 410 vào Liêu, gặp HN và 11 bộ. 411 Thượng Kinh: 3.000 người không mở hôm rằm Bảy vì sợ; DT ngồi với họ. 412 người Hắc Thủy dẫn đường tới Lang Hà. 413 hội Thiên Đạo quân (5 vạn). 414 LL – DT bên sông đếm đá. 415 Đồ Đan Khắc tới lần cuối. 416 Mộ Vân gọt kiếm mới. 417 đêm trước trận.
+      - 418–426 trận Lang Hà: Kim tiến; Thiết Phù Đồ xuống bãi cuội; người ngồi trên cuội làm lệch nhịp thở ngựa; bộ binh Kim đánh sườn, nỏ Hùng châu; thương vong thật; Diệp Hạo bị thương; Liệt ra; DT đấu Liệt (thắng, tha, kính); Thiết Phù Đồ hàng; TC mở cửa trại (bước 4).
+      - 427–432 sau trận: đếm người chết, chôn cất (Mạc Hạ Đốt), vết thương Diệp Hạo, Liệt nói chuyện với DT, TC – Mai, Đồ Đan Khắc mời tới Yên Kinh. Hết D.
+    - **Kế hoạch chi tiết Phần E:** 433 tới Yên Kinh (hoàng đế Kim, phụ thân TC). 434 bàn: trả Long Huyết Quả, đóng bớt mỏ. 435 ký hòa ước, Đồ Đan Khắc giữ. 436 TC xin làm sứ thường trú; **Mai chọn** (đính ước). 437 rời Yên Kinh; Liệt tiễn. ~~438 qua Thượng Kinh, bộ của HN~~ → **đã viết: 438 qua Cự Mã / Hùng châu** (Thượng Kinh ngược đường). 439 Biện Kinh. 440 về Thăng Long; TC ngồi chỗ 42 (bát 6 vẫn úp tới đám cưới ở Q6). 441 rằm Chạp DT 21 tuổi, vạch 21. 442 chuẩn bị Tết. 443 giao thừa. 444 mùng một. Hết Q5.
 
-### Quyển 6 — Trường Bạch Thiên Trì (Đại Thanh, ch421–500)
+    - **Đã viết xong Phần E (ch433–444, 29/12/2026).** Hòa ước 24/9: mỏ đóng 2/3 trong **7 năm**; 10 năm Kim không vượt Cự Mã; điều 5 để trống (người đếm: TC, ấn hoa sen của phụ thân LL trong sổ giáo). Mộ Sa Nhi xoay về tây bắc. Hạt giống Q6 ở ch444: sợi thứ 8 về đông bắc, chim trắng Trường Bạch, Thiên Trì.
+
+### Quyển 6 — Trường Bạch Thiên Trì (Đại Thanh, dự kiến ch445–524; dời +24 như Q5)
 Tuổi: 23–24. Tu vi: Kết Đan hậu kỳ.
 - **Linh mạch thượng phẩm lớn nhất thiên hạ.**
 - **Vân Đóa:** thánh nữ Bạch Sơn, hồn nhiên, nuôi linh thú.
