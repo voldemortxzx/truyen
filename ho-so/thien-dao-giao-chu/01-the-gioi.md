@@ -46,6 +46,19 @@ Mỗi cảnh giới từ Trúc Cơ có sơ kỳ, trung kỳ, hậu kỳ, viên m
 
 **Thế giới này không có tu sĩ nào.** Linh khí rất mỏng, chỉ đậm ở linh mạch hoặc linh nhãn, nên con đường tu chân chưa từng hình thành.
 
+**CANON SAU RETCON (ghi đè mọi ghi chú cũ trong hồ sơ):**
+- Ngoài DT và những người DT dạy (Mai, Mộ Vân, Ngưng, Linh Lung, Hồng Ngọc…), **không ai tu tiên, không ai biết linh khí, không ai có cảnh giới**. Mọi người khác chỉ có võ công, nội lực, khí thế, khinh công, hàn công kiếm hiệp.
+- **Hoa sáu cánh và chín vòng là tự nhiên**: linh khí đọng nghìn năm trong hang dưới Bình Gia làm đá tự kết thành. Hàn Sơn ở Thiên Huyền giới cũng chỉ chép bông hoa tự nhiên ấy. Nhịp Băng Cơ (thở ra ngũ tức) là nhịp của đá.
+- **Người khắc hoa** (~200–240 năm trước): thợ khắc đá thường, 20 tuổi lạc vào hang, ngồi 3 ngày, ra thì biết thở. Đi 40 năm, khắc 24 bông bằng dùi sắt, dạy thở 4-2-5. Dạy cô gái nhà muối tên Mai đủ 3 trang; con gái cô = tổ sư Hàn Mai, chỉ được 2 trang rưỡi. Về bắc ngồi 7 năm trước cái cửa dưới Biện Kinh rồi chết. Chữ Hán khắc kim trên lá buông và vỏ cây, mắt thường không thấy.
+- **Thủ Hỏa chân nhân**: người thường, theo hoa tìm được 17 bông, thắp đèn đá sáng trên cửa, khắc vòng che (chép từ vòng đá tự nhiên). Mất 180 năm trước.
+- **Tạ Vô Cấu**: 101 tuổi, trông 60, hàn mạch, nội lực. **Sư tổ của Tạ** (người áo trắng đầu tiên, 211 năm trước 20 tuổi) giết cô gái nhà muối, chôn người khắc hoa, thắp lại đèn. Bốn đời tới Tạ. Tạ giữ đèn 80 năm.
+- **Thôi tiên sinh**: võ sư Tống, nội lực 50 năm, luyện cạnh đèn đá. Thầy dạy Thôi thở 3 trang là **Tĩnh**.
+- **Tĩnh**: người thường, bỏ tên cũ ở phương nam; 60 năm trước tới Thủ Hỏa quán, chép trang 11 và vòng che lên thẻ đồng; đi bắc, ngồi trên tim Âm Sơn, rồi giữ lò Thượng Kinh 40 năm, cưới Sa Lý, mất 20 năm trước. "Đi như người khắc hoa: đi một mình, rồi ở lại." Vòng trên thẻ *giống* Ẩn Tức vì chép đúng.
+- Hai lò Biện Kinh, Thượng Kinh: đồ cổ cùng khuôn, không ai biết ai đúc. Dạ Minh đăng = đá sáng để trần. Đĩa đồng = đồ cổ.
+- Sổ "Kết Đan" ở tàng thư Đoan Hòa: nhật ký một đạo sĩ đời Đường luyện nội đan, bị sét đánh, vợ đỡ thay mà chết, **ông không thành gì**. Sách đạo gia chỉ là truyền thuyết.
+- Tuệ Minh, Hoàn Nhan Liệt: Đại tông sư võ đạo ("cùng một bậc võ"), không phải tu sĩ.
+- Hạc giấy của Thủ Hỏa quán = bồ câu trắng đánh hơi người nhận, thư gấp hình hạc.
+
 **Bảng quy đổi chiến lực** (để giữ nhất quán, đừng để nam chính quá mạnh quá sớm):
 
 | Tu chân | Tương đương võ học | Ghi chú |
@@ -109,7 +122,7 @@ Mỗi cảnh giới từ Trúc Cơ có sơ kỳ, trung kỳ, hậu kỳ, viên m
   - Giếng cổ hậu viện Diệp phủ: một **linh nhãn nhỏ**, vốn là móng một đạo quán đời trước đã sụp, Diệp phủ xây đè lên.
   - (ch36) **Sợi mạch linh khí mảnh dưới đáy hồ Tây**, nuôi linh nhãn giếng cổ, chạy qua đáy hồ Trúc Bạch (chỗ cách bờ nam 30 sải, sâu 2 con sào — nước bùn nhà thợ rèn Vũ Đồng dùng tôi thép, thép màu xanh xám như lưng cá trắm, hợp làm trận khí).
   - Hầm Tống ở mỏ Bình Gia: sâu 7 trượng, vách có linh thạch vụn (ch29; Diệp Chiến gửi về ~3 cân ở ch36).
-  - **Hầm Tống ở Bình Gia (ch59)**: có tu sĩ Tống đào xuyên đoạn đã lấp (lỗ tròn vách nhẵn như nung), lấy 1 túi linh thạch đêm 28 tháng Sáu; vòng cấm trận 7 đinh quanh miệng hầm (đinh 4 bị sửa, rồi hắn gài vòng văn tán tu làm bẫy).
+  - **Hầm Tống ở Bình Gia (ch59)**: có người Tống (Thôi tiên sinh, nội lực) đào xuyên đoạn đã lấp (lỗ tròn vách nhẵn như nung), lấy 1 túi linh thạch đêm 28 tháng Sáu; vòng cấm trận 7 đinh quanh miệng hầm (đinh 4 bị sửa, rồi hắn gài vòng văn làm bẫy).
   - **Ải Chi Lăng (ch58–60)**: thung lũng hẹp giữa 2 dãy núi đá vôi; quan đạo rộng 5 ngựa, khúc hẹp 2 ngựa (suối sát chân tây); 3 hang sườn tây (hang 2 chứa 50 người); rừng trúc lưng chừng sườn đông; miếu đá ong không tên thờ tử sĩ; đường mòn hái thuốc lên núi.
   - **Đáy hồ Trúc Bạch** (ch49): cách bờ nam 30 sải, sâu 2 con sào; khe linh mạch trong đất sét; **linh sa** (hạt to bằng hạt đậu, xám vàng, mỗi hạt ~1/10 mảnh linh thạch vụn, hàng nghìn hạt; đã lấy 1 vốc rải vào Tụ Linh trận). Có **cá chình 3 trượng có linh tính** (nửa cá nửa linh thú) canh giữ — sinh vật linh tính đầu tiên ở thế giới này.
   - Tản Viên sơn: một nhánh linh mạch.
@@ -165,7 +178,7 @@ Mỗi cảnh giới từ Trúc Cơ có sơ kỳ, trung kỳ, hậu kỳ, viên m
   - **Hộ Viện trận (ch67)**: trận lớn nhất của Diệp Thần ở thế giới này, quanh giếng cổ Diệp phủ — vòng ngoài 12 đá cuội (tường vườn sau, cách 30 bước), vòng trong 9 đinh thép xanh (cách giếng 9 bước), 9 đường văn khắc chìm dưới gạch phủ rêu; **trận nhãn = linh nhãn đáy giếng** (giếng còn thở thì trận còn đứng). Kẻ không mang dấu trận thấy đường dài vô tận, chân nặng dần tới gần giếng; giữ chân, không giết. Dấu trận: đồng tiền 9 vòng văn (Mai giữ). Báo động: 1 viên đá cuội nhỏ trong tay áo hắn.
   - **Điện Thiên An (ch68–69)**: trước điện là sân chầu (bày sa bàn cờ trận); sau long sàng treo tranh lụa Chi Lăng lần 1 (46 năm trước, góc dưới trái có Diệp Khang trẻ). Vua hỏi chuyện riêng ở **Cần Chánh điện**. Vua soi gương đồng đời tiên đế trong tẩm cung.
   - **Cần Chánh điện (ch72)**: gian nhỏ, án thư đầy sớ, giá sách, chậu lan kiếm, cửa sổ nhìn ra hồ sen trong cung. **Phố Hàng Bồ**: hiệu thuốc mới của Huyết Ngô.
-  - **Tu sĩ ở thế giới này (ch70–71)**: dùng đồ tán tu rẻ của Thiên Huyền giới (Dạ Minh đăng) như báu vật; phương bắc cũng thiếu linh thạch; Biện Kinh có người "cần đá sáng" sai tu sĩ LK9 đi lấy.
+  - **Đá sáng ở phương bắc (ch70–71)**: người Tống dùng đá sáng để trần (Dạ Minh đăng) như báu vật, không biết nó là gì; Biện Kinh có người "cần đá sáng" thuê Thôi tiên sinh (võ sư, nội lực) đi lấy.
   - Vũ khí luyện bằng quặng có linh thạch, sắc hơn đao thường.
 - **Giai đoạn 3 (Tống):** Thiên Đạo giáo lập ở Giang Nam.
   - Bên ngoài là giáo phái chữa bệnh, bán thuốc, cứu đói.

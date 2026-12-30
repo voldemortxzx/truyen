@@ -86,6 +86,9 @@
   - (ch31) Giữ sổ chi tiêu cả phủ 20 năm không sai một đồng; giữ sổ và định giá Kim Sang cao (người bị thương trước mua trước, thợ thuyền nửa giá, nhà giàu đủ giá và phải đợi).
   - Diệp Thần chữa dứt cho bà bằng đan và trận giữ ấm ở giữa quyển 1. Bà là người thứ hai trong nhà được hắn "dạy thở" (dưỡng sinh), về sau theo hắn tu tiên.
 - **Đại ca Diệp Hạo:** 22 tuổi, phó tướng cấm quân, nhất lưu. Nóng tính, thương em kiểu "đánh nó thì phải hỏi ta". Binh khí: trường thương gỗ táo đen dài một trượng hai. Năm Diệp Thần 12 tuổi, y đánh gãy hai răng một tên cấm quân gọi em là "phì trư", chịu 20 trượng. Không nghi em, chỉ tin em "có khiếu" (ch8). (ch35) Biết chuyện Chi Lăng + công văn; muốn tới Hoàng phủ bị tổ mẫu ngăn; nghi em vụ ngõ cây gạo; **xin học Dẫn Tức pháp** cùng 30 gia binh.
+- **Phùng Thanh Trúc** (người thương của Diệp Hạo, user chốt 2026-12-30): cháu nội Phùng Kính lão tướng quân. Cha (con trai Phùng lão) chết ở Chi Lăng cùng ngày với Diệp Khang, năm nàng chưa biết đi; lớn lên ở ải Lạng Sơn. ~20 tuổi ở ch113, ~25 ở cuối Q6. Áo vải chàm, tay áo buộc dây gai, tóc búi trâm tre. **Cung thủ**: kéo cung sừng trâu của lính biên, 60 bước 8 mũi trong vòng miệng bát; kéo cung thay tổ phụ cụt tay. Thẳng, khô, không chào, chữ xấu nét to; người thường, không tu, không học thở. Không cưới vì ở lại chăm tổ phụ.
+  - **Đường tình (cài lùi):** ch113 nàng gửi DT câu khích "người cầm thương chết trước người cầm cung một trăm bước" → thư qua lại do Phan lão tứ mang (ch203 "chữ xấu hơn chữ ta", ch282 cọc lim, ch313 "muốn đâm cái biết chạy thì học cung") → ch352 tổ mẫu: "cấm quân không cấm cưới" → ch365 Diệp Hạo học cung với HN "để người ấy ở trên tường thấy" → ch432 thư dở ở Lang Hà "người cầm thương không chết trước. Gần thôi" → ch454 nàng gửi cây cung ngắn bọc da: "tay trái tới vai là giữ được; giữ được thì lên Lạng Sơn bắn với ta một lần… ngươi hỏi là hỏi cái khác" → ch523 mẫu thân biết, định nhờ tổ mẫu viết thư cho lão Phùng trước.
+  - **Q7:** mùa xuân Diệp Hạo lên Lạng Sơn bắn thi; định thân; cưới (xem 03-dan-y Q7).
 - **Muội muội Diệp Tiểu Ngưng (Ngưng nhi):** 12 tuổi, lanh, lắm mồm, bám nhị ca. **Người viết "Ngưng nhi bút ký" ở cuối mỗi chương** (xem 03-dan-y). Thích chép chữ, có cuốn sổ bìa lụa đỏ do mẫu thân tặng.
 - **Trịnh bá:** lão quản gia, từng là thân binh của lão tướng quân, cụt hai ngón tay trái. Trung thành.
 - **A Phúc:** tiểu tư 14 tuổi hầu Diệp Thần, trung thành, ngốc nghếch. Về sau là người đầu tiên của Thiên Đạo quân.
@@ -180,7 +183,7 @@
 - **Vương Diên** (ch61): sứ thần Tống tới Thăng Long 20 tháng Bảy, đòi trả Tôn Dịch, bồi thường, trị tội Diệp Chiến.
 - **Trịnh bá**: (ch62) ngồi mâm cùng tướng quân lần đầu (bị ấn ngồi).
 - **Tu sĩ Tống áo màu tro** (ch59–60): tóc búi trâm gỗ, đèn lồng giấy sáng bằng linh thạch, đi không bắn bùn, khí như "giếng không đáy" đè lên hơi thở; nói "Ở phương nam, cũng có người biết khắc văn"; sửa văn khắc của Diệp Thần bằng đầu ngón tay; lấy linh thạch ở hầm Bình Gia; đứng xem trận Chi Lăng từ xa. Mạnh hơn Diệp Thần (LK hậu kỳ trở lên). Mầm cho Q2–Q3.
-- **Thôi tiên sinh (ch70–71)** = người áo màu tro: **Luyện Khí 9**, tán tu phương bắc (dùng Dạ Minh đăng), giọng nhẹ âm phương bắc, không ác ("Ta không muốn giết người ở đây"); tự xưng họ Thôi, không phải tên thật; lấy linh thạch cho **một người ở Biện Kinh cần đá sáng**; biết Băng Cơ Quyết (người dạy sư tổ Hàn Mai chết ở Biện Kinh 180 năm trước). Thua trong Hộ Viện trận bị gập, ho máu, đèn vỡ; "Lần sau, không phải ta tới."
+- **Thôi tiên sinh (ch70–71)** = người áo màu tro: **võ sư Tống, nội lực 50 năm, không tu** (dùng Dạ Minh đăng mà không biết đá là gì; thầy là Tĩnh), giọng nhẹ âm phương bắc, không ác ("Ta không muốn giết người ở đây"); tự xưng họ Thôi, không phải tên thật; lấy linh thạch cho **một người ở Biện Kinh cần đá sáng**; biết Băng Cơ Quyết (người dạy sư tổ Hàn Mai chết ở Biện Kinh 180 năm trước). Thua trong Hộ Viện trận bị gập, ho máu, đèn vỡ; "Lần sau, không phải ta tới."
 - **Vũ Đồng** (ch49): thuyền nan vá gỗ mít; ông nội từng chạm "khúc gỗ biết cựa" dưới đáy hồ; cúi lạy mặt nước.
 - **Hoàng Khải:**
   - 20 tuổi, con Hoàng Thiên Kỳ, nhất lưu, đẹp, cầu thân Mai Tuyết Yên.
@@ -222,7 +225,7 @@
 - **Mai Tuyết Yên:** **LK4**. Sổ câu cũ dừng ở 163, nợ 291 đã xóa, sổ mới câu 3. Bút ký sổ 2. Gọi Tô là "Tô muội muội". Viết thư cho tổ mẫu, mẫu thân, LL. Sẽ đi Liêu để "đếm".
 - **Tô Mộ Vân:** **đã cưới qua cổng chính** (12 tháng Giêng). Gọi Mai là "Mai". Từ đêm cưới chưa lên mái lần nào nữa. Giữ sáo của mẹ, kiếm gỗ đào vua cho. DT vẫn gọi "cô nương". Sẽ đi Liêu, "không đi để đứng canh".
 - **Triệu Linh Lung** (quận chúa Vĩnh Gia, Tống): về Biện Kinh theo đường cũ, mỗi rằm đếm một bông, năm thứ nhất của cuộc cá. Hai sổ. Gọi Mai "Mai"/"Tuyết Yên", gọi DT "ngươi". Không đỏ tai; ngòi bút đứng yên khi bị trêu.
-- **Tạ Vô Cấu:** 231 tuổi; đi trả 12 cuốn sách; sang năm ngồi phía nam bông 14, Khải ngồi phía bắc. Cười ra tiếng hai lần ở nhà họ Diệp. Tin tổ mẫu.
+- **Tạ Vô Cấu:** 101 tuổi; đi trả 12 cuốn sách; sang năm ngồi phía nam bông 14, Khải ngồi phía bắc. Cười ra tiếng hai lần ở nhà họ Diệp. Tin tổ mẫu.
 - **Tổ mẫu:** tóc đen một vạt thái dương trái; ngồi giếng (chỗ 25). Đếm Tô nhảy tường 47 lần. Chỉ cần thư ghi số bát cơm.
 - **Diệp Hạo:** bắt đầu ngồi ở giếng (thở "như lúc đứng gác").
 - **Ngưng nhi:** 15; sổ bìa lụa đỏ; học ghi từ Mai ("ghi điều thấy"); dạy Đoan Hòa đếm vua cười.
