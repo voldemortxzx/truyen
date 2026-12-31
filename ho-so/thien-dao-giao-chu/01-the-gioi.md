@@ -59,17 +59,35 @@ Mỗi cảnh giới từ Trúc Cơ có sơ kỳ, trung kỳ, hậu kỳ, viên m
 - Tuệ Minh, Hoàn Nhan Liệt: Đại tông sư võ đạo ("cùng một bậc võ"), không phải tu sĩ.
 - Hạc giấy của Thủ Hỏa quán = bồ câu trắng đánh hơi người nhận, thư gấp hình hạc.
 
-**Bảng quy đổi chiến lực** (để giữ nhất quán, đừng để nam chính quá mạnh quá sớm):
+**Bảng đối chiếu cảnh giới** (lập lại 30/12/2026 theo những gì đã viết tới hết Q7; ghi đè bảng cũ):
 
-| Tu chân | Tương đương võ học | Ghi chú |
-|---|---|---|
-| Luyện Khí 1–3 | Tam lưu → Nhị lưu | Thắng nhờ kỹ thuật và thần thức, không nhờ công lực |
-| Luyện Khí 4–6 | Nhất lưu | Linh khí sắc hơn nội lực cùng lượng: chém sâu hơn, hồi phục nhanh hơn |
-| Luyện Khí 7–9 | Tuyệt đỉnh | Dùng được tiểu pháp thuật (Hỏa Đạn, Khinh Thân, Liễm Tức) |
-| Trúc Cơ | Tông sư → ngang Đại tông sư | Thần thức phủ trăm trượng, ngự kiếm ngắn |
-| Kết Đan | Vượt Đại tông sư | Một người đánh tan một doanh. **Không đến trước quyển 5** |
-| Nguyên Anh, Hóa Thần | Không ai trong thế giới này đỡ nổi | Chỉ ở hai quyển cuối. Khi đó xung đột chuyển sang trị quốc, chiến tranh quy mô lớn (hắn không thể có mặt khắp nơi), thiên kiếp, và các **Đại tông sư đỉnh phong** sắp chạm cảnh giới trên chưa có tên |
-| Anh Biến | Đủ phá toái hư không | Mốc kết truyện; hắn chọn ở lại |
+Nguyên tắc: võ học dùng **nội lực** (tinh khí của bản thân); tu chân dùng **linh khí** (khí trời đất). Hai hệ không chung thang đo, nên bảng chỉ quy đổi **chiến lực**, không quy đổi bản chất. Đại tông sư là tầng duy nhất của võ học chạm được khí trời đất ("thiên nhân hợp nhất"), nhưng chỉ dẫn được chút ít và không giữ lại được.
+
+| Tu chân | Võ học tương đương | Người ở mốc này (đã viết) | Diệp Thần đạt |
+|---|---|---|---|
+| Luyện Khí 1–3 | Tam lưu → Nhị lưu | Linh Lung, Hồng Ngọc (LK1, Q5), Tuyết Cơ (dẫn khí, Q6), Ngưng nhi (LK1–3) | Q1 đầu |
+| Luyện Khí 4–6 | Nhất lưu | Tuyết Yên LK4–6 (Q3–Q4); Mộ Vân LK4 (Q5) | Q1 (LK6 cuối Q1) |
+| Luyện Khí 7–9 | Tuyệt đỉnh | Tuyết Yên LK7 (Q5). Võ học: Mộ Vân (Tuyệt đỉnh từ 15 tuổi), Huyết Ngô | Q2 (LK7 ở ch71) |
+| Trúc Cơ sơ – trung | Tông sư | Võ học: Tô Hành Vân | Q2 cuối – Q3 |
+| Trúc Cơ hậu – viên mãn | Ngang Đại tông sư thường | Võ học: Tuệ Minh, Hoàn Nhan Liệt, Đức Kiệt (trước Hoành Sơn) | Q4 |
+| Kết Đan sơ – trung | Vượt Đại tông sư thường | DT thắng Hoàn Nhan Liệt (Q5), giữ mạng | Q5 Phần C (rằm Bảy) – Q6 Phần C |
+| Kết Đan hậu – viên mãn | Ngang **Đại tông sư đỉnh phong** (đứng trước cửa) | Bố Khố lúc phá cửa (Q6 Phần D); Đức Kiệt sau khi buông ấn, "nghe thấy cửa" (Q7, ch596) | Q6 Phần D – Q7 |
+| Nguyên Anh sơ kỳ | **Cảnh giới chưa có tên** (người qua cửa bằng võ đạo) | Chưa ai. Q8: một người qua được ngay trong trận cuối | Q7, ch586 ("sáng lại") |
+| Nguyên Anh trung – viên mãn | Không ai trong thế giới này | — | Q8 |
+| Hóa Thần | Không ai; bằng DT kiếp trước ở Thiên Huyền giới | — | Q8 |
+| Anh Biến | Đủ phá toái hư không | — | Kết Q8 (chọn ở lại) |
+
+**Ghi chú dùng bảng:**
+- **"Cửa".** Từ Q6, "cửa" là chữ chung cho hai thứ: (1) cửa của võ đạo, chỗ Đại tông sư đỉnh phong đứng trước (Bố Khố, Đức Kiệt); (2) cửa Nguyên Anh DT qua ở ch586 ("ta qua cửa rồi, không lấy"). Quy ước: **hai cửa ngang nhau về chiến lực (≈ Nguyên Anh sơ kỳ) nhưng khác đường**. Võ giả qua bằng ý chí và thân thể, không cần linh khí. Tu sĩ qua bằng linh khí. Bố Khố sai ở chỗ hút khí núi để qua, nên núi lạnh đi.
+- **Người DT dạy** có hai thứ cùng lúc: võ công của thế giới này và linh lực Luyện Khí. Chiêu vẫn là chiêu võ học; linh lực **cộng vào** chiêu, vào khinh công, vào trận, vào giác quan. Mộ Vân đánh bằng kiếm pháp Tuyệt đỉnh của Phi Vân sơn trang, có linh lực LK4 đi trong kiếm khí. Xem mục **"Cách tu luyện và vận chuyển linh khí"** ngay dưới.
+- Q6–Q7 hồ sơ ghi "các nàng tiến nhẹ, không ghi số mới". Chưa có số mới thì giữ số cũ.
+- **Thôi tiên sinh, Tạ Vô Cấu:** hồ sơ chỉ ghi "nội lực 50 năm", "hàn mạch, 101 tuổi", chưa xếp bậc. Không tự gán bậc khi viết.
+
+**Còn hở, cần user chốt:**
+1. **Trận cuối Q8 và Hóa Thần.** Người qua cửa ≈ Nguyên Anh sơ kỳ. Nếu DT đã Hóa Thần khi đánh thì trận không còn căng. Đề xuất: trận cuối diễn ra lúc DT ở **Nguyên Anh hậu kỳ hoặc viên mãn**; Hóa Thần đến sau trận.
+2. **Đại tông sư của Tống và Liêu.** Q8 cần Đại tông sư của sáu nước, nhưng hồ sơ mới có bốn: Tuệ Minh (Đại Việt), Hoàn Nhan Liệt (Kim), Bố Khố (Đại Thanh), Đức Kiệt (Tây Hạ). Còn thiếu Tống và Liêu.
+3. **Mộng Hà "không học thở"** (03, Q7) mâu thuẫn với kết Q8 "cả nhà tu tiên, kéo dài tuổi thọ". Cần chọn một: nàng học thở sau cưới, hay là người duy nhất trong nhà không tu.
+4. **Tuệ Minh** mới chỉ "xuống núi xem" ở Q5, chưa đặt bậc rõ: là Đại tông sư thường hay đỉnh phong.
 
 ### Điểm khác của Diệp Thần
 - **Chiêu thức:** hắn dùng đúng chiêu của các môn phái thế giới này (Diệp gia thương pháp, quyền pháp quân doanh, kiếm pháp học lén hoặc học trộm...).
@@ -79,6 +97,94 @@ Mỗi cảnh giới từ Trúc Cơ có sơ kỳ, trung kỳ, hậu kỳ, viên m
   - Nhờ vậy một chiêu bình thường của hắn nhanh hơn nửa nhịp, nặng hơn ba phần, và có thể đổi hướng giữa chừng. Võ giả thường làm vậy sẽ đứt mạch.
 - **Thần thức:** hồn kiếp trước còn lại Hóa Thần tàn hồn, bị thân xác yếu ép xuống. Thần thức chỉ dò được vài trượng ở đầu truyện, lớn dần theo cảnh giới. Hắn thấy trước hướng phát lực của đối thủ, gọi là "nhìn khí cơ".
 - **Nhược điểm:** linh khí ở thế giới này ít, dùng hết thì không hồi bằng ngồi thở như võ giả mà phải có đan hoặc linh thạch. Đánh lâu thì hắn yếu đi.
+
+### Cách tu luyện và vận chuyển linh khí (lập 30/12/2026, gom từ ch2, 4, 119, 145, 174, 181, 265–272, 291, 389, 456, 558, 585–586)
+
+**Nội lực và linh khí khác nhau ở đâu:**
+- **Nội lực** sinh trong thân, từ ăn, ngủ, luyện công. Nó tích ở chỗ tâm pháp chỉ định và chạy theo một tuyến kinh mạch cố định. Mộ Vân tích ở Đản Trung ("gốc mây"); Hàn Mai tích lạnh ở Khí Hải.
+- **Linh khí** ở ngoài thân, trong trời đất. Muốn có phải hút vào qua huyệt khiếu, giữ lại, rồi luyện hóa thành **linh lực** của mình. Linh khí chưa luyện hóa vẫn là của trời đất và tan ra nếu không giữ.
+- Một người có thể có cả hai, giống "hai người ở chung một gian, mỗi người một góc" (ch291). Linh khí phải đi **trong** nội lực, không đi xuyên qua và không đè lên. Ở ch272, kiếm khí của Mộ Vân chắn mạch Nhâm; cách giải là bọc từng sợi linh khí trong mây rồi mới cho xuống đan điền.
+
+**Ba cửa vào, một cửa ra:**
+- Cửa vào là **Lao Cung** (hai lòng bàn tay), **Linh Đài** (giữa lưng) và **Bách Hội** (đỉnh đầu). Người mới chỉ mở được Lao Cung.
+- Cửa ra là **Dũng Tuyền** (lòng bàn chân). Việc đầu tiên người LK1 phải học là giữ cho khí không tràn khỏi chân (ch119). Tràn thì mất trắng công một đêm.
+
+**Một buổi tu, bảy bước:**
+1. **Chỗ ngồi.** Ngồi trong tụ linh trận (vòng đinh hoặc đá quanh giếng linh nhãn), lưng thẳng, hai bàn tay ngửa. Ngoài trận, linh khí thế giới này quá mỏng, ngồi cả đêm không gom đủ một sợi.
+2. **Nhịp thở 4-2-5:** hít bốn, giữ hai, thở năm. Nhịp này **không phải** tu luyện. Nó là cái khóa làm tâm lặng tới mức cảm được khí. Mỗi người có một chìa riêng để vào được nhịp (xem dưới).
+3. **Cảm khí.** Thấy sợi linh khí đầu tiên tới lòng bàn tay, mảnh như tơ tằm, mát hoặc ấm tùy đất.
+4. **Dẫn khí.** Dùng ý kéo sợi ấy qua cửa huyệt, theo kinh mạch tay, xuống đan điền dưới rốn. Người mới không tự kéo được nên DT dẫn từ ngoài: nhấn đinh trận gửi sợi khí sang (ch389), hoặc người giữ trận đặt tay lên Linh Đài (ch281). Đây là chỗ người thường không bao giờ qua được.
+5. **Luyện hóa.** Khí vào đan điền phải được giữ và cho quay, "như cối xay nước" (ch389), tới khi nó thành của mình. Tạp chất bị đẩy ra theo lỗ chân lông (ch2). Phần trong lắng xuống thành một "vũng" linh lực, "như nước đọng trong cái chén" (ch272).
+6. **Vận chu thiên.** Đan điền đầy thì phải mở **tiểu chu thiên**: đan điền → Hội Âm → mạch Đốc sau lưng (Mệnh Môn, Đại Chùy) → Bách Hội → mạch Nhâm trước ngực (Đản Trung) → về đan điền. Mỗi vòng làm linh lực tinh hơn một chút và nong kinh mạch rộng thêm một chút. **Đi trọn một vòng không vấp là Luyện Khí tầng một.**
+7. **Thu công.** Dồn khí về đan điền và khép Dũng Tuyền. Cái vòng dưới rốn vẫn tự quay chậm một lúc sau khi người đã thôi (ch389).
+
+**Thời lượng và hao hụt:**
+- Một buổi thường từ canh hai tới gần canh tư.
+- Ở giếng nhà, mỗi đêm giữ được chừng ấy linh lực; đi đường thì mất một nửa (ch267). Đất dày như Quân Sơn gấp ba giếng nhà. Đất Tống mỏng "như nước vo gạo" (ch181).
+- Không ngồi được mỗi đêm thì vẫn giữ được tầng nhưng không lên.
+
+**Chín tầng Luyện Khí đo bằng gì:**
+
+| Tầng | Trong người | Dùng được |
+|---|---|---|
+| 1 | Một vũng linh lực; tiểu chu thiên đi trọn | Thể lực bền hơn, ít ốm, ngủ ít vẫn tỉnh |
+| 2–3 | Vũng đầy hơn; linh lực ra được tới tay | Truyền linh lực vào đá, đinh: **giữ trận** (Mai giữ đinh thứ chín ch265, giữ đá ch174). Khinh công nhẹ hơn: Mai LK2 "lên đầu tường như cánh mai rơi ngược" (ch145) |
+| 4–6 | Mở dần kinh mạch tay chân; linh lực vào được chiêu | Chiêu nặng hơn, nhanh hơn nửa nhịp. Khí cơ đối thủ hiện ra lờ mờ ("nghe khí") trong vài trượng. Vết thương liền nhanh gấp đôi người thường |
+| 7–9 | Chính kinh thông hết; linh lực trong đan điền đặc lại như sương | Thần thức thật, từ mười tới bốn mươi trượng (DT LK9 bốn mươi trượng, ch169). Đánh lâu không đuối. Ra tay một mình nuôi được trận nhỏ khi DT vắng |
+
+- **Phá tầng:** đầy rồi mới phá, không phá được bằng ép. Ép thì linh lực xung kinh mạch: ho ra máu, nằm ba bảy hai mươi mốt ngày, có khi tụt tầng. Ngưng Khí Đan hoặc một đêm ở đất linh khí dày giúp phá nhanh hơn.
+- **Không có "tẩu hỏa nhập ma" kiểu kịch.** Rủi ro thật là đứt mạch nhỏ, linh lực tràn khỏi chân, và nội lực với linh khí đánh nhau trong người khi dẫn quá tay.
+
+**Ba nguồn linh khí ở thế giới này:**
+- **Tụ linh trận** là nguồn chính hằng ngày (đã có ở mục 3).
+- **Linh thạch:** cầm trong lòng bàn tay, hút thẳng qua Lao Cung. Hút hết thì đá thành bột xám. Nhanh, nhưng hiếm, và linh khí trong đá thô nên phải luyện hóa lâu hơn.
+- **Đan dược:** bù chỗ thiếu, không thay được ngồi tu. Người ăn đan mà không ngồi luyện hóa thì linh lực nổi, không lắng.
+
+**Từ Trúc Cơ trở lên (tới Q8 chỉ DT có):**
+- **Trúc Cơ:** nén linh lực từ sương thành **dịch** (chân nguyên), dùng dịch ấy rèn lại kinh mạch và xương, gọi là "xây nền". Cần Trúc Cơ Đan. Thọ khoảng hai trăm năm.
+- **Kết Đan:** dịch xoáy lại, ngưng thành một viên **kim đan** trong đan điền. Đan tự quay, tự hút khí kể cả khi đi đứng. Ở thế giới này khí mỏng, đan hút không kịp chỗ tiêu, nên DT vẫn phải có trận, đá, đan.
+- **Nguyên Anh:** đan nứt, và trong đan có **anh**: "nhỏ, ấm, có hình, có hơi thở riêng" (ch585). Anh rời thân được trong chốc lát. Thân chết thì anh còn; kiếp trước DT bị đánh vỡ Nguyên Anh mới mất (ch1).
+  - **Ở Thiên Huyền giới**, người ta qua Nguyên Anh bằng cách **lấy**: hút đầy khí cho đan vỡ.
+  - **DT ở thế giới này qua bằng cách buông.** Viên đan là "chỗ giữ". Ở đồi Trọc hắn thôi giữ, để hơi đất đi qua mình mà không lấy một sợi. Anh là "hơi của hắn và hơi của đất đã đi qua nhau đủ lâu để thành một thứ thứ ba" (ch585). Lấy hết thì chỗ trũng tắt hẳn, nên hắn không lấy (ch558, ch586).
+  - Quy ước cho Q8: từ Nguyên Anh trở đi, DT tu bằng cách **để khí đi qua**, như nước chảy qua cái chum có miệng, chứ không hút cạn đất. Đây là chỗ DT khác Bố Khố, người hút khí núi để qua cửa nên núi lạnh đi.
+- **Hóa Thần:** anh và thần hồn hợp làm một. Thần thức phủ cả một vùng. Khí trời đất đi qua cả thân, không cần qua ba cửa huyệt. Theo quy ước Q8, DT vẫn để khí đi qua chứ không lấy.
+
+**Song tu (Âm Dương Đồng Tâm Quyết):**
+- Hai người ngồi đối diện, bốn lòng bàn tay áp nhau. Linh lực đi ra từ Lao Cung người này, vào Lao Cung người kia, chạy một vòng chu thiên trong người kia rồi quay về. Hai người dùng chung **một** chu thiên.
+- Người tầng thấp được kéo theo nhịp của người tầng cao, như đi cạnh người đi nhanh. Người tầng cao nhận lại một phần đã được "lọc" bởi lòng người kia, nên linh lực của hắn mềm và bền hơn.
+- Phải có **chỗ rút.** Ở đất mỏng, chu thiên chung sẽ rút của người yếu hơn, vì vậy trên đất Tống DT không vận Đồng Tâm với Mai (ch181).
+- Không đồng tâm thì linh khí đứng lại ở cổ tay, không qua được.
+- Viết ở mức tình cảm, như đã ghi ở mục 3.
+
+**Chìa khóa riêng để vào nhịp và dẫn khí (đã viết):**
+
+| Người | Chìa | Linh lực mang màu gì | Ghi |
+|---|---|---|---|
+| Tuyết Yên | Nhịp Hàn Mai, "thở trước rồi mới ra kiếm" (ch16) | Lạnh, phẳng như mặt băng ở Khí Hải (ch145) | Khinh công, giữ đinh, kiếm thêm lạnh |
+| Mộ Vân | Kiếm khí Phi Vân bọc linh khí như mây (ch272) | Đi trong kiếm khí, "như một sợi gân" (ch291) | LK1 rằm Tư ở Quân Sơn |
+| Linh Lung | Đếm | Đều, thẳng | LK1 ở Q5 |
+| Hồng Ngọc | Thở theo con ngựa ngủ, không đếm (ch389) | Ấm, quay tự nó như cối xay | Dẫn khí trên lưng ngựa, LK1 ngồi dưới cột chuồng ngựa |
+| Tuyết Cơ | Dẫn khí ở chỗ bốn mươi hai, cạnh cây thông non (ch456) | — | Mới dẫn khí, chưa vào tầng |
+| Ngưng nhi | Ghi theo chương cũ (LK2 rằm Ba, ch203) | — | Ăn nhiều sau mỗi lần lên tầng |
+| Vân Đóa | Huyết mạch thú linh | Khác đường | Không theo bảy bước trên |
+| Mộng Hà | Chưa | — | Còn hở, xem mục 2 |
+
+**Luyện Khí cho các nàng được gì (thứ tự quan trọng khi viết):**
+1. **Sức cộng vào võ.** Chiêu vẫn là chiêu võ học, nhưng nặng hơn, nhanh hơn, khinh công lâu hơn. Một người Tuyệt đỉnh có LK4 thắng một người Tuyệt đỉnh thường, nhưng không thắng nổi một Tông sư.
+2. **Cảm.** "Nghe khí": biết có người núp, biết hướng một chiêu sắp ra.
+3. **Trận.** Giữ đinh, nhấn đinh, nuôi trận khi DT vắng. Đây là việc chỉ người có linh lực làm được.
+4. **Hồi phục.** Vết thương liền nhanh, ít bệnh, sinh nở nhẹ hơn.
+5. **Thọ.** Mỗi tầng kéo thêm một chút. Thật sự sống lâu phải có Trúc Cơ cộng Diên Thọ Đan. **Sống lâu là hệ quả của tu, không phải cái tu.**
+
+**"Thở" của người thường khác tu ở đâu:**
+- Người khắc hoa, Tĩnh, Thôi tiên sinh, và bất kỳ ai DT dạy thở mà không dạy tu, đều chỉ có bước 2. Có khi họ tới được bước 3: thấy ấm ở lòng bàn tay chỗ linh khí dày.
+- Họ không có bước 4. Không ai dẫn khí vào cho họ, và họ không biết đan điền phải giữ, khí phải quay, chu thiên phải đi. Khí họ cảm được tan lại vào trời đất ngay khi thở ra.
+- Vì vậy họ **không có tầng, không có linh lực.** Thở đúng nhịp chỉ cho họ tâm lặng, khí huyết điều hòa, sống khỏe, và nội lực luyện nhanh hơn người khác. Thôi luyện cạnh đèn đá năm mươi năm cũng chỉ thành nội lực rất dày.
+
+### Từ ngữ riêng (user chốt 31/12/2026)
+- **Không dùng "sợi tơ" làm cơ chế** (đã là cơ chế của Diệp Thần Truyện). Chỉ dùng "sợi tơ" khi là phép so sánh ("mảnh như sợi tơ") hoặc tơ thật.
+- **Sợi khí:** sợi linh khí mảnh chạy từ "con mắt" tiêu ký (dấu ngọn lửa ba chẽ) về đĩa đồng của người đặt mắt; căng, chùng, nối lại, làm mù bằng vòng Ẩn Tức (ch77–84, 121, 129). Tên ch81: "Đầu kia sợi khí".
+- **Mạch đất:** nhánh khí nhỏ trong lòng đất nối linh nhãn giếng nhà với các chỗ ngồi thở; ấm lên khi có người thở, thần thức trượt theo được (ch129–177). Tên ch133: "Mạch đất qua biên giới".
 
 ## 3. Công pháp, đan dược, linh vật
 

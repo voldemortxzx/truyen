@@ -28033,7 +28033,7 @@
       },
       {
         "id": 81,
-        "title": "Chương 81: Đầu kia sợi tơ",
+        "title": "Chương 81: Đầu kia sợi khí",
         "file": "chuong-81.txt"
       },
       {
@@ -28293,7 +28293,7 @@
       },
       {
         "id": 133,
-        "title": "Chương 133: Sợi tơ qua biên giới",
+        "title": "Chương 133: Mạch đất qua biên giới",
         "file": "chuong-133.txt"
       },
       {
@@ -30250,6 +30250,406 @@
         "id": 524,
         "title": "Chương 524: Người tự tới",
         "file": "chuong-524.txt"
+      },
+      {
+        "id": 525,
+        "title": "Chương 525: Câu hỏi trả lời câu hỏi",
+        "file": "chuong-525.txt"
+      },
+      {
+        "id": 526,
+        "title": "Chương 526: Ô Truy lên mạn bắc",
+        "file": "chuong-526.txt"
+      },
+      {
+        "id": 527,
+        "title": "Chương 527: Hai hơi thở",
+        "file": "chuong-527.txt"
+      },
+      {
+        "id": 528,
+        "title": "Chương 528: Người đưa dâu",
+        "file": "chuong-528.txt"
+      },
+      {
+        "id": 529,
+        "title": "Chương 529: Gió nam",
+        "file": "chuong-529.txt"
+      },
+      {
+        "id": 530,
+        "title": "Chương 530: Ngụm chừa lại",
+        "file": "chuong-530.txt"
+      },
+      {
+        "id": 531,
+        "title": "Chương 531: Con hươu ở đáy bát",
+        "file": "chuong-531.txt"
+      },
+      {
+        "id": 532,
+        "title": "Chương 532: Ống tên rỗng",
+        "file": "chuong-532.txt"
+      },
+      {
+        "id": 533,
+        "title": "Chương 533: Hơi thứ năm",
+        "file": "chuong-533.txt"
+      },
+      {
+        "id": 534,
+        "title": "Chương 534: Người đứng trên đất",
+        "file": "chuong-534.txt"
+      },
+      {
+        "id": 535,
+        "title": "Chương 535: Lễ đi cổng chính",
+        "file": "chuong-535.txt"
+      },
+      {
+        "id": 536,
+        "title": "Chương 536: Thư đi qua mười một bàn tay",
+        "file": "chuong-536.txt"
+      },
+      {
+        "id": 537,
+        "title": "Chương 537: Đi bằng tên gì",
+        "file": "chuong-537.txt"
+      },
+      {
+        "id": 538,
+        "title": "Chương 538: Chín lá thư và một tên gạch đi",
+        "file": "chuong-538.txt"
+      },
+      {
+        "id": 539,
+        "title": "Chương 539: Sợi chỉ thứ tám",
+        "file": "chuong-539.txt"
+      },
+      {
+        "id": 540,
+        "title": "Chương 540: Đi cổng nào về cổng ấy",
+        "file": "chuong-540.txt"
+      },
+      {
+        "id": 541,
+        "title": "Chương 541: Núi đứng",
+        "file": "chuong-541.txt"
+      },
+      {
+        "id": 542,
+        "title": "Chương 542: Người Tống ở chợ gạo",
+        "file": "chuong-542.txt"
+      },
+      {
+        "id": 543,
+        "title": "Chương 543: Người ngồi ở bãi sông",
+        "file": "chuong-543.txt"
+      },
+      {
+        "id": 544,
+        "title": "Chương 544: Con vật có núi trên lưng",
+        "file": "chuong-544.txt"
+      },
+      {
+        "id": 545,
+        "title": "Chương 545: Ba quyển sổ ở Hoàn châu",
+        "file": "chuong-545.txt"
+      },
+      {
+        "id": 546,
+        "title": "Chương 546: Đất không giữ tiếng",
+        "file": "chuong-546.txt"
+      },
+      {
+        "id": 547,
+        "title": "Chương 547: Muối có hai màu",
+        "file": "chuong-547.txt"
+      },
+      {
+        "id": 548,
+        "title": "Chương 548: Chỗ ngồi trong lều nỉ",
+        "file": "chuong-548.txt"
+      },
+      {
+        "id": 549,
+        "title": "Chương 549: Mái nhà bằng cát",
+        "file": "chuong-549.txt"
+      },
+      {
+        "id": 550,
+        "title": "Chương 550: Cửa kênh cao hơn mặt sông",
+        "file": "chuong-550.txt"
+      },
+      {
+        "id": 551,
+        "title": "Chương 551: Người không để nàng sai",
+        "file": "chuong-551.txt"
+      },
+      {
+        "id": 552,
+        "title": "Chương 552: Bốn mươi giọt một hơi",
+        "file": "chuong-552.txt"
+      },
+      {
+        "id": 553,
+        "title": "Chương 553: Người bị xích",
+        "file": "chuong-553.txt"
+      },
+      {
+        "id": 554,
+        "title": "Chương 554: Người chỉ còn sức để hỏi",
+        "file": "chuong-554.txt"
+      },
+      {
+        "id": 555,
+        "title": "Chương 555: Lệnh cấm không cấm gì",
+        "file": "chuong-555.txt"
+      },
+      {
+        "id": 556,
+        "title": "Chương 556: Mái bằng ngồi được hai người",
+        "file": "chuong-556.txt"
+      },
+      {
+        "id": 557,
+        "title": "Chương 557: Tờ giấy đốt đi",
+        "file": "chuong-557.txt"
+      },
+      {
+        "id": 558,
+        "title": "Chương 558: Lậu hồ thứ ba",
+        "file": "chuong-558.txt"
+      },
+      {
+        "id": 559,
+        "title": "Chương 559: Thứ nín thở trong điện tối",
+        "file": "chuong-559.txt"
+      },
+      {
+        "id": 560,
+        "title": "Chương 560: Hai mươi giọt",
+        "file": "chuong-560.txt"
+      },
+      {
+        "id": 561,
+        "title": "Chương 561: Giá của một người",
+        "file": "chuong-561.txt"
+      },
+      {
+        "id": 562,
+        "title": "Chương 562: Đứng trong tối",
+        "file": "chuong-562.txt"
+      },
+      {
+        "id": 563,
+        "title": "Chương 563: Tờ thứ ba mươi",
+        "file": "chuong-563.txt"
+      },
+      {
+        "id": 564,
+        "title": "Chương 564: Ngựa không qua được mùa thu",
+        "file": "chuong-564.txt"
+      },
+      {
+        "id": 565,
+        "title": "Chương 565: Hai bọc hành lý",
+        "file": "chuong-565.txt"
+      },
+      {
+        "id": 566,
+        "title": "Chương 566: Cái tổ không có trứng",
+        "file": "chuong-566.txt"
+      },
+      {
+        "id": 567,
+        "title": "Chương 567: Đô thứ mười bảy",
+        "file": "chuong-567.txt"
+      },
+      {
+        "id": 568,
+        "title": "Chương 568: Giếng thứ năm",
+        "file": "chuong-568.txt"
+      },
+      {
+        "id": 569,
+        "title": "Chương 569: Tiếng người đi được bao xa",
+        "file": "chuong-569.txt"
+      },
+      {
+        "id": 570,
+        "title": "Chương 570: Trang chữ Hạ",
+        "file": "chuong-570.txt"
+      },
+      {
+        "id": 571,
+        "title": "Chương 571: Người đổ nước",
+        "file": "chuong-571.txt"
+      },
+      {
+        "id": 572,
+        "title": "Chương 572: Lỗ đặt chân",
+        "file": "chuong-572.txt"
+      },
+      {
+        "id": 573,
+        "title": "Chương 573: Chỗ cạn",
+        "file": "chuong-573.txt"
+      },
+      {
+        "id": 574,
+        "title": "Chương 574: Bảy mươi lăm mũi tên",
+        "file": "chuong-574.txt"
+      },
+      {
+        "id": 575,
+        "title": "Chương 575: Đêm không trăng",
+        "file": "chuong-575.txt"
+      },
+      {
+        "id": 576,
+        "title": "Chương 576: Mép tây",
+        "file": "chuong-576.txt"
+      },
+      {
+        "id": 577,
+        "title": "Chương 577: Bóng hình lưỡi liềm",
+        "file": "chuong-577.txt"
+      },
+      {
+        "id": 578,
+        "title": "Chương 578: Cái đầu đã cược",
+        "file": "chuong-578.txt"
+      },
+      {
+        "id": 579,
+        "title": "Chương 579: Một tay",
+        "file": "chuong-579.txt"
+      },
+      {
+        "id": 580,
+        "title": "Chương 580: Đọc trong tối",
+        "file": "chuong-580.txt"
+      },
+      {
+        "id": 581,
+        "title": "Chương 581: Chìa khóa ở thắt lưng",
+        "file": "chuong-581.txt"
+      },
+      {
+        "id": 582,
+        "title": "Chương 582: Mũi không bắn",
+        "file": "chuong-582.txt"
+      },
+      {
+        "id": 583,
+        "title": "Chương 583: Lạc đà không hỏi",
+        "file": "chuong-583.txt"
+      },
+      {
+        "id": 584,
+        "title": "Chương 584: Buông ấn",
+        "file": "chuong-584.txt"
+      },
+      {
+        "id": 585,
+        "title": "Chương 585: Mười chỗ",
+        "file": "chuong-585.txt"
+      },
+      {
+        "id": 586,
+        "title": "Chương 586: Sáng lại",
+        "file": "chuong-586.txt"
+      },
+      {
+        "id": 587,
+        "title": "Chương 587: Tiếng dài",
+        "file": "chuong-587.txt"
+      },
+      {
+        "id": 588,
+        "title": "Chương 588: Giữa dòng",
+        "file": "chuong-588.txt"
+      },
+      {
+        "id": 589,
+        "title": "Chương 589: Hai cuốn sổ",
+        "file": "chuong-589.txt"
+      },
+      {
+        "id": 590,
+        "title": "Chương 590: Gió đổi hướng",
+        "file": "chuong-590.txt"
+      },
+      {
+        "id": 591,
+        "title": "Chương 591: Lát nữa",
+        "file": "chuong-591.txt"
+      },
+      {
+        "id": 592,
+        "title": "Chương 592: Dòng cuối không có số",
+        "file": "chuong-592.txt"
+      },
+      {
+        "id": 593,
+        "title": "Chương 593: Hòn đá thứ mười sáu",
+        "file": "chuong-593.txt"
+      },
+      {
+        "id": 594,
+        "title": "Chương 594: Trả sớm thì tốt",
+        "file": "chuong-594.txt"
+      },
+      {
+        "id": 595,
+        "title": "Chương 595: Tro dưới gốc mai",
+        "file": "chuong-595.txt"
+      },
+      {
+        "id": 596,
+        "title": "Chương 596: Trứng về tổ",
+        "file": "chuong-596.txt"
+      },
+      {
+        "id": 597,
+        "title": "Chương 597: Ngựa không có xích",
+        "file": "chuong-597.txt"
+      },
+      {
+        "id": 598,
+        "title": "Chương 598: Hai cuốn sổ ở điều thứ năm",
+        "file": "chuong-598.txt"
+      },
+      {
+        "id": 599,
+        "title": "Chương 599: Hỏi từng người",
+        "file": "chuong-599.txt"
+      },
+      {
+        "id": 600,
+        "title": "Chương 600: Đầy không tràn",
+        "file": "chuong-600.txt"
+      },
+      {
+        "id": 601,
+        "title": "Chương 601: Mười hai cái bát",
+        "file": "chuong-601.txt"
+      },
+      {
+        "id": 602,
+        "title": "Chương 602: Đệ đội mâm",
+        "file": "chuong-602.txt"
+      },
+      {
+        "id": 603,
+        "title": "Chương 603: Vạch hai mươi ba",
+        "file": "chuong-603.txt"
+      },
+      {
+        "id": 604,
+        "title": "Chương 604: Người xông đất mang cung",
+        "file": "chuong-604.txt"
       }
     ]
   }

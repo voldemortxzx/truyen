@@ -23,6 +23,7 @@
   - Thêm "kiểu mở chương" `  - chN: …` (đặt trước cụm "Chưa dùng:").
 - **Cứ 5 chương rà lỗi một lần:** đối chiếu chương cũ về ngày tháng, tên, tuổi, ai biết gì.
 - **Cứ 5 chương đếm tỉ lệ tình cảm** (user nhắc 28/12/2026): ít nhất 2/5 chương lấy tình cảm, gia đình làm trục chính, và chương nào cũng có một cảnh riêng tư thật (xem 03-dan-y, "Tình cảm phải thành trục"). Thiếu thì đợt sau phải bù trước khi viết tiếp tuyến đánh nhau, âm mưu. Ghi kết quả đếm vào bullet đợt ở 04-theo-doi.
+  - **Bù tình cảm cho chương đã viết** (user chốt 31/12/2026): chèn cảnh vào chương sẵn có, **không chèn chương mới, không đánh số lại**; chương được phép dài tới gấp đôi (~4.500 chữ). Cảnh chèn phải là cảnh riêng tư thật, gắn với tình tiết sẵn có (lời hứa, đồ vật, câu trong sổ), không mâu thuẫn chương sau.
 
 ## Quy tắc văn phong
 - **Phụ nữ chưa thân:**
@@ -96,6 +97,11 @@ Từ đầu truyện đã quy ước viết theo lối kiếm hiệp. Dù vậy,
 - **Xưng hô giữa hai anh em:** 27 lượt thoại từ ch7 tới ch420 còn để Diệp Hạo xưng "ta" (ch258 còn gọi Diệp Thần là "ngươi"), và Diệp Thần xưng "ta" với "đại ca". Đã đổi hết thành "huynh"/"đệ". Diệp Hạo nói với tổ mẫu thì xưng "con" (ch40). Mẫu thân nói với dâu thì xưng "nương" (ch361, ch363). Giữ "ta" khi Diệp Hạo nói với đệ muội hay người ngoài, và giữ "đệ đệ ta" khi nhắc với người khác.
 - Chạy `cut.pl` trên toàn truyện sau mỗi đợt, giống lệnh kiểm giọng.
 
+**Rà Q7 (30/12/2026):**
+- **Linh Lung gọi vua Tống là "phụ hoàng"** (ch546, 548, 555, 570, 578) và người Hạ gọi nàng "công chúa Tống" (ch561, 567, 568, 573, 574, 575). Sai: LL là **quận chúa, con một thân vương**. Đã sửa: vua Tống là "quan gia", cha nàng là "phụ vương", người ngoài gọi "quận chúa". Grep `phụ hoàng` và `công chúa Tống` mỗi khi LL có mặt.
+- **ch523:** lời kể gọi trống "Mai" (4 dòng) và DT xưng "ta" với mẫu thân. Đã sửa thành "Tuyết Yên" và "con". Cách soát: tìm `Mai` đứng một mình trong dòng không mở bằng `– `, loại "Mai tỷ", "Mai Tuyết Yên", "phu nhân họ Mai", và "Mai" nghĩa ngày mai.
+- **"đại tẩu" từ Q7 là đúng** khi gọi Phùng Thanh Trúc (vợ Diệp Hạo). Lệnh kiểm giọng sẽ báo ch602–604, đó là ngoại lệ hợp lệ. Mai vẫn là "nhị tẩu".
+
 **Nguyên nhân:**
 1. **Quy ước "kiếm hiệp" chỉ được ghi thành vài quy tắc lẻ** (cô nương, cô bé, gian chái, xưng hô một số cặp nhân vật), không có danh sách đầy đủ. Ở chỗ không có quy tắc, người viết trượt về giọng văn xuôi Việt hiện đại: "mẹ hắn", "tôi", "cậu", "ông nội".
 2. **Các đợt rà trước chỉ kiểm theo danh mục đã có** (ngày tháng, tuổi, nguồn tin, xưng hô vài cặp, lặp từ, câu cụt) và chỉ trên 5 chương vừa viết. Không ai quét lại toàn truyện. Vì vậy quy tắc ra đời sau không được áp ngược: "gian chái" đã cấm nhưng ch4–9 vẫn còn.
@@ -103,6 +109,22 @@ Từ đầu truyện đã quy ước viết theo lối kiếm hiệp. Dù vậy,
 4. **Rà bằng mắt từng chương không bắt được lỗi hệ thống.** Chỉ khi grep cả truyện mới thấy quy mô (riêng "mẹ" đã ≈250 dòng).
 
 **Cách chặn:** chạy lệnh "Kiểm giọng kiếm hiệp" trên toàn truyện sau mỗi đợt viết hay rà. Mỗi khi đặt quy tắc mới thì quét ngược toàn truyện ngay. Lời kể luôn dùng tên (Tuyết Yên, Mộ Vân, Tạ Vô Cấu) dù hồ sơ có viết tắt.
+
+**Diệp Thần bị động (user đọc tới ch75, 30/12/2026):** "nhân vật chính đang bị người khác bắt đi theo, lúc nào cũng có âm mưu đợi hắn đi vào giải cứu, không có chủ động". Gốc lỗi: mỗi đợt ở Q1 khép bằng một cái hẹn **do kẻ địch đặt** (rằm tháng Năm, rằm tháng Bảy, rằm tháng Tám), còn mục tiêu riêng của DT (linh thạch, gia binh, tu luyện) chỉ chạy nền.
+- **Đã sửa bước ngoặt** (bản gốc ở scratchpad `bak-chudong/`):
+  - ch4: thêm ba việc DT tự đặt.
+  - ch55, 57, 58, 59: lịch Chi Lăng là mồi do DT soạn trong lá thư bảy dòng.
+  - ch61: Mai Thái phó, theo thư DT gửi từ đêm rằm, xin xét án ngày Trung thu.
+  - ch67, 71: DT không che giếng, để Thôi tới đúng đêm hắn chọn, và tính trước việc lấy linh khí lên LK7.
+  - ch74, 75: DT tự đoán ra người bán danh sách, tự đòi vào ngục, ra giá trước; sáu chỗ còn lại dùng làm mồi.
+- **Sửa tiếp Q4–Q6** (bản gốc ở scratchpad `bak-chudong2/`):
+  - **Q4 ch321:** câu "không đánh; muốn chặn người đi qua thì phải có chỗ cho họ dừng, có trước khi họ tới" là của DT. Bá: "Ngươi nói hộ ta rồi." HN vẫn tự nghĩ ra cách làm (ba mươi người đi trước).
+  - **Q4 ch333:** DT chọn giờ và chỗ Bắc viện qua sông (sáng mùng 5, giờ Mão, phía đông Mộc Diệp), không phải Tiêu Hãn báo. Tiêu Hãn: "Ta qua chỗ ngươi chọn."
+  - **Q5:** không sửa. DT đã tự chọn bãi cuội Lang Hà (ch403) và chọn ngày bằng việc mở Thạch Môn (ch412: "Là chọn ngày họ qua", "Vậy mùng năm").
+  - **Q6 ch500–502:** DT xin Đa Đạc ngày mùng 1/9 để ghép với ngày Bố Khố định qua cửa ("hai việc một chỗ thì ta đứng được ở giữa"). DT đề ra việc dừng ở khe đá hỏi một câu; Đa Đạc chỉ chọn câu hỏi.
+  - **Q2 ch171** (bản gốc `bak-chudong3/`): ba hôm trước DT xin rút người canh đồi Phai Lừa, để bên kia biết đồi trống: mồi cho Lục Chẩn ra trước. Diệp Chiến: "Y cắn rồi."
+  - **Q7 ch559, 564:** ch559 thêm đoạn DT (đêm ở dịch quán) tự vạch kế: không phá kế Thừa Viễn, để ngày nhật thực tới nhưng cho hai bờ biết giờ sáng lại; cần ba người (Mộng Hà đọc bên Hạ, HN chuỗi bên Tống, LL lấy ngựa lúa làm cớ cho Vi); không bảo ai, chỉ đặt câu hỏi ở chỗ họ đi qua; đốt mảnh giấy ba tên. ch564 DT: "Chỗ ấy ta để trống, đợi nàng tự tới." Các nàng vẫn tự chọn; ch563 giữ nguyên.
+- **Quy tắc từ nay:** mỗi đợt phải trả lời được hai câu: "DT muốn gì" và "DT ra tay trước ở đâu". Hạn chót, cái hẹn, cái bẫy nên do DT đặt. Khi kẻ địch đánh trước thì DT đã tính sẵn chỗ hở làm mồi. Không viết khuôn "địch bày mưu → DT phát hiện → DT vào cứu" hai đợt liền.
 
 ## Sổ đếm (cập nhật khi đổi)
 Xem dòng cuối của bảng và bullet cuối trong `04-theo-doi.md`.
