@@ -23801,74 +23801,6 @@
     ]
   },
   {
-    "id": 70,
-    "title": "CHO VỢ NGOẠI TÌNH",
-    "folder": "cho-vo-ngoai-tinh",
-    "isAdmin": true,
-    "chapters": [
-      {
-        "id": 1,
-        "title": "Chương 1",
-        "file": "chuong-1.txt"
-      },
-      {
-        "id": 2,
-        "title": "Chương 2",
-        "file": "chuong-2.txt"
-      },
-      {
-        "id": 3,
-        "title": "Chương 3",
-        "file": "chuong-3.txt"
-      },
-      {
-        "id": 4,
-        "title": "Chương 4",
-        "file": "chuong-4.txt"
-      },
-      {
-        "id": 5,
-        "title": "Chương 5",
-        "file": "chuong-5.txt"
-      },
-      {
-        "id": 6,
-        "title": "Chương 6",
-        "file": "chuong-6.txt"
-      },
-      {
-        "id": 7,
-        "title": "Chương 7",
-        "file": "chuong-7.txt"
-      },
-      {
-        "id": 8,
-        "title": "Chương 8",
-        "file": "chuong-8.txt"
-      },
-      {
-        "id": 9,
-        "title": "Chương 9",
-        "file": "chuong-9.txt"
-      },
-      {
-        "id": 10,
-        "title": "Chương 10",
-        "file": "chuong-10.txt"
-      },
-      {
-        "id": 11,
-        "title": "Chương 11",
-        "file": "chuong-11.txt"
-      },
-      {
-        "id": 12,
-        "title": "Chương 12",
-        "file": "chuong-12.txt"
-      }
-    ]
-  },
-  {
     "id": 71,
     "title": "Vợ người ta và những cái lồn lạ",
     "folder": "vo-nguoi-ta-va-nhung-cai-lon-la",
@@ -24033,6 +23965,41 @@
         "id": 32,
         "title": "Trang 32",
         "file": "chuong-32.txt"
+      },
+      {
+        "id": 33,
+        "title": "Trang 33",
+        "file": "chuong-33.txt"
+      },
+      {
+        "id": 34,
+        "title": "Trang 34",
+        "file": "chuong-34.txt"
+      },
+      {
+        "id": 35,
+        "title": "Trang 35",
+        "file": "chuong-35.txt"
+      },
+      {
+        "id": 36,
+        "title": "Trang 36",
+        "file": "chuong-36.txt"
+      },
+      {
+        "id": 37,
+        "title": "Trang 37",
+        "file": "chuong-37.txt"
+      },
+      {
+        "id": 38,
+        "title": "Trang 38",
+        "file": "chuong-38.txt"
+      },
+      {
+        "id": 39,
+        "title": "Trang 39",
+        "file": "chuong-39.txt"
       }
     ]
   },
@@ -24679,147 +24646,6 @@
         "id": 59,
         "title": "Chương 59: Một cánh tay",
         "file": "chuong-59.txt"
-      }
-    ]
-  },
-  {
-    "id": 76,
-    "title": "Cho Vợ Đi Học Lái Xe, Kết Quả Thầy Đụ Mất Vợ",
-    "folder": "cho-vo-di-hoc-lai-xe-ket-qua-thay-du-mat-vo",
-    "isAdmin": true,
-    "chapters": [
-      {
-        "id": 1,
-        "title": "Trang 1",
-        "file": "chuong-1.txt"
-      },
-      {
-        "id": 2,
-        "title": "Trang 2",
-        "file": "chuong-2.txt"
-      },
-      {
-        "id": 3,
-        "title": "Trang 3",
-        "file": "chuong-3.txt"
-      },
-      {
-        "id": 4,
-        "title": "Trang 4",
-        "file": "chuong-4.txt"
-      },
-      {
-        "id": 5,
-        "title": "Trang 5",
-        "file": "chuong-5.txt"
-      },
-      {
-        "id": 6,
-        "title": "Trang 6",
-        "file": "chuong-6.txt"
-      },
-      {
-        "id": 7,
-        "title": "Trang 7",
-        "file": "chuong-7.txt"
-      },
-      {
-        "id": 8,
-        "title": "Trang 8",
-        "file": "chuong-8.txt"
-      },
-      {
-        "id": 9,
-        "title": "Trang 9",
-        "file": "chuong-9.txt"
-      },
-      {
-        "id": 10,
-        "title": "Trang 10",
-        "file": "chuong-10.txt"
-      },
-      {
-        "id": 11,
-        "title": "Trang 11",
-        "file": "chuong-11.txt"
-      },
-      {
-        "id": 12,
-        "title": "Trang 12",
-        "file": "chuong-12.txt"
-      },
-      {
-        "id": 13,
-        "title": "Trang 13",
-        "file": "chuong-13.txt"
-      },
-      {
-        "id": 14,
-        "title": "Trang 14",
-        "file": "chuong-14.txt"
-      },
-      {
-        "id": 15,
-        "title": "Trang 15",
-        "file": "chuong-15.txt"
-      }
-    ]
-  },
-  {
-    "id": 77,
-    "title": "Cô Vợ Là Huấn Luyện Viên Gym",
-    "folder": "co-vo-la-huan-luyen-vien-gym-ntr",
-    "isAdmin": true,
-    "chapters": [
-      {
-        "id": 1,
-        "title": "Trang 1",
-        "file": "chuong-1.txt"
-      },
-      {
-        "id": 2,
-        "title": "Trang 2",
-        "file": "chuong-2.txt"
-      },
-      {
-        "id": 3,
-        "title": "Trang 3",
-        "file": "chuong-3.txt"
-      },
-      {
-        "id": 4,
-        "title": "Trang 4",
-        "file": "chuong-4.txt"
-      },
-      {
-        "id": 5,
-        "title": "Trang 5",
-        "file": "chuong-5.txt"
-      },
-      {
-        "id": 6,
-        "title": "Trang 6",
-        "file": "chuong-6.txt"
-      },
-      {
-        "id": 7,
-        "title": "Trang 7",
-        "file": "chuong-7.txt"
-      },
-      {
-        "id": 8,
-        "title": "Trang 8",
-        "file": "chuong-8.txt"
-      },
-      {
-        "id": 9,
-        "title": "Trang 9",
-        "file": "chuong-9.txt"
-      },
-      {
-        "id": 10,
-        "title": "Trang 10",
-        "file": "chuong-10.txt"
       }
     ]
   },
@@ -26546,6 +26372,21 @@
         "id": 39,
         "title": "Chương 39: Mười quả bầu",
         "file": "chuong-39.txt"
+      },
+      {
+        "id": 40,
+        "title": "Chương 40: Người chết viết chữ",
+        "file": "chuong-40.txt"
+      },
+      {
+        "id": 41,
+        "title": "Chương 41: Mùng mười",
+        "file": "chuong-41.txt"
+      },
+      {
+        "id": 42,
+        "title": "Chương 42: Người công quả",
+        "file": "chuong-42.txt"
       }
     ]
   },

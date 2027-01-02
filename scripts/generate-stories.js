@@ -5,6 +5,7 @@
  * Quy ước:
  *   - Dòng đầu tiên của mỗi file .txt là tên chương
  *   - File được sắp xếp theo tên (chuong-1.txt, chuong-2.txt, ...)
+ *   - Thêm truyện mới vào stories.json chỉ cần title + folder, id tự tăng
  *
  * Chạy: node scripts/generate-stories.js
  */
@@ -17,13 +18,21 @@ const contentDir = path.join(dataDir, 'content');
 const storiesFile = path.join(dataDir, 'stories.json');
 const outputFile = path.join(dataDir, 'stories-full.json');
 
+// Truyện không ghi id thì tự lấy id lớn nhất trong file + 1, truyện có sẵn id giữ nguyên
+function readStories(file, minId = 0) {
+  const list = JSON.parse(fs.readFileSync(file, 'utf-8'));
+  let lastId = list.reduce((max, s) => Math.max(max, s.id ?? 0), minId);
+  return list.map(({ id, ...rest }) => ({ id: id ?? ++lastId, ...rest }));
+}
+
 // Đọc danh sách truyện cơ bản
-const stories = JSON.parse(fs.readFileSync(storiesFile, 'utf-8'));
+const stories = readStories(storiesFile);
 
 // Truyện chỉ đọc ở máy local (file này bị gitignore nên không có khi build trên CI)
 const localStoriesFile = path.join(dataDir, 'stories.local.json');
 if (fs.existsSync(localStoriesFile)) {
-  stories.push(...JSON.parse(fs.readFileSync(localStoriesFile, 'utf-8')));
+  // Truyện local đánh id từ 1001 để không trùng với stories.json
+  stories.push(...readStories(localStoriesFile, 1000));
 }
 
 const result = stories.map(story => {
