@@ -357,6 +357,7 @@
     - Mỗi lần động lòng thì người đọc thấy rõ là cô động lòng, ví dụ một câu bút tím, một ánh nhìn bị bắt gặp. Ngay sau đó cô từ chối lại, cứng hơn, để sự giằng co hiện ra trên trang.
   - **Mốc chuyển giữa các giai đoạn phải có một cảnh rõ, có thoại:** ghét sang bạn, bạn sang yêu, yêu sang chia tay, từ chối sang đồng ý. Không chuyển giai đoạn bằng một câu tóm tắt.
 - **Văn phong (user nhắc 2026-12-20):** không báo trước sự kiện ("Hiền gặp Phong lần đầu vào…", "Sau này cô mới biết…") — vào thẳng cảnh; không băm câu kể cả dòng ghi sổ/tin nhắn; nhân vật không biết điều chưa được kể (Phong không biết Hiền là lớp phó học tập thật). **Nhà Hiền khá giả** (canon: Innova bạc, ba kính gọng vàng dáng ra lệnh) — không tả nghèo; Hiền đi làm thêm vì muốn có tiền riêng ngoài "cuốn sổ đầu tư" của ba, không phải vì nhà thiếu.
+- **Ghi sổ (user nhắc 2026-12-24):** cảnh Hiền mở sổ bìa da viết một mục chỉ dùng ở sự kiện lớn (mốc chuyển giai đoạn, bước ngoặt tình cảm, motif hộp bút/ngôi sao). Không kết chương bằng một mục sổ tóm tắt lại chuyện vừa kể. Không để hai chương liền nhau cùng có cảnh viết sổ. Đã gỡ hoặc chuyển sang văn kể ở ch5, 24, 25, 26, 30, 46, 55, 66, 67, 68, 71, 73, 76, 79, 84, 85, 94, 95, 96, 97, và rút gọn ch98.
 - **Tránh:**
   - Phong ăn năn kiểu quỳ lụy.
   - Hiền tha thứ quá nhanh: phải sau một năm tán lại, và đã động lòng từ ch35.
